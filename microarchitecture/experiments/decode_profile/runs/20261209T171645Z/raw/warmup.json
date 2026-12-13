@@ -1,0 +1,100 @@
+{
+  "batch": 8,
+  "input_tokens": 256,
+  "output_tokens_per_request": 64,
+  "profile": false,
+  "duration_s": 1.3032008190639317,
+  "output_token_throughput": 392.8788199870542,
+  "requests": [
+    {
+      "ttft_s": 0.06577938003465533,
+      "latency_s": 1.2841248530894518,
+      "tpot_s": 0.019338817032615817,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    },
+    {
+      "ttft_s": 0.23185082711279392,
+      "latency_s": 1.300687224138528,
+      "tpot_s": 0.016965657095646576,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    },
+    {
+      "ttft_s": 0.23166292486712337,
+      "latency_s": 1.3007679670117795,
+      "tpot_s": 0.01696992130388343,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    },
+    {
+      "ttft_s": 0.23155263485386968,
+      "latency_s": 1.3008490460924804,
+      "tpot_s": 0.016972958908549378,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    },
+    {
+      "ttft_s": 0.2314784969203174,
+      "latency_s": 1.3008851166814566,
+      "tpot_s": 0.01697470825017681,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    },
+    {
+      "ttft_s": 0.23136147437617183,
+      "latency_s": 1.3009567111730576,
+      "tpot_s": 0.016977702171379137,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    },
+    {
+      "ttft_s": 0.23106577387079597,
+      "latency_s": 1.3008546018972993,
+      "tpot_s": 0.016980775048039735,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    },
+    {
+      "ttft_s": 0.230944090988487,
+      "latency_s": 1.3009116929024458,
+      "tpot_s": 0.016983612728792997,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 320,
+        "completion_tokens": 64
+      },
+      "text_chunks": 64
+    }
+  ],
+  "capture_window": {},
+  "pure_decode_capture": true
+}

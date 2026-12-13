@@ -1,0 +1,5 @@
+{
+  "both_ops_same_compiled_graph": true,
+  "source": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/inductor_cache/xa/cxaf32rgonhgswgyfjto6ced3rl52qtettblcd4xqjhftpkkfxpg.py",
+  "matches": 2
+}

@@ -1,0 +1,428 @@
+{
+  "run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/bf16_fusion_dynamic/runs/20261211T030440Z",
+  "comparison": [
+    {
+      "workload": "sharegpt512",
+      "baseline": {
+        "output_token_throughput": 2951.1215702797267,
+        "p95_ttft_ms": 220.2148808806669,
+        "p95_tpot_ms": 56.68054960599544,
+        "p95_e2e_ms": 19689.600775501458
+      },
+      "candidate": {
+        "output_token_throughput": 2945.593068430457,
+        "p95_ttft_ms": 221.4372370857745,
+        "p95_tpot_ms": 57.80984641842826,
+        "p95_e2e_ms": 19909.548058888566
+      },
+      "relative": {
+        "output_token_throughput": -0.0018733561859823888,
+        "p95_ttft_ms": 0.005550742984394397,
+        "p95_tpot_ms": 0.019923886064671548,
+        "p95_e2e_ms": 0.01117073352044673
+      },
+      "raw_tps": {
+        "baseline_before": [
+          2952.729227636626,
+          2951.4243807949374
+        ],
+        "candidate": [
+          2948.369569321604,
+          2945.6815348546393,
+          2942.728101115128
+        ],
+        "baseline_after": [
+          2949.3177283940513,
+          2951.0149442932925
+        ]
+      },
+      "candidate_all_above_all_baselines": false,
+      "baseline_throughput_drift": -0.0006471606258283691
+    },
+    {
+      "workload": "decode1",
+      "baseline": {
+        "output_token_throughput": 61.73955853002684,
+        "p95_ttft_ms": 38.162723765708506,
+        "p95_tpot_ms": 16.137919843734263,
+        "p95_e2e_ms": 6218.986023915932
+      },
+      "candidate": {
+        "output_token_throughput": 61.66354000794207,
+        "p95_ttft_ms": 37.86401838685075,
+        "p95_tpot_ms": 16.15825686741578,
+        "p95_e2e_ms": 6226.476398607095
+      },
+      "relative": {
+        "output_token_throughput": -0.0012312773834914914,
+        "p95_ttft_ms": -0.00782715040707238,
+        "p95_tpot_ms": 0.001260201059271715,
+        "p95_e2e_ms": 0.0012044366496979375
+      },
+      "raw_tps": {
+        "baseline_before": [
+          61.81945586919691,
+          61.78760393148197
+        ],
+        "candidate": [
+          61.676975885844726,
+          61.6555808488051,
+          61.65806328917637
+        ],
+        "baseline_after": [
+          61.71560734770996,
+          61.635566971718525
+        ]
+      },
+      "candidate_all_above_all_baselines": false,
+      "baseline_throughput_drift": -0.0020701526406584625
+    },
+    {
+      "workload": "decode32",
+      "baseline": {
+        "output_token_throughput": 1496.7425708995788,
+        "p95_ttft_ms": 765.2654644276481,
+        "p95_tpot_ms": 20.736439124919357,
+        "p95_e2e_ms": 8201.141592289787
+      },
+      "candidate": {
+        "output_token_throughput": 1535.0216368197925,
+        "p95_ttft_ms": 764.1542932018638,
+        "p95_tpot_ms": 20.138293668405648,
+        "p95_e2e_ms": 7999.877373695684
+      },
+      "relative": {
+        "output_token_throughput": 0.025574916264462955,
+        "p95_ttft_ms": -0.0014520075417429057,
+        "p95_tpot_ms": -0.02884513840155456,
+        "p95_e2e_ms": -0.024541000338699104
+      },
+      "raw_tps": {
+        "baseline_before": [
+          1498.388071007184,
+          1498.0761276956746
+        ],
+        "candidate": [
+          1535.6758667709378,
+          1534.6254765890312,
+          1534.7635670994086
+        ],
+        "baseline_after": [
+          1492.8123775011381,
+          1497.6937073943188
+        ]
+      },
+      "candidate_all_above_all_baselines": true,
+      "baseline_throughput_drift": -0.0019883814430289304
+    },
+    {
+      "workload": "decode64",
+      "baseline": {
+        "output_token_throughput": 2563.394989790205,
+        "p95_ttft_ms": 1530.4888858750928,
+        "p95_tpot_ms": 24.009967631843992,
+        "p95_e2e_ms": 9577.84055568045
+      },
+      "candidate": {
+        "output_token_throughput": 2632.0490478170263,
+        "p95_ttft_ms": 1535.0356491593022,
+        "p95_tpot_ms": 23.32872504429621,
+        "p95_e2e_ms": 9320.247017235184
+      },
+      "relative": {
+        "output_token_throughput": 0.026782473360627224,
+        "p95_ttft_ms": 0.0029707914419840886,
+        "p95_tpot_ms": -0.028373323862555422,
+        "p95_e2e_ms": -0.026894740724462296
+      },
+      "raw_tps": {
+        "baseline_before": [
+          2562.4702534086005,
+          2564.024094801712
+        ],
+        "candidate": [
+          2628.8746225849395,
+          2633.450840359367,
+          2633.8216805067723
+        ],
+        "baseline_after": [
+          2564.2303424623533,
+          2562.8552684881524
+        ]
+      },
+      "candidate_all_above_all_baselines": true,
+      "baseline_throughput_drift": 0.00011533471023916775
+    }
+  ],
+  "quality": {
+    "baseline_before": {
+      "n": 1319,
+      "correct": 1189,
+      "accuracy": 0.9014404852160728,
+      "format_failures": 14,
+      "length_finishes": 10
+    },
+    "bf16_fusion": {
+      "n": 1319,
+      "correct": 1201,
+      "accuracy": 0.910538286580743,
+      "format_failures": 12,
+      "length_finishes": 6
+    },
+    "baseline_after": {
+      "n": 1319,
+      "correct": 1190,
+      "accuracy": 0.9021986353297953,
+      "format_failures": 14,
+      "length_finishes": 7
+    }
+  },
+  "quality_difference": {
+    "delta_accuracy": 0.008718726307808946,
+    "paired_question_bootstrap_95": [
+      0.0011372251705837756,
+      0.016679302501895376
+    ],
+    "limitation": "Conditional on recorded outputs; batch/run variation not fully covered. CI containing zero does not prove strict no-loss."
+  },
+  "compiler_variants": {
+    "cache": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/7dd5220f69/rank_0_0/triton_cache",
+    "variant_count": 1,
+    "runtime_total_variants": 1,
+    "variants_created_during_performance": 0,
+    "variants": [
+      {
+        "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/7dd5220f69/rank_0_0/triton_cache/LD674M5AXKRUH5LVGSZHHUYGU6MQCYGY7TGYEGK46ZJW5SCM2WEA/activation_kernel.ttir",
+        "sha256": "da727e51e041e5354ad361bf48caca645379ff7bc3af783264c6eac03a037041",
+        "mtime": 1796958336.4891973,
+        "runtime_total": true,
+        "inferred_m": null,
+        "created_in_performance_windows": []
+      }
+    ],
+    "limitation": "Cache timestamps establish specialization during the live windows, not total compiler wall time or sole-cause attribution."
+  },
+  "audit": {
+    "schedstat_wait_enabled": false,
+    "checks": [
+      {
+        "phase": "baseline_before",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode1-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode32-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "decode64-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "bf16_fusion",
+        "file": "sharegpt512-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      }
+    ],
+    "all_fixed_work": true,
+    "no_observed_foreign_gpu_processes": true,
+    "all_zero_preemptions": true,
+    "runs": 28,
+    "completed_requests": 4263,
+    "notes": "CPU user+sys from common own PIDs, all threads; no CPU cycles. Telemetry every 5 s cannot rule out all unobserved interference. Classes are analysis labels, not policy inputs."
+  },
+  "performance_gate_passed": false,
+  "default_enabled": false,
+  "strict_task_losslessness_proven": false,
+  "installed_qwen_source_unchanged": true,
+  "kernel_frozen": true,
+  "dynamic_activation_sha256": "275023775dff3721ded7507b3efaf3ddcdad01d2f334a336145c5d6af5f16fff",
+  "historical_reference": {
+    "path": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/bf16_fusion/runs/20261211T024552Z",
+    "phase": "baseline_after",
+    "reference_only_not_new_measurements": true
+  },
+  "historical_performance_windows": 8,
+  "new_performance_windows": 20,
+  "new_requests": 3045,
+  "new_quality_question_evaluations": 2638,
+  "historical_quality_question_evaluations": 1319
+}

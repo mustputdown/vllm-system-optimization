@@ -1,0 +1,5 @@
+{
+  "gpu": "2",
+  "returncode": 1,
+  "note": "No permission, clock or driver changes; failed collection is not performance evidence"
+}

@@ -1,0 +1,17 @@
+{
+  "new_performance_windows": 48,
+  "new_requests": 7308,
+  "new_quality_question_evaluations": 6595,
+  "historical_windows_not_recounted": 8,
+  "all_fixed_work": true,
+  "zero_preemptions": true,
+  "no_observed_foreign_gpu_processes": true,
+  "kernel_frozen": true,
+  "default_enabled": false,
+  "strict_task_accuracy_equivalence_proven": false,
+  "dynamic_activation_frozen": true,
+  "installed_qwen_source_unchanged": true,
+  "installed_linear_source_unchanged": true,
+  "sched_schedstats": "0",
+  "perf_event_paranoid": "4"
+}

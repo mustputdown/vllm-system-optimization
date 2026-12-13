@@ -1,0 +1,11 @@
+{
+  "validated": true,
+  "diagnostic_only": true,
+  "gpu": "2",
+  "port": 18880,
+  "completed": 512,
+  "python_stacks_only": true,
+  "native_kernel_stacks": false,
+  "sampling_hz": 49,
+  "duration_s": 20
+}

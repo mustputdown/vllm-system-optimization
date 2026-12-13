@@ -1,0 +1,34 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt_holdout128",
+    "burst_holdout96"
+  ],
+  "acceptance": {
+    "primary": "sharegpt_holdout128",
+    "minimum_throughput_gain": 0.03,
+    "max_secondary_regression": 0.02,
+    "precision": "BF16 projection rounding retained, FP32 accumulation and activation; no quantization",
+    "default_enabled": false
+  },
+  "phases": [
+    {
+      "name": "baseline_before",
+      "budget": 2048
+    },
+    {
+      "name": "combined",
+      "budget": 2048,
+      "pairdot": true,
+      "bf16_tuned": true,
+      "repeats": 3
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048
+    }
+  ],
+  "design": "Four-way ablation, all math/data BF16 with FP32 paired projection accumulation, unmodified requests. All shape configs warmed before graph capture.",
+  "heldout": "Disjoint IDs and prompt text, frozen source/routing, 12rps vs development16rps and fresh burst96; no retuning, no new quality claim from ShareGPT."
+}

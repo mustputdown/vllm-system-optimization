@@ -1,0 +1,7 @@
+{
+  "linear_weight_bytes_estimate": 14140571648,
+  "linear_weight_GiB_estimate": 13.16943359375,
+  "copy_bandwidth_GB_s": 942.9640550662276,
+  "weight_stream_reference_ms": 14.99587558192434,
+  "assumptions": "bf16 dense linear weights read once per step; exclude full input embedding, KV traffic, caching and extra traffic; calibration reference, not hardware-counter proof"
+}

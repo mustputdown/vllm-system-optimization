@@ -1,0 +1,30 @@
+{
+  "refined_interval_req_s": [
+    15,
+    16
+  ],
+  "baseline_runs_at_16": 4,
+  "expanded_kv_runs_at_16": 3,
+  "restoration_observed": true,
+  "hypothesis_supported": true,
+  "output_throughput": {
+    "baseline_mean": 2682.5294214917312,
+    "expanded_kv_mean": 2788.042499834407,
+    "relative_change": 0.03933342818063146
+  },
+  "p95_ttft_ms": {
+    "baseline_mean": 1873.261192429345,
+    "expanded_kv_mean": 231.33359109051526,
+    "relative_change": -0.8765075623060821
+  },
+  "p95_tpot_ms": {
+    "baseline_mean": 52.79617338603708,
+    "expanded_kv_mean": 49.815738229404474,
+    "relative_change": -0.05645172681058053
+  },
+  "p95_e2el_ms": {
+    "baseline_mean": 19084.066607500426,
+    "expanded_kv_mean": 18082.346269108042,
+    "relative_change": -0.05248987854604781
+  }
+}

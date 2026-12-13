@@ -1,0 +1,1384 @@
+[
+  {
+    "phase": "baseline",
+    "device_properties": [
+      {
+        "id": 0,
+        "name": "NVIDIA GeForce RTX 4090",
+        "totalGlobalMem": 25261047808,
+        "computeMajor": 8,
+        "computeMinor": 9,
+        "maxThreadsPerBlock": 1024,
+        "maxThreadsPerMultiprocessor": 1536,
+        "regsPerBlock": 65536,
+        "warpSize": 32,
+        "sharedMemPerBlock": 49152,
+        "numSms": 128,
+        "regsPerMultiprocessor": 65536,
+        "sharedMemPerBlockOptin": 101376,
+        "sharedMemPerMultiprocessor": 102400
+      }
+    ],
+    "kernels": [
+      {
+        "name": "ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f_tn",
+        "resources": {
+          "registers per thread": 230,
+          "shared memory": 32768,
+          "blocks per SM": 13.875,
+          "warps per SM": 55.5,
+          "grid": [
+            592,
+            1,
+            3
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 3416,
+        "duration_us": 1189727.4639999985,
+        "mean_us": 348.28087353629934
+      },
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)",
+        "resources": {
+          "registers per thread": 88,
+          "shared memory": 49152,
+          "blocks per SM": 7.0,
+          "warps per SM": 28.0,
+          "grid": [
+            16,
+            7,
+            8
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 3416,
+        "duration_us": 610169.9460000005,
+        "mean_us": 178.62117857142871
+      },
+      {
+        "name": "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, true, false, false, false>(flash::Flash_fwd_params)",
+        "resources": {
+          "registers per thread": 255,
+          "shared memory": 81920,
+          "blocks per SM": 4.0,
+          "warps per SM": 16.0,
+          "grid": [
+            1,
+            128,
+            4
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 3416,
+        "duration_us": 359894.88000000006,
+        "mean_us": 105.35564402810306
+      },
+      {
+        "name": "ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f_tn",
+        "resources": {
+          "registers per thread": 230,
+          "shared memory": 32768,
+          "blocks per SM": 18.5625,
+          "warps per SM": 74.25,
+          "grid": [
+            2376,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 122,
+        "duration_us": 155444.54600000006,
+        "mean_us": 1274.13562295082
+      },
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)",
+        "resources": {
+          "registers per thread": 88,
+          "shared memory": 49152,
+          "blocks per SM": 6.75,
+          "warps per SM": 27.0,
+          "grid": [
+            16,
+            9,
+            6
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 3416,
+        "duration_us": 152007.65000000014,
+        "mean_us": 44.498726580796294
+      },
+      {
+        "name": "ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn",
+        "resources": {
+          "registers per thread": 146,
+          "shared memory": 81920,
+          "blocks per SM": 0.875,
+          "warps per SM": 3.5,
+          "grid": [
+            56,
+            2,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 3416,
+        "duration_us": 116089.33299999987,
+        "mean_us": 33.983996779859446
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 28.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 58
+        },
+        "count": 6832,
+        "duration_us": 19138.555000000222,
+        "mean_us": 2.8013107435597515
+      },
+      {
+        "name": "triton_poi_fused_mul_silu_1",
+        "resources": {
+          "registers per thread": 33,
+          "shared memory": 0,
+          "blocks per SM": 18.5,
+          "warps per SM": 74.0,
+          "grid": [
+            2368,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 3416,
+        "duration_us": 14110.578999999767,
+        "mean_us": 4.130731557376981
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_2",
+        "resources": {
+          "registers per thread": 38,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 3294,
+        "duration_us": 13604.729999999814,
+        "mean_us": 4.130154826958049
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_0",
+        "resources": {
+          "registers per thread": 34,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 3416,
+        "duration_us": 9841.950000000059,
+        "mean_us": 2.881132903981282
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "resources": {
+          "registers per thread": 35,
+          "shared memory": 0,
+          "blocks per SM": 297.0,
+          "warps per SM": 1188.0,
+          "grid": [
+            38016,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 122,
+        "duration_us": 9757.377,
+        "mean_us": 79.9785
+      },
+      {
+        "name": "void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*)",
+        "resources": {
+          "registers per thread": 44,
+          "shared memory": 0,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 3416,
+        "duration_us": 7408.45100000009,
+        "mean_us": 2.1687502927400732
+      },
+      {
+        "name": "triton_poi_fused_cat_3",
+        "resources": {
+          "registers per thread": 47,
+          "shared memory": 0,
+          "blocks per SM": 3.5,
+          "warps per SM": 14.0,
+          "grid": [
+            448,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 29
+        },
+        "count": 3294,
+        "duration_us": 6862.423999999846,
+        "mean_us": 2.0833102610807064
+      },
+      {
+        "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::ArgMaxOps<float>, unsigned int, long, 4, 4> >(at::native::ReduceOp<float, at::native::ArgMaxOps<float>, unsigned int, long, 4, 4>)",
+        "resources": {
+          "registers per thread": 36,
+          "shared memory": 8208,
+          "blocks per SM": 3.0,
+          "warps per SM": 48.0,
+          "grid": [
+            128,
+            3,
+            1
+          ],
+          "block": [
+            32,
+            16,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 122,
+        "duration_us": 6111.960999999999,
+        "mean_us": 50.09804098360655
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 0.109375,
+          "warps per SM": 0.4375,
+          "grid": [
+            14,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 1
+        },
+        "count": 3416,
+        "duration_us": 5811.925000000161,
+        "mean_us": 1.7013831967213586
+      },
+      {
+        "name": "triton_poi_fused_view_5",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 56.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 3294,
+        "duration_us": 4250.764000000102,
+        "mean_us": 1.2904565877353071
+      },
+      {
+        "name": "triton_poi_fused_cat_4",
+        "resources": {
+          "registers per thread": 46,
+          "shared memory": 0,
+          "blocks per SM": 0.5,
+          "warps per SM": 2.0,
+          "grid": [
+            64,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 4
+        },
+        "count": 3294,
+        "duration_us": 4185.552000000116,
+        "mean_us": 1.2706593806922029
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_2",
+        "resources": {
+          "registers per thread": 37,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 122,
+        "duration_us": 483.36099999999993,
+        "mean_us": 3.961975409836065
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_embedding_mean_mul_pow_rsqrt_0",
+        "resources": {
+          "registers per thread": 32,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 122,
+        "duration_us": 463.74700000000007,
+        "mean_us": 3.8012049180327874
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1})",
+        "resources": {
+          "registers per thread": 36,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 28.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 58
+        },
+        "count": 122,
+        "duration_us": 450.97700000000066,
+        "mean_us": 3.696532786885251
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "resources": {
+          "registers per thread": 36,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 122,
+        "duration_us": 208.5139999999999,
+        "mean_us": 1.7091311475409827
+      },
+      {
+        "name": "triton_poi_fused_cat_1",
+        "resources": {
+          "registers per thread": 47,
+          "shared memory": 0,
+          "blocks per SM": 3.5,
+          "warps per SM": 14.0,
+          "grid": [
+            448,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 29
+        },
+        "count": 122,
+        "duration_us": 203.71199999999973,
+        "mean_us": 1.6697704918032765
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#3}::operator()() const::{lambda(int)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#3}::operator()() const::{lambda(int)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "resources": {
+          "registers per thread": 33,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 122,
+        "duration_us": 171.5529999999998,
+        "mean_us": 1.4061721311475393
+      },
+      {
+        "name": "triton_poi_fused_view_3",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 56.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 122,
+        "duration_us": 155.5860000000001,
+        "mean_us": 1.275295081967214
+      },
+      {
+        "name": "triton_poi_fused_cat_2",
+        "resources": {
+          "registers per thread": 46,
+          "shared memory": 0,
+          "blocks per SM": 0.5,
+          "warps per SM": 2.0,
+          "grid": [
+            64,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 4
+        },
+        "count": 122,
+        "duration_us": 152.80100000000002,
+        "mean_us": 1.2524672131147543
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>, 8, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "resources": {
+          "registers per thread": 19,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 122,
+        "duration_us": 115.39199999999974,
+        "mean_us": 0.9458360655737683
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<2, at::native::FillFunctor<long>, std::array<char*, 1ul> >(int, at::native::FillFunctor<long>, std::array<char*, 1ul>)",
+        "resources": {
+          "registers per thread": 22,
+          "shared memory": 0,
+          "blocks per SM": 0.015625,
+          "warps per SM": 0.0625,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 122,
+        "duration_us": 109.56900000000007,
+        "mean_us": 0.8981065573770498
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul> >(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 122,
+        "duration_us": 103.71199999999993,
+        "mean_us": 0.8500983606557372
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::FillFunctor<int>, std::array<char*, 1ul>, 8, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 122,
+        "duration_us": 102.27199999999986,
+        "mean_us": 0.838295081967212
+      }
+    ],
+    "note": "Register/shared memory/grid are launch metadata. Any estimated occupancy is an estimate, not measured SM/DRAM PMU utilization."
+  },
+  {
+    "phase": "tuned",
+    "device_properties": [
+      {
+        "id": 0,
+        "name": "NVIDIA GeForce RTX 4090",
+        "totalGlobalMem": 25261047808,
+        "computeMajor": 8,
+        "computeMinor": 9,
+        "maxThreadsPerBlock": 1024,
+        "maxThreadsPerMultiprocessor": 1536,
+        "regsPerBlock": 65536,
+        "warpSize": 32,
+        "sharedMemPerBlock": 49152,
+        "numSms": 128,
+        "regsPerMultiprocessor": 65536,
+        "sharedMemPerBlockOptin": 101376,
+        "sharedMemPerMultiprocessor": 102400
+      }
+    ],
+    "kernels": [
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)",
+        "resources": {
+          "registers per thread": 88,
+          "shared memory": 49152,
+          "blocks per SM": 9.25,
+          "warps per SM": 37.0,
+          "grid": [
+            16,
+            74,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 3556,
+        "duration_us": 1133051.9650000024,
+        "mean_us": 318.6310362767161
+      },
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)",
+        "resources": {
+          "registers per thread": 88,
+          "shared memory": 49152,
+          "blocks per SM": 7.0,
+          "warps per SM": 28.0,
+          "grid": [
+            16,
+            7,
+            8
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 3556,
+        "duration_us": 619884.2630000003,
+        "mean_us": 174.32065888638928
+      },
+      {
+        "name": "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, true, false, false, false>(flash::Flash_fwd_params)",
+        "resources": {
+          "registers per thread": 255,
+          "shared memory": 81920,
+          "blocks per SM": 4.0,
+          "warps per SM": 16.0,
+          "grid": [
+            1,
+            128,
+            4
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 3556,
+        "duration_us": 378979.3849999996,
+        "mean_us": 106.57463020247458
+      },
+      {
+        "name": "ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f_tn",
+        "resources": {
+          "registers per thread": 230,
+          "shared memory": 32768,
+          "blocks per SM": 18.5625,
+          "warps per SM": 74.25,
+          "grid": [
+            2376,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 127,
+        "duration_us": 161364.472,
+        "mean_us": 1270.5863937007875
+      },
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)",
+        "resources": {
+          "registers per thread": 88,
+          "shared memory": 49152,
+          "blocks per SM": 6.75,
+          "warps per SM": 27.0,
+          "grid": [
+            16,
+            9,
+            6
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 17
+        },
+        "count": 3556,
+        "duration_us": 159035.93699999954,
+        "mean_us": 44.72326687289076
+      },
+      {
+        "name": "ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn",
+        "resources": {
+          "registers per thread": 146,
+          "shared memory": 81920,
+          "blocks per SM": 0.875,
+          "warps per SM": 3.5,
+          "grid": [
+            56,
+            2,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 3556,
+        "duration_us": 118543.56799999988,
+        "mean_us": 33.33621147356577
+      },
+      {
+        "name": "triton_poi_fused_mul_silu_1",
+        "resources": {
+          "registers per thread": 33,
+          "shared memory": 0,
+          "blocks per SM": 18.5,
+          "warps per SM": 74.0,
+          "grid": [
+            2368,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 3556,
+        "duration_us": 28530.851999999843,
+        "mean_us": 8.023299212598381
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 28.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 58
+        },
+        "count": 7112,
+        "duration_us": 19416.642000000153,
+        "mean_us": 2.730124015748053
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_2",
+        "resources": {
+          "registers per thread": 38,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 3429,
+        "duration_us": 14103.017999999816,
+        "mean_us": 4.11286614173223
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_0",
+        "resources": {
+          "registers per thread": 34,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 3556,
+        "duration_us": 10473.629000000052,
+        "mean_us": 2.9453399887514204
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "resources": {
+          "registers per thread": 35,
+          "shared memory": 0,
+          "blocks per SM": 297.0,
+          "warps per SM": 1188.0,
+          "grid": [
+            38016,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 127,
+        "duration_us": 10104.32,
+        "mean_us": 79.56157480314961
+      },
+      {
+        "name": "void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*)",
+        "resources": {
+          "registers per thread": 44,
+          "shared memory": 0,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 3556,
+        "duration_us": 7728.384000000125,
+        "mean_us": 2.1733363329584154
+      },
+      {
+        "name": "triton_poi_fused_cat_3",
+        "resources": {
+          "registers per thread": 47,
+          "shared memory": 0,
+          "blocks per SM": 3.5,
+          "warps per SM": 14.0,
+          "grid": [
+            448,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 29
+        },
+        "count": 3429,
+        "duration_us": 7178.288999999877,
+        "mean_us": 2.093405949256307
+      },
+      {
+        "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::ArgMaxOps<float>, unsigned int, long, 4, 4> >(at::native::ReduceOp<float, at::native::ArgMaxOps<float>, unsigned int, long, 4, 4>)",
+        "resources": {
+          "registers per thread": 36,
+          "shared memory": 8208,
+          "blocks per SM": 3.0,
+          "warps per SM": 48.0,
+          "grid": [
+            128,
+            3,
+            1
+          ],
+          "block": [
+            32,
+            16,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 127,
+        "duration_us": 6401.973999999997,
+        "mean_us": 50.409244094488166
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 0.109375,
+          "warps per SM": 0.4375,
+          "grid": [
+            14,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 1
+        },
+        "count": 3556,
+        "duration_us": 5912.534000000162,
+        "mean_us": 1.6626923509561762
+      },
+      {
+        "name": "triton_poi_fused_view_5",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 56.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 3429,
+        "duration_us": 4442.603000000071,
+        "mean_us": 1.2955972586760196
+      },
+      {
+        "name": "triton_poi_fused_cat_4",
+        "resources": {
+          "registers per thread": 46,
+          "shared memory": 0,
+          "blocks per SM": 0.5,
+          "warps per SM": 2.0,
+          "grid": [
+            64,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 4
+        },
+        "count": 3429,
+        "duration_us": 4370.062000000069,
+        "mean_us": 1.2744421114027615
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_2",
+        "resources": {
+          "registers per thread": 37,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 127,
+        "duration_us": 506.051,
+        "mean_us": 3.9846535433070867
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_embedding_mean_mul_pow_rsqrt_0",
+        "resources": {
+          "registers per thread": 32,
+          "shared memory": 64,
+          "blocks per SM": 1.0,
+          "warps per SM": 16.0,
+          "grid": [
+            128,
+            1,
+            1
+          ],
+          "block": [
+            512,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 33
+        },
+        "count": 127,
+        "duration_us": 480.0000000000002,
+        "mean_us": 3.77952755905512
+      },
+      {
+        "name": "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<2> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&)::{lambda(int)#1})",
+        "resources": {
+          "registers per thread": 36,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 28.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 58
+        },
+        "count": 127,
+        "duration_us": 457.88800000000055,
+        "mean_us": 3.6054173228346498
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#4}::operator()() const::{lambda(long)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "resources": {
+          "registers per thread": 36,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 127,
+        "duration_us": 220.51299999999998,
+        "mean_us": 1.7363228346456692
+      },
+      {
+        "name": "triton_poi_fused_cat_1",
+        "resources": {
+          "registers per thread": 47,
+          "shared memory": 0,
+          "blocks per SM": 3.5,
+          "warps per SM": 14.0,
+          "grid": [
+            448,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 29
+        },
+        "count": 127,
+        "duration_us": 213.3119999999996,
+        "mean_us": 1.6796220472440915
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#3}::operator()() const::{lambda(int)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#3}::operator()() const::{lambda(int)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        "resources": {
+          "registers per thread": 33,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 127,
+        "duration_us": 178.62599999999995,
+        "mean_us": 1.4065039370078736
+      },
+      {
+        "name": "triton_poi_fused_view_3",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 7.0,
+          "warps per SM": 56.0,
+          "grid": [
+            896,
+            1,
+            1
+          ],
+          "block": [
+            256,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 100
+        },
+        "count": 127,
+        "duration_us": 162.01700000000005,
+        "mean_us": 1.2757244094488194
+      },
+      {
+        "name": "triton_poi_fused_cat_2",
+        "resources": {
+          "registers per thread": 46,
+          "shared memory": 0,
+          "blocks per SM": 0.5,
+          "warps per SM": 2.0,
+          "grid": [
+            64,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 4
+        },
+        "count": 127,
+        "duration_us": 159.265,
+        "mean_us": 1.2540551181102362
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>, 8, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::CUDAFunctorOnSelf_add<int>, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "resources": {
+          "registers per thread": 19,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 127,
+        "duration_us": 120.70399999999975,
+        "mean_us": 0.9504251968503917
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<2, at::native::FillFunctor<long>, std::array<char*, 1ul> >(int, at::native::FillFunctor<long>, std::array<char*, 1ul>)",
+        "resources": {
+          "registers per thread": 22,
+          "shared memory": 0,
+          "blocks per SM": 0.015625,
+          "warps per SM": 0.0625,
+          "grid": [
+            2,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 127,
+        "duration_us": 115.392,
+        "mean_us": 0.9085984251968504
+      },
+      {
+        "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul> >(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 127,
+        "duration_us": 108.80099999999997,
+        "mean_us": 0.8567007874015746
+      },
+      {
+        "name": "void at::native::unrolled_elementwise_kernel<at::native::FillFunctor<int>, std::array<char*, 1ul>, 8, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>, TrivialOffsetCalculator<0, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithoutCast, at::native::memory::StoreWithoutCast)",
+        "resources": {
+          "registers per thread": 16,
+          "shared memory": 0,
+          "blocks per SM": 0.007812,
+          "warps per SM": 0.03125,
+          "grid": [
+            1,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 0
+        },
+        "count": 127,
+        "duration_us": 107.35999999999983,
+        "mean_us": 0.8453543307086601
+      }
+    ],
+    "note": "Register/shared memory/grid are launch metadata. Any estimated occupancy is an estimate, not measured SM/DRAM PMU utilization."
+  }
+]

@@ -1,0 +1,1344 @@
+{
+  "timings": [
+    {
+      "batch": 1,
+      "variant": "baseline",
+      "mean_ms": 0.03078144073486328,
+      "dtype": "torch.bfloat16",
+      "vocab": 152064
+    },
+    {
+      "batch": 1,
+      "variant": "patched",
+      "mean_ms": 0.023019518852233887,
+      "dtype": "torch.bfloat16",
+      "vocab": 152064
+    },
+    {
+      "batch": 32,
+      "variant": "baseline",
+      "mean_ms": 0.03121023893356323,
+      "dtype": "torch.bfloat16",
+      "vocab": 152064
+    },
+    {
+      "batch": 32,
+      "variant": "patched",
+      "mean_ms": 0.023098878860473633,
+      "dtype": "torch.bfloat16",
+      "vocab": 152064
+    },
+    {
+      "batch": 128,
+      "variant": "baseline",
+      "mean_ms": 0.1599078369140625,
+      "dtype": "torch.bfloat16",
+      "vocab": 152064
+    },
+    {
+      "batch": 128,
+      "variant": "patched",
+      "mean_ms": 0.025924479961395262,
+      "dtype": "torch.bfloat16",
+      "vocab": 152064
+    }
+  ],
+  "checks": [
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "case": "random",
+      "passed": true
+    },
+    {
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "case": "random_sampling",
+      "passed": true
+    }
+  ]
+}

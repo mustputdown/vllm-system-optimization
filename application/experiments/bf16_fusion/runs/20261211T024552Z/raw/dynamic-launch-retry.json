@@ -1,0 +1,6 @@
+{
+  "initial": "validation passed, service not started",
+  "error": "EADDRINUSE at preflight bind localhost:18880",
+  "retry": "localhost:18882; all child clients use same PORT environment",
+  "system_configuration_changed": false
+}

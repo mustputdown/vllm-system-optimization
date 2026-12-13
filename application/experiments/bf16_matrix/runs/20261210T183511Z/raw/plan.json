@@ -1,0 +1,10 @@
+{
+ "repeats":2,"step_target_ms":35,
+ "workloads":["sharegpt512","decode1","decode64","phase_shift96"],
+ "acceptance":{"primary":"sharegpt512","minimum_throughput_gain":0.03,"max_secondary_regression":0.02,"precision":"BF16 weights/inputs/outputs, selected algorithms FP32 compute and FP32 split-K reductions only; no lossy quantization"},
+ "phases":[
+  {"name":"baseline_before","budget":2048,"quality":true},
+  {"name":"bf16_tuned","budget":2048,"bf16_tuned":true,"repeats":3,"quality":true},
+  {"name":"baseline_after","budget":2048,"quality":true}
+ ]
+}

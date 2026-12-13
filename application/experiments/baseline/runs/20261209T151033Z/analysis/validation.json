@@ -1,0 +1,51 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "file": "rate-1_rep-1.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-1_rep-2.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-1_rep-3.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-2_rep-1.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-2_rep-2.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-2_rep-3.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-4_rep-1.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-4_rep-2.json",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "file": "rate-4_rep-3.json",
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "scope": "request counts, errors, input/output token totals and per-request lengths; not answer quality or isolation proof"
+}

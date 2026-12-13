@@ -1,0 +1,22 @@
+{
+  "restoration_measured": true,
+  "baseline_mean": {
+    "output_throughput": 2773.31796902486,
+    "p95_ttft_ms": 225.3738641156815,
+    "p95_tpot_ms": 53.0221890160117,
+    "p95_e2el_ms": 18867.528695910005,
+    "preemptions": 0.0
+  },
+  "candidates": [
+    {
+      "phase": "source_fastpath",
+      "token_budget": 2048,
+      "relative_change": {
+        "output_throughput": -0.00042995636941434157,
+        "p95_ttft_ms": -0.014848112830442184,
+        "p95_tpot_ms": 0.004514517747832292,
+        "p95_e2el_ms": 0.00444154595700974
+      }
+    }
+  ]
+}

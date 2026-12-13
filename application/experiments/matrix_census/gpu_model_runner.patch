@@ -1,0 +1,71 @@
+--- /HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py
++++ local/gpu_model_runner.py
+@@ -17,6 +17,7 @@
+ from tqdm import tqdm
+ 
+ import vllm.envs as envs
++from application.experiments.matrix_census.hooks import begin as study_begin
+ from vllm.attention import Attention, AttentionType
+ from vllm.attention.backends.abstract import AttentionBackend
+ from vllm.attention.layers.chunked_local_attention import ChunkedLocalAttention
+@@ -1508,6 +1509,7 @@
+         intermediate_tensors: Optional[IntermediateTensors] = None,
+     ) -> Union[ModelRunnerOutput, IntermediateTensors]:
+         self._update_states(scheduler_output)
++        _study = study_begin(self, scheduler_output)
+         if not scheduler_output.total_num_scheduled_tokens:
+             if not has_kv_transfer_group():
+                 # Return empty ModelRunnerOutput if there's no work to do.
+@@ -1516,10 +1518,11 @@
+             return self.kv_connector_no_forward(scheduler_output,
+                                                 self.vllm_config)
+ 
+-        # Prepare the decoder inputs.
+-        (attn_metadata, logits_indices, spec_decode_metadata,
+-         num_scheduled_tokens_np, spec_decode_common_attn_metadata,
+-         max_query_len) = (self._prepare_inputs(scheduler_output))
++        with _study.cpu("prepare"):
++            # Prepare the decoder inputs.
++            (attn_metadata, logits_indices, spec_decode_metadata,
++             num_scheduled_tokens_np, spec_decode_common_attn_metadata,
++             max_query_len) = (self._prepare_inputs(scheduler_output))
+ 
+         num_scheduled_tokens = scheduler_output.total_num_scheduled_tokens
+         if (self.compilation_config.cudagraph_mode != CUDAGraphMode.NONE
+@@ -1599,7 +1602,7 @@
+ 
+         # Run the model.
+         # Use persistent buffers for CUDA graphs.
+-        with set_forward_context(
++        with _study.model(num_input_tokens, cudagraph_runtime_mode, max_query_len), set_forward_context(
+                 attn_metadata,
+                 self.vllm_config,
+                 num_tokens=num_input_tokens,
+@@ -1644,7 +1647,8 @@
+                                   num_scheduled_tokens_np, kv_connector_output)
+ 
+             sample_hidden_states = hidden_states[logits_indices]
+-            logits = self.model.compute_logits(sample_hidden_states, None)
++            with _study.head(sample_hidden_states.shape[0]):
++                logits = self.model.compute_logits(sample_hidden_states, None)
+         if broadcast_pp_output:
+             model_output_broadcast_data = {
+                 "logits": logits.contiguous(),
+@@ -1730,7 +1734,8 @@
+         max_gen_len = sampled_token_ids.shape[-1]
+         if max_gen_len == 1:
+             # No spec decode tokens.
+-            valid_sampled_token_ids = sampled_token_ids.tolist()
++            with _study.cpu("readback"):
++                valid_sampled_token_ids = sampled_token_ids.tolist()
+         else:
+             # Includes spec decode tokens.
+             valid_sampled_token_ids = self.rejection_sampler.parse_output(
+@@ -1782,6 +1787,7 @@
+             )
+ 
+         self.eplb_step()
++        _study.finish()
+ 
+         return ModelRunnerOutput(
+             req_ids=self.input_batch.req_ids,

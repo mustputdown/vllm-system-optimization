@@ -1,0 +1,3 @@
+{
+  "reason": "Initial baseline overlapped independent NUMA-transfer calibration on another GPU. Exclude entire preliminary run and rerun serialized to avoid self-induced host/PCIe contention."
+}

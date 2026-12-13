@@ -1,0 +1,218 @@
+[
+  {
+    "phase": "baseline_before",
+    "file": "sharegpt128-rep1.json",
+    "exact_text_matches": 128,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_before",
+    "file": "sharegpt128-rep2.json",
+    "exact_text_matches": 43,
+    "requests": 128
+  },
+  {
+    "phase": "dirty_rows",
+    "file": "sharegpt128-rep1.json",
+    "exact_text_matches": 55,
+    "requests": 128
+  },
+  {
+    "phase": "dirty_rows",
+    "file": "sharegpt128-rep2.json",
+    "exact_text_matches": 48,
+    "requests": 128
+  },
+  {
+    "phase": "static_512",
+    "file": "sharegpt128-rep1.json",
+    "exact_text_matches": 37,
+    "requests": 128
+  },
+  {
+    "phase": "static_512",
+    "file": "sharegpt128-rep2.json",
+    "exact_text_matches": 40,
+    "requests": 128
+  },
+  {
+    "phase": "static_4096",
+    "file": "sharegpt128-rep1.json",
+    "exact_text_matches": 49,
+    "requests": 128
+  },
+  {
+    "phase": "static_4096",
+    "file": "sharegpt128-rep2.json",
+    "exact_text_matches": 45,
+    "requests": 128
+  },
+  {
+    "phase": "adaptive",
+    "file": "sharegpt128-rep1.json",
+    "exact_text_matches": 39,
+    "requests": 128
+  },
+  {
+    "phase": "adaptive",
+    "file": "sharegpt128-rep2.json",
+    "exact_text_matches": 33,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_after",
+    "file": "sharegpt128-rep1.json",
+    "exact_text_matches": 50,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_after",
+    "file": "sharegpt128-rep2.json",
+    "exact_text_matches": 44,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 64,
+    "requests": 64
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 64,
+    "requests": 64
+  },
+  {
+    "phase": "dirty_rows",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "dirty_rows",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 64,
+    "requests": 64
+  },
+  {
+    "phase": "static_512",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 2,
+    "requests": 64
+  },
+  {
+    "phase": "static_512",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 2,
+    "requests": 64
+  },
+  {
+    "phase": "static_4096",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 8,
+    "requests": 64
+  },
+  {
+    "phase": "static_4096",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 1,
+    "requests": 64
+  },
+  {
+    "phase": "adaptive",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 1,
+    "requests": 64
+  },
+  {
+    "phase": "adaptive",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 1,
+    "requests": 64
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 64,
+    "requests": 64
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 64,
+    "requests": 64
+  },
+  {
+    "phase": "baseline_before",
+    "file": "phase_shift96-rep1.json",
+    "exact_text_matches": 96,
+    "requests": 96
+  },
+  {
+    "phase": "baseline_before",
+    "file": "phase_shift96-rep2.json",
+    "exact_text_matches": 36,
+    "requests": 96
+  },
+  {
+    "phase": "dirty_rows",
+    "file": "phase_shift96-rep1.json",
+    "exact_text_matches": 16,
+    "requests": 96
+  },
+  {
+    "phase": "dirty_rows",
+    "file": "phase_shift96-rep2.json",
+    "exact_text_matches": 17,
+    "requests": 96
+  },
+  {
+    "phase": "static_512",
+    "file": "phase_shift96-rep1.json",
+    "exact_text_matches": 16,
+    "requests": 96
+  },
+  {
+    "phase": "static_512",
+    "file": "phase_shift96-rep2.json",
+    "exact_text_matches": 16,
+    "requests": 96
+  },
+  {
+    "phase": "static_4096",
+    "file": "phase_shift96-rep1.json",
+    "exact_text_matches": 16,
+    "requests": 96
+  },
+  {
+    "phase": "static_4096",
+    "file": "phase_shift96-rep2.json",
+    "exact_text_matches": 16,
+    "requests": 96
+  },
+  {
+    "phase": "adaptive",
+    "file": "phase_shift96-rep1.json",
+    "exact_text_matches": 16,
+    "requests": 96
+  },
+  {
+    "phase": "adaptive",
+    "file": "phase_shift96-rep2.json",
+    "exact_text_matches": 20,
+    "requests": 96
+  },
+  {
+    "phase": "baseline_after",
+    "file": "phase_shift96-rep1.json",
+    "exact_text_matches": 35,
+    "requests": 96
+  },
+  {
+    "phase": "baseline_after",
+    "file": "phase_shift96-rep2.json",
+    "exact_text_matches": 17,
+    "requests": 96
+  }
+]

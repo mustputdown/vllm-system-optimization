@@ -1,0 +1,4 @@
+{"seed":20261209,"requests_per_run":512,"phases":[
+{"name":"baseline_before","quantization":null,"quality":true,"gpu_memory_utilization":0.9,"max_num_batched_tokens":2048,"rates":[16],"repeats":2},
+{"name":"fp8_candidate","quantization":"fp8","quality":true,"gpu_memory_utilization":0.9,"max_num_batched_tokens":2048,"rates":[16],"repeats":2},
+{"name":"baseline_after","quantization":null,"quality":false,"gpu_memory_utilization":0.9,"max_num_batched_tokens":2048,"rates":[16],"repeats":2}]}

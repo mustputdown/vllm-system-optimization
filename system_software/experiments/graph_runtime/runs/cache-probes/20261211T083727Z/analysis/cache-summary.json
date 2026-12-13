@@ -1,0 +1,111 @@
+{
+  "rows": [
+    {
+      "pattern": "constant",
+      "median_saved_ns_per_call": 142.70276,
+      "estimated_saved_ms_per_29piece_step": 0.00413838004,
+      "base_median_ns": 680.38755,
+      "candidate_median_ns": 534.64451
+    },
+    {
+      "pattern": "observed",
+      "median_saved_ns_per_call": 43.261600000000044,
+      "estimated_saved_ms_per_29piece_step": 0.0012545864000000012,
+      "base_median_ns": 681.01012,
+      "candidate_median_ns": 636.36451
+    }
+  ],
+  "behavior_checks": [
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        64,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        64,
+        true
+      ],
+      "mode": "PIECEWISE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "NONE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "direct"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "FULL",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "direct"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": true,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": true,
+      "pointer": 101,
+      "outcome": [
+        "assert"
+      ]
+    }
+  ],
+  "capture_transition_checked": true
+}

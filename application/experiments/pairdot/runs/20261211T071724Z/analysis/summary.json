@@ -1,0 +1,1512 @@
+{
+  "run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z",
+  "comparisons": [
+    {
+      "workload": "sharegpt512",
+      "phase": "lt_only",
+      "baseline": {
+        "output_token_throughput": 2944.5601280400706,
+        "p95_ttft_ms": 225.63771831337363,
+        "p95_tpot_ms": 57.716173964350276,
+        "p95_e2e_ms": 19923.301374650327
+      },
+      "candidate": {
+        "output_token_throughput": 2925.6111898132935,
+        "p95_ttft_ms": 429.4812814914621,
+        "p95_tpot_ms": 58.77992366712053,
+        "p95_e2e_ms": 20143.672620295547
+      },
+      "relative": {
+        "output_token_throughput": -0.00643523562189563,
+        "p95_ttft_ms": 0.9034108512610615,
+        "p95_tpot_ms": 0.018430703730072384,
+        "p95_e2e_ms": 0.011060980381776053
+      },
+      "candidate_all_above_all_controls": false,
+      "candidate_raw_tps": [
+        2939.5247341031272,
+        2911.69764552346
+      ],
+      "control_raw_tps": [
+        2939.929757719266,
+        2937.954569879935,
+        2950.674421867055,
+        2949.681762694026
+      ]
+    },
+    {
+      "workload": "sharegpt512",
+      "phase": "pairdot_only",
+      "baseline": {
+        "output_token_throughput": 2944.5601280400706,
+        "p95_ttft_ms": 225.63771831337363,
+        "p95_tpot_ms": 57.716173964350276,
+        "p95_e2e_ms": 19923.301374650327
+      },
+      "candidate": {
+        "output_token_throughput": 2986.9195098090577,
+        "p95_ttft_ms": 208.54712352156633,
+        "p95_tpot_ms": 51.808150009672474,
+        "p95_e2e_ms": 18219.671384245157
+      },
+      "relative": {
+        "output_token_throughput": 0.014385639935015293,
+        "p95_ttft_ms": -0.07574351894514053,
+        "p95_tpot_ms": -0.10236340264562627,
+        "p95_e2e_ms": -0.08550942227741465
+      },
+      "candidate_all_above_all_controls": true,
+      "candidate_raw_tps": [
+        2985.108028890168,
+        2988.730990727947
+      ],
+      "control_raw_tps": [
+        2939.929757719266,
+        2937.954569879935,
+        2950.674421867055,
+        2949.681762694026
+      ]
+    },
+    {
+      "workload": "sharegpt512",
+      "phase": "combined",
+      "baseline": {
+        "output_token_throughput": 2944.5601280400706,
+        "p95_ttft_ms": 225.63771831337363,
+        "p95_tpot_ms": 57.716173964350276,
+        "p95_e2e_ms": 19923.301374650327
+      },
+      "candidate": {
+        "output_token_throughput": 2992.144736069792,
+        "p95_ttft_ms": 205.58403841375062,
+        "p95_tpot_ms": 51.37467512297625,
+        "p95_e2e_ms": 18101.63062647916
+      },
+      "relative": {
+        "output_token_throughput": 0.01616017536085912,
+        "p95_ttft_ms": -0.08887556588288026,
+        "p95_tpot_ms": -0.10987386040680724,
+        "p95_e2e_ms": -0.09143418120899349
+      },
+      "candidate_all_above_all_controls": true,
+      "candidate_raw_tps": [
+        2997.565540004798,
+        2990.282443206471,
+        2988.586224998107
+      ],
+      "control_raw_tps": [
+        2939.929757719266,
+        2937.954569879935,
+        2950.674421867055,
+        2949.681762694026
+      ]
+    },
+    {
+      "workload": "decode1",
+      "phase": "lt_only",
+      "baseline": {
+        "output_token_throughput": 61.65793171069872,
+        "p95_ttft_ms": 38.377530756406486,
+        "p95_tpot_ms": 16.158886978162002,
+        "p95_e2e_ms": 6227.231243392453
+      },
+      "candidate": {
+        "output_token_throughput": 61.410830363049314,
+        "p95_ttft_ms": 38.02578803151846,
+        "p95_tpot_ms": 16.225621087218855,
+        "p95_e2e_ms": 6252.43866443634
+      },
+      "relative": {
+        "output_token_throughput": -0.004007616551408355,
+        "p95_ttft_ms": -0.009165329763413999,
+        "p95_tpot_ms": 0.004129870401782032,
+        "p95_e2e_ms": 0.00404793399484471
+      },
+      "candidate_all_above_all_controls": false,
+      "candidate_raw_tps": [
+        61.645700639350856,
+        61.17596008674777
+      ],
+      "control_raw_tps": [
+        61.69922225162618,
+        61.55898260749401,
+        61.665664891623244,
+        61.70785709205143
+      ]
+    },
+    {
+      "workload": "decode1",
+      "phase": "pairdot_only",
+      "baseline": {
+        "output_token_throughput": 61.65793171069872,
+        "p95_ttft_ms": 38.377530756406486,
+        "p95_tpot_ms": 16.158886978162002,
+        "p95_e2e_ms": 6227.231243392453
+      },
+      "candidate": {
+        "output_token_throughput": 61.64232972822029,
+        "p95_ttft_ms": 37.11143252439797,
+        "p95_tpot_ms": 16.166483863030727,
+        "p95_e2e_ms": 6228.874752065167
+      },
+      "relative": {
+        "output_token_throughput": -0.000253040964001805,
+        "p95_ttft_ms": -0.03299061213825394,
+        "p95_tpot_ms": 0.0004701366423933706,
+        "p95_e2e_ms": 0.00026392285888832134
+      },
+      "candidate_all_above_all_controls": false,
+      "candidate_raw_tps": [
+        61.72773326958789,
+        61.5569261868527
+      ],
+      "control_raw_tps": [
+        61.69922225162618,
+        61.55898260749401,
+        61.665664891623244,
+        61.70785709205143
+      ]
+    },
+    {
+      "workload": "decode1",
+      "phase": "combined",
+      "baseline": {
+        "output_token_throughput": 61.65793171069872,
+        "p95_ttft_ms": 38.377530756406486,
+        "p95_tpot_ms": 16.158886978162002,
+        "p95_e2e_ms": 6227.231243392453
+      },
+      "candidate": {
+        "output_token_throughput": 61.944668058234925,
+        "p95_ttft_ms": 38.91656423608462,
+        "p95_tpot_ms": 16.08223784585249,
+        "p95_e2e_ms": 6198.4136591975885
+      },
+      "relative": {
+        "output_token_throughput": 0.004650437333538537,
+        "p95_ttft_ms": 0.014045548763924831,
+        "p95_tpot_ms": -0.004743466082354542,
+        "p95_e2e_ms": -0.004627672085478096
+      },
+      "candidate_all_above_all_controls": true,
+      "candidate_raw_tps": [
+        61.94706607431989,
+        61.93549617768571,
+        61.95144192269917
+      ],
+      "control_raw_tps": [
+        61.69922225162618,
+        61.55898260749401,
+        61.665664891623244,
+        61.70785709205143
+      ]
+    },
+    {
+      "workload": "decode32",
+      "phase": "lt_only",
+      "baseline": {
+        "output_token_throughput": 1495.918185963703,
+        "p95_ttft_ms": 766.1195536260493,
+        "p95_tpot_ms": 20.7479738898444,
+        "p95_e2e_ms": 8209.472509619081
+      },
+      "candidate": {
+        "output_token_throughput": 1471.1779041604873,
+        "p95_ttft_ms": 778.9940818562172,
+        "p95_tpot_ms": 21.001271063683177,
+        "p95_e2e_ms": 8341.137089743279
+      },
+      "relative": {
+        "output_token_throughput": -0.016538525993838094,
+        "p95_ttft_ms": 0.016804855285617926,
+        "p95_tpot_ms": 0.012208284779207323,
+        "p95_e2e_ms": 0.016038129120954592
+      },
+      "candidate_all_above_all_controls": false,
+      "candidate_raw_tps": [
+        1482.1483077781156,
+        1460.207500542859
+      ],
+      "control_raw_tps": [
+        1497.2412394145,
+        1486.8846253629113,
+        1499.6907391482507,
+        1499.8561399291505
+      ]
+    },
+    {
+      "workload": "decode32",
+      "phase": "pairdot_only",
+      "baseline": {
+        "output_token_throughput": 1495.918185963703,
+        "p95_ttft_ms": 766.1195536260493,
+        "p95_tpot_ms": 20.7479738898444,
+        "p95_e2e_ms": 8209.472509619081
+      },
+      "candidate": {
+        "output_token_throughput": 1545.7696673128007,
+        "p95_ttft_ms": 734.4417156185955,
+        "p95_tpot_ms": 20.00692795509808,
+        "p95_e2e_ms": 7944.131969625596
+      },
+      "relative": {
+        "output_token_throughput": 0.03332500521543036,
+        "p95_ttft_ms": -0.04134842644013248,
+        "p95_tpot_ms": -0.03571654459759277,
+        "p95_e2e_ms": -0.03232126542632119
+      },
+      "candidate_all_above_all_controls": true,
+      "candidate_raw_tps": [
+        1544.6389253291209,
+        1546.9004092964803
+      ],
+      "control_raw_tps": [
+        1497.2412394145,
+        1486.8846253629113,
+        1499.6907391482507,
+        1499.8561399291505
+      ]
+    },
+    {
+      "workload": "decode32",
+      "phase": "combined",
+      "baseline": {
+        "output_token_throughput": 1495.918185963703,
+        "p95_ttft_ms": 766.1195536260493,
+        "p95_tpot_ms": 20.7479738898444,
+        "p95_e2e_ms": 8209.472509619081
+      },
+      "candidate": {
+        "output_token_throughput": 1543.7453205515503,
+        "p95_ttft_ms": 733.5826913127676,
+        "p95_tpot_ms": 20.07564846353299,
+        "p95_e2e_ms": 7954.214116954245
+      },
+      "relative": {
+        "output_token_throughput": 0.031971758239596415,
+        "p95_ttft_ms": -0.042469693090699145,
+        "p95_tpot_ms": -0.03240438945416724,
+        "p95_e2e_ms": -0.031093153959130593
+      },
+      "candidate_all_above_all_controls": true,
+      "candidate_raw_tps": [
+        1546.4783721806716,
+        1544.2882081246796,
+        1540.4693813493
+      ],
+      "control_raw_tps": [
+        1497.2412394145,
+        1486.8846253629113,
+        1499.6907391482507,
+        1499.8561399291505
+      ]
+    },
+    {
+      "workload": "decode64",
+      "phase": "lt_only",
+      "baseline": {
+        "output_token_throughput": 2552.6315148601457,
+        "p95_ttft_ms": 1541.1076041462366,
+        "p95_tpot_ms": 24.135334790634435,
+        "p95_e2e_ms": 9613.378841697704
+      },
+      "candidate": {
+        "output_token_throughput": 2556.080132506275,
+        "p95_ttft_ms": 1544.0801851567812,
+        "p95_tpot_ms": 24.05664597068945,
+        "p95_e2e_ms": 9605.166113679297
+      },
+      "relative": {
+        "output_token_throughput": 0.0013510048849796341,
+        "p95_ttft_ms": 0.0019288601279672246,
+        "p95_tpot_ms": -0.0032603160729935965,
+        "p95_e2e_ms": -0.0008543019216911141
+      },
+      "candidate_all_above_all_controls": false,
+      "candidate_raw_tps": [
+        2574.8436168451817,
+        2537.3166481673684
+      ],
+      "control_raw_tps": [
+        2550.2319097206864,
+        2537.2562645773596,
+        2562.5792757926365,
+        2560.4586093498997
+      ]
+    },
+    {
+      "workload": "decode64",
+      "phase": "pairdot_only",
+      "baseline": {
+        "output_token_throughput": 2552.6315148601457,
+        "p95_ttft_ms": 1541.1076041462366,
+        "p95_tpot_ms": 24.135334790634435,
+        "p95_e2e_ms": 9613.378841697704
+      },
+      "candidate": {
+        "output_token_throughput": 2663.8869773836714,
+        "p95_ttft_ms": 1467.9303060402162,
+        "p95_tpot_ms": 23.090699272395618,
+        "p95_e2e_ms": 9216.694433265366
+      },
+      "relative": {
+        "output_token_throughput": 0.043584615278723815,
+        "p95_ttft_ms": -0.047483574741401746,
+        "p95_tpot_ms": -0.043282412583072194,
+        "p95_e2e_ms": -0.041263786121871426
+      },
+      "candidate_all_above_all_controls": true,
+      "candidate_raw_tps": [
+        2662.4304266766976,
+        2665.3435280906447
+      ],
+      "control_raw_tps": [
+        2550.2319097206864,
+        2537.2562645773596,
+        2562.5792757926365,
+        2560.4586093498997
+      ]
+    },
+    {
+      "workload": "decode64",
+      "phase": "combined",
+      "baseline": {
+        "output_token_throughput": 2552.6315148601457,
+        "p95_ttft_ms": 1541.1076041462366,
+        "p95_tpot_ms": 24.135334790634435,
+        "p95_e2e_ms": 9613.378841697704
+      },
+      "candidate": {
+        "output_token_throughput": 2662.916733084535,
+        "p95_ttft_ms": 1473.1209580708917,
+        "p95_tpot_ms": 23.052064786738903,
+        "p95_e2e_ms": 9219.22298319017
+      },
+      "relative": {
+        "output_token_throughput": 0.04320451956436466,
+        "p95_ttft_ms": -0.044115443913476104,
+        "p95_tpot_ms": -0.044883156305579264,
+        "p95_e2e_ms": -0.04100076206275127
+      },
+      "candidate_all_above_all_controls": true,
+      "candidate_raw_tps": [
+        2665.065493771506,
+        2661.0745021403977,
+        2662.6102033417005
+      ],
+      "control_raw_tps": [
+        2550.2319097206864,
+        2537.2562645773596,
+        2562.5792757926365,
+        2560.4586093498997
+      ]
+    }
+  ],
+  "quality": {
+    "baseline_before": {
+      "n": 1319,
+      "correct": 1193,
+      "accuracy": 0.9044730856709629,
+      "format_failures": 16,
+      "length_finishes": 10
+    },
+    "combined": {
+      "n": 1319,
+      "correct": 1194,
+      "accuracy": 0.9052312357846853,
+      "format_failures": 13,
+      "length_finishes": 7
+    },
+    "baseline_after": {
+      "n": 1319,
+      "correct": 1197,
+      "accuracy": 0.9075056861258529,
+      "format_failures": 10,
+      "length_finishes": 6
+    }
+  },
+  "quality_difference": {
+    "delta_accuracy": -0.000758150113722517,
+    "paired_question_bootstrap_95": [
+      -0.0075815011372251705,
+      0.006065200909780136
+    ],
+    "limitation": "Conditional on recorded outputs; run/batch variability not fully covered; does not prove all-task equivalence."
+  },
+  "audit": {
+    "schedstat_wait_enabled": false,
+    "checks": [
+      {
+        "phase": "baseline_before",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_before",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "lt_only",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "pairdot_only",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode1-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode32-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "decode64-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "combined",
+        "file": "sharegpt512-rep3.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode1-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode1-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode32-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode32-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode64-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "decode64-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "sharegpt512-rep1.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      },
+      {
+        "phase": "baseline_after",
+        "file": "sharegpt512-rep2.json",
+        "fixed_work": true,
+        "observed_foreign_gpu_pids": [],
+        "zero_preemptions": true
+      }
+    ],
+    "all_fixed_work": true,
+    "no_observed_foreign_gpu_processes": true,
+    "all_zero_preemptions": true,
+    "runs": 44,
+    "completed_requests": 6699,
+    "notes": "CPU user+sys from common own PIDs, all threads; no CPU cycles. Telemetry every 5 s cannot rule out all unobserved interference. Classes are analysis labels, not policy inputs."
+  },
+  "source_frozen": true,
+  "installed_source_unchanged": true,
+  "performance_gate_passed": false,
+  "default_enabled": false,
+  "strict_task_equivalence_proven": false,
+  "prior_diagnostic": "/HDD/users/fengangran/hw/system_optimizer/microarchitecture/experiments/matrix_coverage/runs/20261211T050643Z/analysis/REPORT.md",
+  "development_screen": "microarchitecture/experiments/matrix_coverage/pairdot-runs/20261211T065509Z/measurements.json",
+  "heldout_validation": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/source_bf16_pairdot/runs/validation/20261211T065939Z/results.json",
+  "study_context": {
+    "diagnostic": "/HDD/users/fengangran/hw/system_optimizer/microarchitecture/experiments/matrix_coverage/runs/20261211T050643Z",
+    "screen": "/HDD/users/fengangran/hw/system_optimizer/microarchitecture/experiments/matrix_coverage/runs/pairdot/20261211T065509Z",
+    "validation": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/source_bf16_pairdot/runs/validation/20261211T065939Z",
+    "valid_reference_run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T070044Z"
+  },
+  "reference": {
+    "path": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T070044Z",
+    "phase": "baseline_after",
+    "reference_only_not_new_measurements": true,
+    "validated_completed_phases_from_partial_run": true
+  },
+  "reference_windows": 24,
+  "fresh_windows": 20,
+  "heldout": {
+    "run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot_holdout/runs/20261211T073529Z",
+    "comparisons": [
+      {
+        "workload": "sharegpt_holdout128",
+        "baseline": {
+          "output_token_throughput": 1551.699557032667,
+          "p95_ttft_ms": 129.29037592839447,
+          "p95_tpot_ms": 26.570800015856157,
+          "p95_e2e_ms": 10013.36766510503
+        },
+        "candidate": {
+          "output_token_throughput": 1567.0090601913519,
+          "p95_ttft_ms": 120.86326788800456,
+          "p95_tpot_ms": 25.42977949292683,
+          "p95_e2e_ms": 9753.880016738545
+        },
+        "relative": {
+          "output_token_throughput": 0.00986628054980021,
+          "p95_ttft_ms": -0.06517970096287085,
+          "p95_tpot_ms": -0.04294264840533302,
+          "p95_e2e_ms": -0.02591412370393198
+        },
+        "all_candidates_above_all_controls": true,
+        "raw_candidate_tps": [
+          1566.9533559625359,
+          1567.9364563826682,
+          1566.1373682288518
+        ],
+        "raw_control_tps": [
+          1549.9125139470123,
+          1551.3715136828064,
+          1553.101575087609,
+          1552.4126254132398
+        ]
+      },
+      {
+        "workload": "burst_holdout96",
+        "baseline": {
+          "output_token_throughput": 3162.695525896363,
+          "p95_ttft_ms": 1797.4901211855467,
+          "p95_tpot_ms": 28.631932097806725,
+          "p95_e2e_ms": 7737.428636406548
+        },
+        "candidate": {
+          "output_token_throughput": 3299.8729739000614,
+          "p95_ttft_ms": 1719.1696108784527,
+          "p95_tpot_ms": 27.446089544503955,
+          "p95_e2e_ms": 7417.957170555989
+        },
+        "relative": {
+          "output_token_throughput": 0.04337358651203704,
+          "p95_ttft_ms": -0.04357215062491537,
+          "p95_tpot_ms": -0.041416784213231916,
+          "p95_e2e_ms": -0.041289100147220203
+        },
+        "all_candidates_above_all_controls": true,
+        "raw_candidate_tps": [
+          3291.2661438539367,
+          3303.3360005954714,
+          3305.0167772507766
+        ],
+        "raw_control_tps": [
+          3163.1490209628,
+          3153.902610298671,
+          3174.8466818947754,
+          3158.883790429206
+        ]
+      }
+    ],
+    "audit": {
+      "schedstat_wait_enabled": false,
+      "checks": [
+        {
+          "phase": "baseline_before",
+          "file": "burst_holdout96-rep1.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "baseline_before",
+          "file": "burst_holdout96-rep2.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "baseline_before",
+          "file": "sharegpt_holdout128-rep1.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "baseline_before",
+          "file": "sharegpt_holdout128-rep2.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "combined",
+          "file": "burst_holdout96-rep1.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "combined",
+          "file": "burst_holdout96-rep2.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "combined",
+          "file": "burst_holdout96-rep3.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "combined",
+          "file": "sharegpt_holdout128-rep1.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "combined",
+          "file": "sharegpt_holdout128-rep2.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "combined",
+          "file": "sharegpt_holdout128-rep3.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "baseline_after",
+          "file": "burst_holdout96-rep1.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "baseline_after",
+          "file": "burst_holdout96-rep2.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "baseline_after",
+          "file": "sharegpt_holdout128-rep1.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        },
+        {
+          "phase": "baseline_after",
+          "file": "sharegpt_holdout128-rep2.json",
+          "fixed_work": true,
+          "observed_foreign_gpu_pids": [],
+          "zero_preemptions": true
+        }
+      ],
+      "all_fixed_work": true,
+      "no_observed_foreign_gpu_processes": true,
+      "all_zero_preemptions": true,
+      "runs": 14,
+      "completed_requests": 1568,
+      "notes": "CPU user+sys from common own PIDs, all threads; no CPU cycles. Telemetry every 5 s cannot rule out all unobserved interference. Classes are analysis labels, not policy inputs."
+    },
+    "manifest": {
+      "seed": 20261217,
+      "source": "/HDD/users/fengangran/hw/system_optimizer/data/raw/ShareGPT_V3_unfiltered_cleaned_split.json",
+      "development_ids_disjoint": true,
+      "development_prompt_text_disjoint": true,
+      "routing_sha256_before_selection": "3fe300be4e0b77ca1f8084c7bc0f612bf99c0078c56aeeafe0963a2c65ba5d2e",
+      "selected_ids": [
+        "skecGY7_0",
+        "k1VDbV2_0",
+        "9M4WbfX_0",
+        "oLlUxYj_30",
+        "HI36bnU_66",
+        "AQlYkgR_0",
+        "wcG7hKt_0",
+        "IPEuD9s_0",
+        "KAzbSwz_0",
+        "VXeisMe_0",
+        "9aDQwjL_0",
+        "D9FAG1q_0",
+        "rO0DcLt_12",
+        "tDPXObj_0",
+        "fNQ1Z7i_0",
+        "oiPsEeP_0",
+        "F2qPOv2_0",
+        "hIULog1_132",
+        "HLGW4rq_40",
+        "i7CwLvi_0",
+        "i32rphA_0",
+        "XOnTB78_0",
+        "pD4LnaC_0",
+        "BwBkqfz_0",
+        "MLLanKv_0",
+        "VB31FHO_0",
+        "V1xUaKE_0",
+        "M7LDe3S_0",
+        "GF8oUt9_0",
+        "xW41dQW_6",
+        "45pE9bL_0",
+        "IsiUOmZ_0",
+        "rjJ9MxP_0",
+        "fNV2dzi_0",
+        "ygpp3Hs_36",
+        "KGCylnd_20",
+        "Oi04UsZ_0",
+        "0zooR1i_8",
+        "SkidPTx_0",
+        "0XQKLAy_0",
+        "BVoESDV_0",
+        "uV6Y8aU_8",
+        "yGv7SFf_0",
+        "SXOonXB_16",
+        "U392mnO_26",
+        "XhGlaBr_0",
+        "T2wNcTe_212",
+        "DTN9McX_0",
+        "EsZkDaT_0",
+        "XTqRam7_0",
+        "dsySiRy_0",
+        "J5zyUOh_0",
+        "wjeh9TI_0",
+        "JPhOLtn_0",
+        "emy2XAL_0",
+        "qhARIHP_0",
+        "D1ORxfz_0",
+        "s0nlJCZ_0",
+        "3tmpzyX_0",
+        "GDmCvZr_0",
+        "AYugNPb_0",
+        "CeAfHya_0",
+        "3lBW8Xh_0",
+        "D5nqGKz_0",
+        "JpR6oRy_0",
+        "d3Xzz0R_0",
+        "Pa1r362_0",
+        "gnCYd7t_0",
+        "XwnB7Oo_0",
+        "CbJX1Xl_0",
+        "VYZbpxQ_0",
+        "R3RBAeB_0",
+        "8Vh6asJ_0",
+        "b9qznyv_98",
+        "yRKmrKw_0",
+        "75LRfNW_0",
+        "s9iQmQG_6",
+        "WA3mW8A_0",
+        "PijjPGN_0",
+        "pFuo3Jh_0",
+        "xowW7WA_0",
+        "NCt3YH3_0",
+        "Wb1xLca_0",
+        "SxpAlwx_50",
+        "V4os4HI_0",
+        "AGOAwOo_70",
+        "ATvg4Cx_0",
+        "ckqShdI_58",
+        "7jJoJTz_0",
+        "KqQ8yZ8_0",
+        "ZxpSeah_0",
+        "AZ9XEVl_0",
+        "fbZS9nh_0",
+        "WiD6jA4_0",
+        "3VacCdW_0",
+        "OkxwGjr_0",
+        "ipLglky_48",
+        "DJSFCgz_0",
+        "5hpS2uy_0",
+        "UebvD20_0",
+        "3C39elj_0",
+        "kpxAUWs_0",
+        "WhO8QzO_0",
+        "NCXh9wK_68",
+        "MaIpNAN_0",
+        "voH9CHc_10",
+        "QlTEajd_0",
+        "Hkc599H_0",
+        "7sZyALw_0",
+        "R4nccCB_0",
+        "OWHO79y_74",
+        "BwDsKFu_0",
+        "Dmwiq7E_0",
+        "hrJks05_0",
+        "Hr9EwI2_0",
+        "EyEI67x_0",
+        "ai0C59r_0",
+        "W6tnoUa_0",
+        "VhVgiMM_0",
+        "RqHYaTO_0",
+        "SM1LWVq_0",
+        "gI6x7Ta_0",
+        "uF7iBkW_0",
+        "Moou88L_0",
+        "Z3VlNcj_0",
+        "g4fiAU0_0",
+        "ZJZRSzR_0",
+        "Lmcysc3_0",
+        "E6wr04i_0",
+        "q1pEtI0_0",
+        "58Wd0Lh_28",
+        "DZcjr0W_0",
+        "SzQ9LQj_0",
+        "W5QHVVC_0",
+        "MuAihfd_26",
+        "NwHBR74_0",
+        "wmZlLhS_0",
+        "5QJbBnD_20",
+        "FmJGDVG_0",
+        "UNlfkUI_0",
+        "VhCmM8Y_60",
+        "fw5Cgls_0",
+        "mHx4GK3_0",
+        "5PTnS7b_56",
+        "3O3YOkC_0",
+        "Nj7Pmv5_0",
+        "2Tt9d0V_0",
+        "pYc5NMo_0",
+        "rW5xOhN_0",
+        "22zkJe8_0",
+        "DRKsXyw_0",
+        "9h56tyZ_0",
+        "zIdv1Cx_10",
+        "T9qXyXa_6",
+        "rbHtbyZ_0",
+        "X68UawQ_0",
+        "7qFUagj_0",
+        "thhlCgB_0",
+        "UFWr8H4_0",
+        "J89qW53_0",
+        "Ox70We7_0",
+        "s2UHfDj_0",
+        "XWQSx9l_0",
+        "nXyzhBN_128",
+        "iIll7V4_0",
+        "3uNgfFD_0",
+        "1GXEoCN_0",
+        "aVExml0_124",
+        "gntmk57_0",
+        "XDSAhWJ_0",
+        "dPCdxzQ_0",
+        "uqqdY1v_0",
+        "KwktHxr_0",
+        "5ZExkeY_0",
+        "ltosWXo_0",
+        "VZqZFir_0",
+        "1TgD3q1_0",
+        "diWmUY4_0",
+        "OvEkLDN_0",
+        "q08U9p6_0",
+        "kQdhgs5_0",
+        "JDEryG5_0",
+        "jLrkOjz_0",
+        "lNHkKiT_0",
+        "g90cfMK_0",
+        "llC220b_0",
+        "hribORM_0",
+        "yn3f365_0",
+        "01WwTIs_0",
+        "HjApLP9_0",
+        "X5MEzeq_0",
+        "rcBcwaE_0",
+        "j4Q4tTO_0",
+        "WuTDMJl_0",
+        "q9FmOAk_0",
+        "4duYsop_20",
+        "qsuufyL_0",
+        "aztF3sD_0",
+        "4XOf9nt_0",
+        "eIgPNa5_0",
+        "ixWzpNh_0",
+        "Avrogtc_0",
+        "nylvnPp_0",
+        "cscKrKE_0",
+        "hEhuLP8_0",
+        "jw3jkVF_0",
+        "WiwP9Yq_8",
+        "CWGM9s2_12",
+        "O5193eu_0",
+        "1dZyoYk_0",
+        "hoVEoFW_0",
+        "d05inuw_0",
+        "PCMcaJe_0",
+        "1w56Opd_16",
+        "fHPVoOX_0",
+        "YakbPOz_0",
+        "UhZlACq_0",
+        "xpMQEid_0",
+        "TBsPev3_0",
+        "8ymV17c_0",
+        "NonQwo3_0",
+        "DjMXcY8_0",
+        "tBycCRw_4",
+        "nsrVEnT_10"
+      ],
+      "workloads": {
+        "sharegpt_holdout128": {
+          "requests": 128,
+          "input_tokens": 22335,
+          "output_tokens": 28772
+        },
+        "burst_holdout96": {
+          "requests": 96,
+          "input_tokens": 19251,
+          "output_tokens": 24576
+        }
+      }
+    }
+  },
+  "compiler": {
+    "pairdot_only": {
+      "variant_count": 9,
+      "created_in_performance": 0,
+      "variants": [
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/PSOTKOGH6UCHXESW5CGGY4TTS357W5WWJEFHRQ5AULTZRF4T57GQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973020.23085,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/HP6UH5WUNBIE7S7CAYRYRHN6LHDE5HTAYJUQU4UUDXBWHVD3SQGA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973022.342841,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/B4DRWIVTXCD2DQLC3RFUU5QJ2Y4ASBSP6HKMXI2QXF5YEXDUVOFA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973022.6068397,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/6PDA5VLGN4IO2VS6YDX5LTDHMZBJUATZ2SHGH2IGSIK4MDIOAZBQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973021.4948444,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/FMX42RM35Q7E2TSFMAQFKCCY2GVGY73DA22CGYBVAU3D25DR3X5A/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973020.654848,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/2NM25GTAO3MH7QP53ALHTZHOZX6H5QFLQXAR6HJBVHUEQBHJLCRA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973022.066842,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/KPVVJSKVYG64G3BCPB7PWNIPEV5HXVARBYAQUBG4YH3F5OJQXZ3Q/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973021.826843,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/TBJ6CVSLL463LKXYWZQGU255JPSMZQT3RJ4BGRYAUYO6X2XRRQWQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973020.910847,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/a49282ae83/rank_0_0/triton_cache/WL4MOKHCMC5BKRHKHJDMBY4TQ34J3F7FWTHN5JA7MYC7HJR35GZQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973021.1668458,
+          "created_in_performance": false
+        }
+      ],
+      "archived_files": [
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-0.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-0.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-0.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-1.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-1.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-1.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-2.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-2.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-2.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-3.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-3.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-3.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-4.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-4.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-4.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-5.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-5.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-5.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-6.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-6.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-6.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-7.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-7.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-7.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-8.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-8.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/pairdot_only/config-8.ptx"
+      ]
+    },
+    "combined": {
+      "variant_count": 9,
+      "created_in_performance": 0,
+      "variants": [
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/PSOTKOGH6UCHXESW5CGGY4TTS357W5WWJEFHRQ5AULTZRF4T57GQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973501.940906,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/HP6UH5WUNBIE7S7CAYRYRHN6LHDE5HTAYJUQU4UUDXBWHVD3SQGA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973504.0608978,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/B4DRWIVTXCD2DQLC3RFUU5QJ2Y4ASBSP6HKMXI2QXF5YEXDUVOFA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973504.3328967,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/6PDA5VLGN4IO2VS6YDX5LTDHMZBJUATZ2SHGH2IGSIK4MDIOAZBQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973503.212901,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/FMX42RM35Q7E2TSFMAQFKCCY2GVGY73DA22CGYBVAU3D25DR3X5A/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973502.3649044,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/2NM25GTAO3MH7QP53ALHTZHOZX6H5QFLQXAR6HJBVHUEQBHJLCRA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973503.788899,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/KPVVJSKVYG64G3BCPB7PWNIPEV5HXVARBYAQUBG4YH3F5OJQXZ3Q/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973503.5489,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/TBJ6CVSLL463LKXYWZQGU255JPSMZQT3RJ4BGRYAUYO6X2XRRQWQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973502.6289034,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/WL4MOKHCMC5BKRHKHJDMBY4TQ34J3F7FWTHN5JA7MYC7HJR35GZQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973502.8809023,
+          "created_in_performance": false
+        }
+      ],
+      "both_ops_compiled_graphs": [
+        "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/inductor_cache/xa/cxaf32rgonhgswgyfjto6ced3rl52qtettblcd4xqjhftpkkfxpg.py",
+        "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/inductor_cache/bw/cbw4kev6v5u7z5aan3zjx3rxpziemildkwxvv5znvwjmrlcrtllj.py"
+      ],
+      "archived_files": [
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-0.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-0.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-0.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-1.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-1.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-1.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-2.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-2.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-2.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-3.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-3.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-3.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-4.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-4.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-4.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-5.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-5.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-5.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-6.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-6.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-6.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-7.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-7.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-7.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-8.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-8.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/combined/config-8.ptx"
+      ]
+    },
+    "heldout_combined": {
+      "variant_count": 9,
+      "created_in_performance": 0,
+      "variants": [
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/PSOTKOGH6UCHXESW5CGGY4TTS357W5WWJEFHRQ5AULTZRF4T57GQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973501.940906,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/HP6UH5WUNBIE7S7CAYRYRHN6LHDE5HTAYJUQU4UUDXBWHVD3SQGA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973504.0608978,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/B4DRWIVTXCD2DQLC3RFUU5QJ2Y4ASBSP6HKMXI2QXF5YEXDUVOFA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973504.3328967,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/6PDA5VLGN4IO2VS6YDX5LTDHMZBJUATZ2SHGH2IGSIK4MDIOAZBQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973503.212901,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/FMX42RM35Q7E2TSFMAQFKCCY2GVGY73DA22CGYBVAU3D25DR3X5A/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973502.3649044,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/2NM25GTAO3MH7QP53ALHTZHOZX6H5QFLQXAR6HJBVHUEQBHJLCRA/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973503.788899,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/KPVVJSKVYG64G3BCPB7PWNIPEV5HXVARBYAQUBG4YH3F5OJQXZ3Q/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973503.5489,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/TBJ6CVSLL463LKXYWZQGU255JPSMZQT3RJ4BGRYAUYO6X2XRRQWQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973502.6289034,
+          "created_in_performance": false
+        },
+        {
+          "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/triton_cache/WL4MOKHCMC5BKRHKHJDMBY4TQ34J3F7FWTHN5JA7MYC7HJR35GZQ/pairdot_swiglu.ttir",
+          "runtime_m": true,
+          "mtime": 1796973502.8809023,
+          "created_in_performance": false
+        }
+      ],
+      "both_ops_compiled_graphs": [
+        "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/inductor_cache/xa/cxaf32rgonhgswgyfjto6ced3rl52qtettblcd4xqjhftpkkfxpg.py",
+        "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/9581499635/rank_0_0/inductor_cache/bw/cbw4kev6v5u7z5aan3zjx3rxpziemildkwxvv5znvwjmrlcrtllj.py"
+      ],
+      "archived_files": [
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-0.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-0.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-0.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-1.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-1.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-1.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-2.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-2.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-2.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-3.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-3.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-3.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-4.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-4.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-4.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-5.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-5.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-5.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-6.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-6.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-6.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-7.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-7.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-7.ptx",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-8.ttir",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-8.json",
+        "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T071724Z/compiler-proof/heldout_combined/config-8.ptx"
+      ]
+    }
+  },
+  "final_checks": {
+    "formal_development_windows": 44,
+    "formal_development_requests": 6699,
+    "heldout_windows": 14,
+    "heldout_requests": 1568,
+    "gsm8k_question_evaluations": 3957,
+    "total_performance_windows": 58,
+    "total_performance_requests": 8267,
+    "fixed_work": true,
+    "zero_preemptions": true,
+    "no_observed_foreign_gpu_processes": true,
+    "heldout_ids_and_prompt_disjoint": true,
+    "routing_frozen_before_holdout_selection": true,
+    "no_live_pairdot_compilation": true,
+    "default_enabled": false,
+    "strict_all_task_accuracy_equivalence_proven": false,
+    "source_bf16_pairdot_installed_source_unchanged": true,
+    "source_bf16_gemm_installed_source_unchanged": true,
+    "installed_worker_and_runner_unchanged": true,
+    "sched_schedstats": "0",
+    "perf_event_paranoid": "4"
+  },
+  "development_gpu": "2",
+  "heldout_gpu": "3",
+  "excluded_holdout_attempt": {
+    "failed_run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot_holdout/runs/20261211T072903Z",
+    "reason": "Foreign GPU2 PID3841213 observed during candidate startup; own service cleaned up automatically",
+    "excluded_from_final_comparison": true,
+    "retry_gpu": "3",
+    "same_architecture": "RTX4090",
+    "full_baseline_candidate_restore_on_retry_gpu": true,
+    "no_retuning": true
+  }
+}

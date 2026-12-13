@@ -1,0 +1,8 @@
+{
+  "origin": "recorded verification from the original analysis",
+  "original_summary_sha256": "8b0dc71ebda1f786bf3e93a292019271052f5f981f10d3771d5c4a842f2215ed",
+  "checks": {
+    "source_frozen": true,
+    "installed_source_unchanged": true
+  }
+}

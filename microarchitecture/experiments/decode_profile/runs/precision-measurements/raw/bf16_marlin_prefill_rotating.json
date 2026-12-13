@@ -1,0 +1,103 @@
+{
+  "gpu_index": "2",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "rows": [
+    {
+      "layer": "mlp_up",
+      "batch": 512,
+      "k": 3584,
+      "n": 37888,
+      "mode": "bf16",
+      "median_ms": 0.8936106363932291,
+      "min_ms": 0.8929279645284017,
+      "max_ms": 0.899072011311849,
+      "weight_only_nrmse": 0.026643794029951096,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 512,
+      "k": 3584,
+      "n": 37888,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.8454826672871908,
+      "min_ms": 0.8444586594899496,
+      "max_ms": 0.8523093064626058,
+      "weight_only_nrmse": 0.026643794029951096,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 2048,
+      "k": 3584,
+      "n": 37888,
+      "mode": "bf16",
+      "median_ms": 3.414698600769043,
+      "min_ms": 3.376469294230143,
+      "max_ms": 3.495936075846354,
+      "weight_only_nrmse": 0.026654979214072227,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 2048,
+      "k": 3584,
+      "n": 37888,
+      "mode": "w8a16_marlin",
+      "median_ms": 3.379199981689453,
+      "min_ms": 3.372031847635905,
+      "max_ms": 3.3836374282836914,
+      "weight_only_nrmse": 0.026654979214072227,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 512,
+      "k": 18944,
+      "n": 3584,
+      "mode": "bf16",
+      "median_ms": 0.45397333304087323,
+      "min_ms": 0.4416853189468384,
+      "max_ms": 0.4614826838175456,
+      "weight_only_nrmse": 0.026809407398104668,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 512,
+      "k": 18944,
+      "n": 3584,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.41472001870473224,
+      "min_ms": 0.4140373468399048,
+      "max_ms": 0.4198400179545085,
+      "weight_only_nrmse": 0.026809407398104668,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 2048,
+      "k": 18944,
+      "n": 3584,
+      "mode": "bf16",
+      "median_ms": 1.6943786938985188,
+      "min_ms": 1.6698026657104492,
+      "max_ms": 1.7305599848429363,
+      "weight_only_nrmse": 0.026726819574832916,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 2048,
+      "k": 18944,
+      "n": 3584,
+      "mode": "w8a16_marlin",
+      "median_ms": 1.6527360280354817,
+      "min_ms": 1.633962631225586,
+      "max_ms": 1.6592213312784831,
+      "weight_only_nrmse": 0.026726819574832916,
+      "working_set": "rotating_3_weights"
+    }
+  ],
+  "note": "Weights packed offline; BF16 activations, three weight slots, approximation error not model accuracy"
+}

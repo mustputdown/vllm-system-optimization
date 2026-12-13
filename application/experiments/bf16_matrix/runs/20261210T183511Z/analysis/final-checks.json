@@ -1,0 +1,17 @@
+{
+  "formal_performance_windows": 28,
+  "formal_requests": 4711,
+  "controlled_unprofiled_windows": 7,
+  "controlled_requests": 896,
+  "quality_question_evaluations": 3957,
+  "all_fixed_work": true,
+  "zero_formal_preemptions": true,
+  "no_observed_foreign_gpu_processes": true,
+  "installed_linear_source_unchanged": true,
+  "table_sha256": "43825ff3b631601ab3f22d33febf4520d81a6ff84e0d28a15c7d542f1c62e6fc",
+  "table_frozen": true,
+  "compiled_files": 21,
+  "primary_gain_requirement_passed": false,
+  "controlled_gain": 0.028085258370828203,
+  "default_enabled": false
+}

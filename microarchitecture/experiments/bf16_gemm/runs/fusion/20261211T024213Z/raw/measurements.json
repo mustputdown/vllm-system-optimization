@@ -1,0 +1,1189 @@
+{
+  "environment": {
+    "gpu": "2",
+    "device": "NVIDIA GeForce RTX 4090",
+    "torch": "2.7.1+cu128",
+    "weight_layers": [
+      9,
+      13,
+      19
+    ],
+    "seed": 20261212,
+    "rotating_weight_bytes": 814743552,
+    "tuning_sha256": "43825ff3b631601ab3f22d33febf4520d81a6ff84e0d28a15c7d542f1c62e6fc",
+    "timing": "CUDA graph, rotating 3 layers, 5 alternating pairs of 15 repetitions",
+    "accuracy_gate": "NRMSE vs FP32 GEMM rounded BF16 then native activation <= 0.0035; finite",
+    "scope": "development microbenchmark; no end-to-end or task-accuracy claim"
+  },
+  "rows": [
+    {
+      "m": 1,
+      "baseline_nrmse": 7.558674610663729e-07,
+      "configs": [
+        {
+          "config": [
+            16,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5328213373819987,
+          "registers_per_thread": 55,
+          "shared_bytes": 18432
+        },
+        {
+          "config": [
+            32,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5345280170440674,
+          "registers_per_thread": 79,
+          "shared_bytes": 20480
+        },
+        {
+          "config": [
+            64,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5399893522262573,
+          "registers_per_thread": 144,
+          "shared_bytes": 24576
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            8,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5382826725641886,
+          "registers_per_thread": 98,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            16,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.2918399969736735,
+          "registers_per_thread": 72,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            32,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.3020799954732259,
+          "registers_per_thread": 128,
+          "shared_bytes": 40960
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.30822400252024335,
+          "registers_per_thread": 106,
+          "shared_bytes": 73728
+        },
+        {
+          "config": [
+            64,
+            64,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028470512479543686,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.3457706769307454,
+          "registers_per_thread": 128,
+          "shared_bytes": 49152
+        }
+      ],
+      "selected": {
+        "config": [
+          16,
+          64,
+          64,
+          4,
+          3
+        ],
+        "nrmse": 0.0028470512479543686,
+        "finite": true,
+        "passes_numeric_gate": true,
+        "median_ms": 0.2918399969736735,
+        "registers_per_thread": 72,
+        "shared_bytes": 36864
+      },
+      "paired_ms": {
+        "original": [
+          0.2850133379300435,
+          0.2853546738624573,
+          0.2853546738624573,
+          0.2853546738624573,
+          0.2853546738624573
+        ],
+        "lt_separate": [
+          0.2850133379300435,
+          0.2853546738624573,
+          0.2853546738624573,
+          0.2850133379300435,
+          0.2853546738624573
+        ],
+        "fused": [
+          0.2918399969736735,
+          0.29149866104125977,
+          0.29149866104125977,
+          0.2918399969736735,
+          0.29149866104125977
+        ]
+      },
+      "lt_shape_hit": false,
+      "speedup_vs_original": 0.9789227602046074,
+      "speedup_vs_lt_separate": 0.9789227602046074
+    },
+    {
+      "m": 8,
+      "baseline_nrmse": 0.0002531128702685237,
+      "configs": [
+        {
+          "config": [
+            16,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5345280170440674,
+          "registers_per_thread": 55,
+          "shared_bytes": 18432
+        },
+        {
+          "config": [
+            32,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.53657599290212,
+          "registers_per_thread": 79,
+          "shared_bytes": 20480
+        },
+        {
+          "config": [
+            64,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5410133202870687,
+          "registers_per_thread": 144,
+          "shared_bytes": 24576
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            8,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5410133202870687,
+          "registers_per_thread": 98,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            16,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.293887992699941,
+          "registers_per_thread": 72,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            32,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.30344533920288086,
+          "registers_per_thread": 128,
+          "shared_bytes": 40960
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.3092479904492696,
+          "registers_per_thread": 106,
+          "shared_bytes": 73728
+        },
+        {
+          "config": [
+            64,
+            64,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028857432771474123,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.3457706769307454,
+          "registers_per_thread": 128,
+          "shared_bytes": 49152
+        }
+      ],
+      "selected": {
+        "config": [
+          16,
+          64,
+          64,
+          4,
+          3
+        ],
+        "nrmse": 0.0028857432771474123,
+        "finite": true,
+        "passes_numeric_gate": true,
+        "median_ms": 0.293887992699941,
+        "registers_per_thread": 72,
+        "shared_bytes": 36864
+      },
+      "paired_ms": {
+        "original": [
+          0.29149866104125977,
+          0.291157325108846,
+          0.29149866104125977,
+          0.29149866104125977,
+          0.29149866104125977
+        ],
+        "lt_separate": [
+          0.291157325108846,
+          0.291157325108846,
+          0.29149866104125977,
+          0.29149866104125977,
+          0.29149866104125977
+        ],
+        "fused": [
+          0.293887992699941,
+          0.293887992699941,
+          0.293887992699941,
+          0.2935466567675273,
+          0.293887992699941
+        ]
+      },
+      "lt_shape_hit": false,
+      "speedup_vs_original": 0.9918699241955056,
+      "speedup_vs_lt_separate": 0.9918699241955056
+    },
+    {
+      "m": 32,
+      "baseline_nrmse": 0.004415924660861492,
+      "configs": [
+        {
+          "config": [
+            16,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5416959921518961,
+          "registers_per_thread": 55,
+          "shared_bytes": 18432
+        },
+        {
+          "config": [
+            32,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5423786640167236,
+          "registers_per_thread": 79,
+          "shared_bytes": 20480
+        },
+        {
+          "config": [
+            64,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5471573273340861,
+          "registers_per_thread": 144,
+          "shared_bytes": 24576
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            8,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5430613358815511,
+          "registers_per_thread": 98,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            16,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.29764266808827716,
+          "registers_per_thread": 72,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            32,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.3065173427263896,
+          "registers_per_thread": 128,
+          "shared_bytes": 40960
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.31197865804036456,
+          "registers_per_thread": 106,
+          "shared_bytes": 73728
+        },
+        {
+          "config": [
+            64,
+            64,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028802109882235527,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.34918399651845294,
+          "registers_per_thread": 128,
+          "shared_bytes": 49152
+        }
+      ],
+      "selected": {
+        "config": [
+          16,
+          64,
+          64,
+          4,
+          3
+        ],
+        "nrmse": 0.0028802109882235527,
+        "finite": true,
+        "passes_numeric_gate": true,
+        "median_ms": 0.29764266808827716,
+        "registers_per_thread": 72,
+        "shared_bytes": 36864
+      },
+      "paired_ms": {
+        "original": [
+          0.31948800881703693,
+          0.31948800881703693,
+          0.31948800881703693,
+          0.31948800881703693,
+          0.31948800881703693
+        ],
+        "lt_separate": [
+          0.3198293248812358,
+          0.31948800881703693,
+          0.31948800881703693,
+          0.31914667288462323,
+          0.31948800881703693
+        ],
+        "fused": [
+          0.29764266808827716,
+          0.29730133215586346,
+          0.2969599962234497,
+          0.29730133215586346,
+          0.29730133215586346
+        ]
+      },
+      "lt_shape_hit": false,
+      "speedup_vs_original": 1.0746268995846338,
+      "speedup_vs_lt_separate": 1.0746268995846338
+    },
+    {
+      "m": 64,
+      "baseline_nrmse": 9.661309741204605e-05,
+      "configs": [
+        {
+          "config": [
+            16,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5522773265838623,
+          "registers_per_thread": 55,
+          "shared_bytes": 18432
+        },
+        {
+          "config": [
+            32,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5703680117925009,
+          "registers_per_thread": 79,
+          "shared_bytes": 20480
+        },
+        {
+          "config": [
+            64,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.549888014793396,
+          "registers_per_thread": 144,
+          "shared_bytes": 24576
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            8,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5775359869003296,
+          "registers_per_thread": 98,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            16,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.2996906638145447,
+          "registers_per_thread": 72,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            32,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.30856533845265705,
+          "registers_per_thread": 128,
+          "shared_bytes": 40960
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.31778132915496826,
+          "registers_per_thread": 106,
+          "shared_bytes": 73728
+        },
+        {
+          "config": [
+            64,
+            64,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.002893982920795679,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.35089067618052167,
+          "registers_per_thread": 128,
+          "shared_bytes": 49152
+        }
+      ],
+      "selected": {
+        "config": [
+          16,
+          64,
+          64,
+          4,
+          3
+        ],
+        "nrmse": 0.002893982920795679,
+        "finite": true,
+        "passes_numeric_gate": true,
+        "median_ms": 0.2996906638145447,
+        "registers_per_thread": 72,
+        "shared_bytes": 36864
+      },
+      "paired_ms": {
+        "original": [
+          0.32870399951934814,
+          0.3293866713841756,
+          0.32870399951934814,
+          0.3283626635869344,
+          0.3290453354517619
+        ],
+        "lt_separate": [
+          0.3184640010197957,
+          0.3188053369522095,
+          0.3184640010197957,
+          0.3184640010197957,
+          0.3184640010197957
+        ],
+        "fused": [
+          0.2996906638145447,
+          0.2996906638145447,
+          0.2993493278821309,
+          0.30003199974695843,
+          0.2990079919497172
+        ]
+      },
+      "lt_shape_hit": true,
+      "speedup_vs_original": 1.0980615919364136,
+      "speedup_vs_lt_separate": 1.0637813433837677
+    },
+    {
+      "m": 128,
+      "baseline_nrmse": 0.004402142949402332,
+      "configs": [
+        {
+          "config": [
+            16,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5676373243331909,
+          "registers_per_thread": 55,
+          "shared_bytes": 18432
+        },
+        {
+          "config": [
+            32,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5686613321304321,
+          "registers_per_thread": 79,
+          "shared_bytes": 20480
+        },
+        {
+          "config": [
+            64,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5690026680628458,
+          "registers_per_thread": 144,
+          "shared_bytes": 24576
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            8,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5853866736094157,
+          "registers_per_thread": 98,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            16,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.5481813351313273,
+          "registers_per_thread": 72,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            32,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.3293866713841756,
+          "registers_per_thread": 128,
+          "shared_bytes": 40960
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.33450667063395184,
+          "registers_per_thread": 106,
+          "shared_bytes": 73728
+        },
+        {
+          "config": [
+            64,
+            64,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.0028660099487751722,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.4952746629714966,
+          "registers_per_thread": 128,
+          "shared_bytes": 49152
+        }
+      ],
+      "selected": {
+        "config": [
+          32,
+          64,
+          64,
+          4,
+          3
+        ],
+        "nrmse": 0.0028660099487751722,
+        "finite": true,
+        "passes_numeric_gate": true,
+        "median_ms": 0.3293866713841756,
+        "registers_per_thread": 128,
+        "shared_bytes": 40960
+      },
+      "paired_ms": {
+        "original": [
+          0.3679573138554891,
+          0.3676160176595052,
+          0.36829864978790283,
+          0.3676160176595052,
+          0.36829864978790283
+        ],
+        "lt_separate": [
+          0.33109333117802936,
+          0.33109333117802936,
+          0.33109333117802936,
+          0.33109333117802936,
+          0.33177600304285687
+        ],
+        "fused": [
+          0.3300693432490031,
+          0.32972800731658936,
+          0.3300693432490031,
+          0.32972800731658936,
+          0.32972800731658936
+        ]
+      },
+      "lt_shape_hit": true,
+      "speedup_vs_original": 1.1149068611164035,
+      "speedup_vs_lt_separate": 1.0041407579312154
+    },
+    {
+      "m": 256,
+      "baseline_nrmse": 0.0001618589012650773,
+      "configs": [
+        {
+          "config": [
+            16,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 1.0789546966552734,
+          "registers_per_thread": 55,
+          "shared_bytes": 18432
+        },
+        {
+          "config": [
+            32,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.6222506761550903,
+          "registers_per_thread": 79,
+          "shared_bytes": 20480
+        },
+        {
+          "config": [
+            64,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.6437546809514364,
+          "registers_per_thread": 144,
+          "shared_bytes": 24576
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            8,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.6246399879455566,
+          "registers_per_thread": 98,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            16,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 1.0680320262908936,
+          "registers_per_thread": 72,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            32,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.6072320143381754,
+          "registers_per_thread": 128,
+          "shared_bytes": 40960
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.6045013268788656,
+          "registers_per_thread": 106,
+          "shared_bytes": 73728
+        },
+        {
+          "config": [
+            64,
+            64,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.002872080309316516,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.9506133397420248,
+          "registers_per_thread": 128,
+          "shared_bytes": 49152
+        }
+      ],
+      "selected": {
+        "config": [
+          32,
+          128,
+          64,
+          8,
+          3
+        ],
+        "nrmse": 0.002872080309316516,
+        "finite": true,
+        "passes_numeric_gate": true,
+        "median_ms": 0.6045013268788656,
+        "registers_per_thread": 106,
+        "shared_bytes": 73728
+      },
+      "paired_ms": {
+        "original": [
+          0.504149317741394,
+          0.5031253496805826,
+          0.5031253496805826,
+          0.5031253496805826,
+          0.5034666856129965
+        ],
+        "lt_separate": [
+          0.5031253496805826,
+          0.502784013748169,
+          0.5031253496805826,
+          0.5031253496805826,
+          0.5034666856129965
+        ],
+        "fused": [
+          0.6034773190816244,
+          0.6031359831492106,
+          0.6058666706085205,
+          0.6062080065409342,
+          0.602453351020813
+        ]
+      },
+      "lt_shape_hit": false,
+      "speedup_vs_original": 0.834182280177626,
+      "speedup_vs_lt_separate": 0.8336163448961137
+    },
+    {
+      "m": 512,
+      "baseline_nrmse": 0.0001796077413018793,
+      "configs": [
+        {
+          "config": [
+            16,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 2.171562671661377,
+          "registers_per_thread": 55,
+          "shared_bytes": 18432
+        },
+        {
+          "config": [
+            32,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 1.20797864596049,
+          "registers_per_thread": 79,
+          "shared_bytes": 20480
+        },
+        {
+          "config": [
+            64,
+            64,
+            32,
+            4,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 0.892245372136434,
+          "registers_per_thread": 144,
+          "shared_bytes": 24576
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            8,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 1.1277653376261394,
+          "registers_per_thread": 98,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            16,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 2.1746346155802407,
+          "registers_per_thread": 72,
+          "shared_bytes": 36864
+        },
+        {
+          "config": [
+            32,
+            64,
+            64,
+            4,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 1.1827200253804524,
+          "registers_per_thread": 128,
+          "shared_bytes": 40960
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 1.1421013673146565,
+          "registers_per_thread": 106,
+          "shared_bytes": 73728
+        },
+        {
+          "config": [
+            64,
+            64,
+            64,
+            8,
+            3
+          ],
+          "nrmse": 0.002882669446989894,
+          "finite": true,
+          "passes_numeric_gate": true,
+          "median_ms": 1.7783466974894206,
+          "registers_per_thread": 128,
+          "shared_bytes": 49152
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          64,
+          32,
+          4,
+          3
+        ],
+        "nrmse": 0.002882669446989894,
+        "finite": true,
+        "passes_numeric_gate": true,
+        "median_ms": 0.892245372136434,
+        "registers_per_thread": 144,
+        "shared_bytes": 24576
+      },
+      "paired_ms": {
+        "original": [
+          0.928767999013265,
+          0.9557332992553711,
+          0.9591466585795084,
+          0.9547093709309896,
+          0.958463986714681
+        ],
+        "lt_separate": [
+          0.9792853196461996,
+          0.9151146411895752,
+          0.9154559771219889,
+          0.9147733052571615,
+          0.9495893319447836
+        ],
+        "fused": [
+          0.8881493409474691,
+          0.92194135983785,
+          0.92194135983785,
+          0.9243306318918864,
+          0.8700586954752604
+        ]
+      },
+      "lt_shape_hit": true,
+      "speedup_vs_original": 1.0403553852364342,
+      "speedup_vs_lt_separate": 0.9929655149466321
+    }
+  ]
+}

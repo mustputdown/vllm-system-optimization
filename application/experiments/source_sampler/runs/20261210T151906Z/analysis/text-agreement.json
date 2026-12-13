@@ -1,0 +1,42 @@
+{
+  "reference": "baseline_before/rate-16_rep-1.json",
+  "comparisons": [
+    {
+      "phase": "baseline_before",
+      "repeat": 1,
+      "exact_text_matches": 512,
+      "n": 512
+    },
+    {
+      "phase": "baseline_before",
+      "repeat": 2,
+      "exact_text_matches": 184,
+      "n": 512
+    },
+    {
+      "phase": "source_fastpath",
+      "repeat": 1,
+      "exact_text_matches": 175,
+      "n": 512
+    },
+    {
+      "phase": "source_fastpath",
+      "repeat": 2,
+      "exact_text_matches": 171,
+      "n": 512
+    },
+    {
+      "phase": "baseline_after",
+      "repeat": 1,
+      "exact_text_matches": 170,
+      "n": 512
+    },
+    {
+      "phase": "baseline_after",
+      "repeat": 2,
+      "exact_text_matches": 156,
+      "n": 512
+    }
+  ],
+  "note": "Dynamic batching can change upstream logits even between unmodified baselines; same-logits sampler differential tests are separate"
+}

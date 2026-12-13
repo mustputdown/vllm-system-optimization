@@ -1,0 +1,18 @@
+{
+  "baseline_before/quality-summary.json": [
+    {
+      "path": "baseline_before/quality.json",
+      "sha256": "0ce77b5411ce45d31aa9cbbaf9272e1fb2b4cb0a0806f2b0e26fe3ff03d5be08"
+    }
+  ],
+  "fp8_candidate/quality-summary.json": [
+    {
+      "path": "baseline_before/quality.json",
+      "sha256": "0ce77b5411ce45d31aa9cbbaf9272e1fb2b4cb0a0806f2b0e26fe3ff03d5be08"
+    },
+    {
+      "path": "fp8_candidate/quality.json",
+      "sha256": "04fa5daa6a286a7eeb27c97863b3530ec4c0be452e79660ad24f9aefb36dcbe3"
+    }
+  ]
+}

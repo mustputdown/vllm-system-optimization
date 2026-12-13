@@ -1,0 +1,2653 @@
+{
+  "checks": [
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "case": "random_sampling",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "nan_inf",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "allowed_mask",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "bad_words",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "active_bias",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "min_tokens",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "logprobs",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "unknown_processor",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "penalties",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "inactive_builtins",
+      "passed": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "case": "random_sampling",
+      "passed": true
+    }
+  ],
+  "timings": [
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.027729918956756593
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.02023808002471924
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.027177600860595702
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.01974079966545105
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.030437119007110595
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 1,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.022808959484100343
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.027777919769287108
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.02013184070587158
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.027662079334259033
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.01994752049446106
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.0314572811126709
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 32,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.023158400058746337
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.028037118911743163
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.020239999294281007
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.028022398948669435
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.020193281173706053
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.15958016395568847
+    },
+    {
+      "dtype": "torch.float16",
+      "batch": 128,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.024883201122283937
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.02746367931365967
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.01979967951774597
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.027438719272613526
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.019893120527267456
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.03078144073486328
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 1,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.023019518852233887
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.027672319412231444
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.01988095998764038
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.027315199375152588
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.019779200553894042
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.03121023893356323
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 32,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.023098878860473633
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.027729918956756593
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.020008959770202638
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.02746367931365967
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.019927040338516236
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.1599078369140625
+    },
+    {
+      "dtype": "torch.bfloat16",
+      "batch": 128,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.025924479961395262
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.021100800037384033
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.021524479389190675
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.020908799171447754
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.021135358810424804
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.024183681011199953
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.02443455934524536
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.021054720878601073
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.02113919973373413
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.020951039791107177
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.021194241046905517
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.02414207935333252
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 32,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.024392960071563722
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "variant": "baseline",
+      "mean_ms": 0.021237759590148925
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 4096,
+      "variant": "patched",
+      "mean_ms": 0.02133888006210327
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "variant": "baseline",
+      "mean_ms": 0.021072640419006347
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 32000,
+      "variant": "patched",
+      "mean_ms": 0.02126591920852661
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "variant": "baseline",
+      "mean_ms": 0.04319231986999512
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 128,
+      "vocab": 152064,
+      "variant": "patched",
+      "mean_ms": 0.043724160194396976
+    }
+  ],
+  "passed": true
+}

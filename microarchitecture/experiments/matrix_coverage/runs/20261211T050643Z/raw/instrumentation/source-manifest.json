@@ -1,0 +1,12 @@
+[
+  {
+    "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py",
+    "baseline_sha256": "04a0d9e185080b88ecff24e716110bb7e01c3ddfc4567ec77ca8270614df82fa",
+    "patched_sha256": "e75ec127884e574d87af4b64523cff796d825a8a8ff0517bb7d2546010448427"
+  },
+  {
+    "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py",
+    "baseline_sha256": "8b286ed930e2def68e994e752c8207ee818583692cbcefb85d53103a01d6c295",
+    "patched_sha256": "13146125c7f2a65221bdce5a9b6eac42474edebc2267c5618a66b6b89f82c436"
+  }
+]

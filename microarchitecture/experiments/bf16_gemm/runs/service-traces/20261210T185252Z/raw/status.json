@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "profile_windows_diagnostic_only": true,
+  "unprofiled_runs": 7,
+  "batch": 128,
+  "gpu": "2",
+  "development_followup": true
+}

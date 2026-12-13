@@ -1,0 +1,55 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt512",
+    "decode1",
+    "decode32",
+    "decode64"
+  ],
+  "acceptance": {
+    "primary": "sharegpt512",
+    "minimum_throughput_gain": 0.03,
+    "max_secondary_regression": 0.02,
+    "precision": "BF16 projection rounding retained, FP32 accumulation and activation; no quantization",
+    "default_enabled": false
+  },
+  "phases": [
+    {
+      "name": "baseline_before",
+      "budget": 2048,
+      "quality": true
+    },
+    {
+      "name": "original_full",
+      "budget": 2048,
+      "compilation_config": {
+        "cudagraph_mode": "FULL_AND_PIECEWISE"
+      },
+      "quality": true
+    },
+    {
+      "name": "optimized_piece",
+      "budget": 2048,
+      "pairdot": true,
+      "bf16_tuned": true
+    },
+    {
+      "name": "optimized_full",
+      "budget": 2048,
+      "pairdot": true,
+      "bf16_tuned": true,
+      "compilation_config": {
+        "cudagraph_mode": "FULL_AND_PIECEWISE"
+      },
+      "repeats": 3,
+      "quality": true
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048,
+      "quality": true
+    }
+  ],
+  "design": "Upstream graph execution mode: original/optimized application x PIECEWISE/hybrid full-decode, before/after original controls. No cache-prototype code enabled."
+}

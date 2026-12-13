@@ -1,0 +1,95 @@
+{
+  "schedstat_wait_enabled": false,
+  "checks": [
+    {
+      "phase": "adaptive_balanced",
+      "file": "decode64-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "adaptive_balanced",
+      "file": "decode64-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "adaptive_balanced",
+      "file": "phase_shift96-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "adaptive_balanced",
+      "file": "phase_shift96-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "adaptive_balanced",
+      "file": "sharegpt128-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "adaptive_balanced",
+      "file": "sharegpt128-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode64-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode64-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "phase_shift96-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "phase_shift96-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "sharegpt128-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "sharegpt128-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    }
+  ],
+  "all_fixed_work": true,
+  "no_observed_foreign_gpu_processes": true,
+  "all_zero_preemptions": true,
+  "runs": 12,
+  "completed_requests": 1152,
+  "notes": "CPU user+sys from common own PIDs, all threads; no CPU cycles. Telemetry every 5 s cannot rule out all unobserved interference. Classes are analysis labels, not policy inputs."
+}

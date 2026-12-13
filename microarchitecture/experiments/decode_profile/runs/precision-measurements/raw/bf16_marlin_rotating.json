@@ -1,0 +1,151 @@
+{
+  "gpu_index": "2",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "rows": [
+    {
+      "layer": "mlp_up",
+      "batch": 1,
+      "k": 3584,
+      "n": 37888,
+      "mode": "bf16",
+      "median_ms": 0.27852799495061237,
+      "min_ms": 0.27852799495061237,
+      "max_ms": 0.2839893301328023,
+      "weight_only_nrmse": 0.026769835501909256,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 1,
+      "k": 3584,
+      "n": 37888,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.14779733618100485,
+      "min_ms": 0.14711466431617737,
+      "max_ms": 0.1525759994983673,
+      "weight_only_nrmse": 0.026769835501909256,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 32,
+      "k": 3584,
+      "n": 37888,
+      "mode": "bf16",
+      "median_ms": 0.3123199939727783,
+      "min_ms": 0.3109546701113383,
+      "max_ms": 0.317738672097524,
+      "weight_only_nrmse": 0.026676775887608528,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 32,
+      "k": 3584,
+      "n": 37888,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.15940266847610474,
+      "min_ms": 0.15837867061297098,
+      "max_ms": 0.16452266772588095,
+      "weight_only_nrmse": 0.026676775887608528,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 128,
+      "k": 3584,
+      "n": 37888,
+      "mode": "bf16",
+      "median_ms": 0.3587413231531779,
+      "min_ms": 0.3573760191599528,
+      "max_ms": 0.3635626633961995,
+      "weight_only_nrmse": 0.026779983192682266,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_up",
+      "batch": 128,
+      "k": 3584,
+      "n": 37888,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.26999467611312866,
+      "min_ms": 0.26897066831588745,
+      "max_ms": 0.2727253238360087,
+      "weight_only_nrmse": 0.026779983192682266,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 1,
+      "k": 18944,
+      "n": 3584,
+      "mode": "bf16",
+      "median_ms": 0.14267733693122864,
+      "min_ms": 0.14199466506640115,
+      "max_ms": 0.14882133404413858,
+      "weight_only_nrmse": 0.027462895959615707,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 1,
+      "k": 18944,
+      "n": 3584,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.07611733178297679,
+      "min_ms": 0.07577600081761678,
+      "max_ms": 0.08088533580303192,
+      "weight_only_nrmse": 0.027462895959615707,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 32,
+      "k": 18944,
+      "n": 3584,
+      "mode": "bf16",
+      "median_ms": 0.15735466281572977,
+      "min_ms": 0.1570133368174235,
+      "max_ms": 0.16383999586105347,
+      "weight_only_nrmse": 0.026676714420318604,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 32,
+      "k": 18944,
+      "n": 3584,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.08772266904513042,
+      "min_ms": 0.08703999718030293,
+      "max_ms": 0.09284266829490662,
+      "weight_only_nrmse": 0.026676714420318604,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 128,
+      "k": 18944,
+      "n": 3584,
+      "mode": "bf16",
+      "median_ms": 0.16793600718180338,
+      "min_ms": 0.16691199938456217,
+      "max_ms": 0.1723733345667521,
+      "weight_only_nrmse": 0.02685629390180111,
+      "working_set": "rotating_3_weights"
+    },
+    {
+      "layer": "mlp_down",
+      "batch": 128,
+      "k": 18944,
+      "n": 3584,
+      "mode": "w8a16_marlin",
+      "median_ms": 0.1443839967250824,
+      "min_ms": 0.14335999886194864,
+      "max_ms": 0.14940800269444784,
+      "weight_only_nrmse": 0.02685629390180111,
+      "working_set": "rotating_3_weights"
+    }
+  ],
+  "note": "Weights packed offline; BF16 activations, three weight slots, approximation error not model accuracy"
+}

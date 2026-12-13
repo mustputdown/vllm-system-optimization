@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "baseline_before",
+    "output_throughput": 2776.224681851934
+  },
+  {
+    "phase": "baseline_before",
+    "output_throughput": 2772.7809790776996
+  },
+  {
+    "phase": "source_fastpath",
+    "output_throughput": 2774.9876003189443
+  },
+  {
+    "phase": "source_fastpath",
+    "output_throughput": 2769.2635262803883
+  },
+  {
+    "phase": "baseline_after",
+    "output_throughput": 2775.8860183809165
+  },
+  {
+    "phase": "baseline_after",
+    "output_throughput": 2768.38019678889
+  }
+]

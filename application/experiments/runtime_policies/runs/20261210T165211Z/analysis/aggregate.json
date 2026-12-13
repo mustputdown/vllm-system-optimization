@@ -1,0 +1,47 @@
+[
+  {
+    "phase": "baseline_before",
+    "workload": "sharegpt128",
+    "repeats": 1,
+    "output_token_throughput": 1696.7513782411766,
+    "output_token_throughput_std": null,
+    "p95_ttft_ms": 124.23774723429231,
+    "p95_ttft_ms_std": null,
+    "p95_tpot_ms": 29.47043648201714,
+    "p95_tpot_ms_std": null,
+    "p95_e2e_ms": 10285.488224844446,
+    "p95_e2e_ms_std": null,
+    "preemptions": 0.0,
+    "preemptions_std": null
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode64",
+    "repeats": 1,
+    "output_token_throughput": 2548.3841684485615,
+    "output_token_throughput_std": null,
+    "p95_ttft_ms": 1531.2206321861595,
+    "p95_ttft_ms_std": null,
+    "p95_tpot_ms": 24.147952423131883,
+    "p95_tpot_ms_std": null,
+    "p95_e2e_ms": 9634.629906341434,
+    "p95_e2e_ms_std": null,
+    "preemptions": 0.0,
+    "preemptions_std": null
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "phase_shift96",
+    "repeats": 1,
+    "output_token_throughput": 2096.48198238993,
+    "output_token_throughput_std": null,
+    "p95_ttft_ms": 3696.5816968586296,
+    "p95_ttft_ms_std": null,
+    "p95_tpot_ms": 70.64871788246646,
+    "p95_tpot_ms_std": null,
+    "p95_e2e_ms": 12927.722838940099,
+    "p95_e2e_ms_std": null,
+    "preemptions": 0.0,
+    "preemptions_std": null
+  }
+]

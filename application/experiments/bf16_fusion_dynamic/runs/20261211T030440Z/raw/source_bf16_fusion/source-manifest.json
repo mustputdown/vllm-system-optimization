@@ -1,0 +1,18 @@
+{
+  "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/models/qwen2.py",
+  "version": "0.10.1",
+  "baseline_sha256": "0f5c0c303f77e14c0f7e09bdfef86d8fb54e1e904e89f83bfb7113ea05c4fa94",
+  "patched_sha256": "400cd0ad0f95104b85e824245fde1a0d40a076b8381020cb0babcb05e7b98ffe",
+  "supported": "single-GPU Qwen2.5-7B BF16 unquantized, no adapters; experimental default off",
+  "fused_m": [
+    32,
+    64
+  ],
+  "config": [
+    16,
+    64,
+    64,
+    4,
+    3
+  ]
+}

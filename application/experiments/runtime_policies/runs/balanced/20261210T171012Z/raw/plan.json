@@ -1,0 +1,24 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt128",
+    "decode64",
+    "phase_shift96"
+  ],
+  "reference_run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/runtime_policies/runs/20261210T165515Z",
+  "phases": [
+    {
+      "name": "adaptive_balanced",
+      "budget": 4096,
+      "adaptive": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.balanced.BalancedScheduler"
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048
+    }
+  ],
+  "post_v1_revision": true,
+  "note": "V2 designed after V1 showed admission/throughput regression. Same workloads are development data, not independent held-out performance validation."
+}

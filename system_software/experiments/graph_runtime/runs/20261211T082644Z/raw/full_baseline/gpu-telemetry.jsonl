@@ -1,0 +1,9 @@
+{"utc": "2026-12-11T08:33:39.703422+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 51.15, 47", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T08:33:44.902936+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 20.32, 44", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T08:33:50.077752+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 19.69, 43", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T08:33:55.148589+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 19.35, 42", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T08:34:00.309639+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 472, 0, 29.99, 43", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3883993, 462", "processes_error": null}
+{"utc": "2026-12-11T08:34:05.501757+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 15116, 0, 59.33, 43", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3883993, 15106", "processes_error": null}
+{"utc": "2026-12-11T08:34:10.605509+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 15116, 0, 58.88, 43", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3883993, 15106", "processes_error": null}
+{"utc": "2026-12-11T08:34:15.774383+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 15132, 0, 119.30, 44", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3883993, 15122", "processes_error": null}
+{"utc": "2026-12-11T08:34:20.892187+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 22936, 0, 237.70, 50", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3883993, 22926", "processes_error": null}

@@ -1,0 +1,160 @@
+/HDD/users/fengangran/hw/system_optimizer/application/experiments/source_bf16_fusion_dynamic/validation/20261211T030319Z
+{
+  "status": "completed",
+  "gpu": "2",
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.1+cu128",
+  "seed": 20261213,
+  "rows": [
+    {
+      "layer": 11,
+      "m": 32,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002460115938447416,
+      "equal_fraction": 0.9960888028144836
+    },
+    {
+      "layer": 11,
+      "m": 32,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022026612714398652,
+      "equal_fraction": 0.996138334274292
+    },
+    {
+      "layer": 11,
+      "m": 32,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00020470624440349638,
+      "equal_fraction": 0.9964154362678528
+    },
+    {
+      "layer": 11,
+      "m": 64,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00021429822663776577,
+      "equal_fraction": 0.9960649013519287
+    },
+    {
+      "layer": 11,
+      "m": 64,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00028047585510648787,
+      "equal_fraction": 0.9961012005805969
+    },
+    {
+      "layer": 11,
+      "m": 64,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002664559578988701,
+      "equal_fraction": 0.9962562322616577
+    },
+    {
+      "layer": 17,
+      "m": 32,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00021910540817771107,
+      "equal_fraction": 0.9960805773735046
+    },
+    {
+      "layer": 17,
+      "m": 32,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00024177893646992743,
+      "equal_fraction": 0.9960706830024719
+    },
+    {
+      "layer": 17,
+      "m": 32,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002270739059895277,
+      "equal_fraction": 0.9963181018829346
+    },
+    {
+      "layer": 17,
+      "m": 64,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002358262281632051,
+      "equal_fraction": 0.9960137605667114
+    },
+    {
+      "layer": 17,
+      "m": 64,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002816038322634995,
+      "equal_fraction": 0.9959716796875
+    },
+    {
+      "layer": 17,
+      "m": 64,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022910065308678895,
+      "equal_fraction": 0.9962216019630432
+    },
+    {
+      "layer": 23,
+      "m": 32,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002142334560630843,
+      "equal_fraction": 0.9960575103759766
+    },
+    {
+      "layer": 23,
+      "m": 32,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00025171597371809185,
+      "equal_fraction": 0.9959617853164673
+    },
+    {
+      "layer": 23,
+      "m": 32,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00021021239808760583,
+      "equal_fraction": 0.9963131546974182
+    },
+    {
+      "layer": 23,
+      "m": 64,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00021236049360595644,
+      "equal_fraction": 0.9960426092147827
+    },
+    {
+      "layer": 23,
+      "m": 64,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00023006358242128044,
+      "equal_fraction": 0.9960747957229614
+    },
+    {
+      "layer": 23,
+      "m": 64,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002379050711169839,
+      "equal_fraction": 0.9963164925575256
+    }
+  ],
+  "fallback_equal": true,
+  "cuda_graph_equal": true,
+  "torch_compile_equal": true,
+  "kernel_sha256": "b51ab6e68a67dfb5f57bd36688b868a21b592830e5eadb958e61f9af4b19e6b5",
+  "scope": "Held-out local numerical check; task accuracy still requires full service evaluation",
+  "dynamic_activation_variant_count": 1,
+  "dynamic_activation_sha256": "275023775dff3721ded7507b3efaf3ddcdad01d2f334a336145c5d6af5f16fff"
+}
+Traceback (most recent call last):
+  File "/HDD/users/fengangran/hw/system_optimizer/application/experiments/bf16_fusion_dynamic/run.py", line 10, in <module>
+    if __name__=='__main__':common.main()
+                            ^^^^^^^^^^^^^
+  File "/HDD/users/fengangran/hw/system_optimizer/application/experiments/runtime_policies/run.py", line 25, in main
+    with socket.socket() as sock:sock.bind(('127.0.0.1',PORT))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 98] Address already in use
+Traceback (most recent call last):
+  File "/HDD/users/fengangran/hw/system_optimizer/application/experiments/bf16_fusion/continue_dynamic.py", line 24, in <module>
+    run('application/experiments/bf16_fusion_dynamic/run.py')
+  File "/HDD/users/fengangran/hw/system_optimizer/application/experiments/bf16_fusion/continue_dynamic.py", line 15, in run
+    def run(script,*args):subprocess.run([sys.executable,str(ROOT/script),*map(str,args)],cwd=ROOT,env=env,check=True)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/python', '/HDD/users/fengangran/hw/system_optimizer/application/experiments/bf16_fusion_dynamic/run.py']' returned non-zero exit status 1.

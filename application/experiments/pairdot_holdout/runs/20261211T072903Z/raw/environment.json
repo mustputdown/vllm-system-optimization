@@ -1,0 +1,8 @@
+{
+  "gpu": "2",
+  "port": 18890,
+  "pid": 3838875,
+  "workloads_sha256": "01482f8591d8699a4fb4ff611cd96c7a70ea08e4d71241f4e26c17938c97734e",
+  "performance_profiler": false,
+  "compiler_cache_root": "default; actual path in server.log"
+}

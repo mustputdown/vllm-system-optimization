@@ -1,0 +1,17 @@
+{
+  "cache": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/7dd5220f69/rank_0_0/triton_cache",
+  "variant_count": 1,
+  "runtime_total_variants": 1,
+  "variants_created_during_performance": 0,
+  "variants": [
+    {
+      "file": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/7dd5220f69/rank_0_0/triton_cache/LD674M5AXKRUH5LVGSZHHUYGU6MQCYGY7TGYEGK46ZJW5SCM2WEA/activation_kernel.ttir",
+      "sha256": "da727e51e041e5354ad361bf48caca645379ff7bc3af783264c6eac03a037041",
+      "mtime": 1796958336.4891973,
+      "runtime_total": true,
+      "inferred_m": null,
+      "created_in_performance_windows": []
+    }
+  ],
+  "limitation": "Cache timestamps establish specialization during the live windows, not total compiler wall time or sole-cause attribution."
+}

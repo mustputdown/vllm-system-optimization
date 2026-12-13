@@ -1,0 +1,12 @@
+{
+  "reason": "Combined PYTHONPATH overridden by BLAS overlay; actual combined phase was LT only",
+  "invalid_phases": [
+    "combined"
+  ],
+  "valid_completed_phases": [
+    "baseline_before",
+    "lt_only",
+    "pairdot_only"
+  ],
+  "action": "Interrupted own coordinator; cleanup through runner finally; corrected continuation will reference valid phases explicitly"
+}

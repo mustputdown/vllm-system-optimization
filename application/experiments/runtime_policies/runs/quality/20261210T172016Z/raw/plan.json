@@ -1,0 +1,25 @@
+{
+  "phases": [
+    {
+      "name": "baseline",
+      "budget": 2048
+    },
+    {
+      "name": "dirty_rows",
+      "budget": 2048,
+      "dirty": true
+    },
+    {
+      "name": "adaptive_balanced",
+      "budget": 4096,
+      "adaptive": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.balanced.BalancedScheduler"
+    }
+  ],
+  "dataset": "GSM8K full test 1319",
+  "max_tokens": 512,
+  "temperature": 0,
+  "concurrency": 64,
+  "seed": 20261209,
+  "gpu": "2"
+}

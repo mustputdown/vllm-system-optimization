@@ -1,0 +1,6 @@
+{
+  "diagnostic": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/graph_runtime/runs/20261211T090910Z",
+  "cache_probe": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/graph_runtime/runs/cache-probes/20261211T083727Z",
+  "diagnostic_reference": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/graph_runtime/runs/20261211T090910Z/reference.json",
+  "note": "Formal five phases freshly completed; diagnostic first two phases explicitly reused after capture-log assertion fix."
+}

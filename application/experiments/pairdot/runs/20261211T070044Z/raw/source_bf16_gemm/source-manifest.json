@@ -1,0 +1,7 @@
+{
+  "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/layers/linear.py",
+  "version": "0.10.1",
+  "tuning_sha256": "43825ff3b631601ab3f22d33febf4520d81a6ff84e0d28a15c7d542f1c62e6fc",
+  "baseline_sha256": "7a0252321c5fadca3f7594d894022308633c3e8a8edf82692b2a594e541c1870",
+  "patched_sha256": "4ca4ec1dfac024065897a4bd19180f0176bd6f3874ef514e41c81849c7597805"
+}

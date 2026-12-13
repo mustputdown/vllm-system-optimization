@@ -1,0 +1,9 @@
+{
+  "path": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/graph_runtime/runs/20261211T082644Z",
+  "phases": [
+    "baseline",
+    "optimized"
+  ],
+  "reference_only": true,
+  "reason": "Full-mode logging assertion corrected; first two complete diagnostic phases retained"
+}

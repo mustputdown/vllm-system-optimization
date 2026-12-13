@@ -1,0 +1,6918 @@
+{
+  "environment": {
+    "gpu": "2",
+    "device": "NVIDIA GeForce RTX 4090",
+    "torch": "2.7.1+cu128",
+    "layers": [
+      9,
+      13,
+      19
+    ],
+    "seed": 20261214,
+    "weight_layout": "original native, no weight permutation",
+    "M": "runtime non-specialized",
+    "precision": "BF16 operands, FP32 accumulation, BF16 projection rounding then FP32 activation",
+    "paired_measurements": 5,
+    "weights_bytes": 814743552,
+    "diagnostic_development_only": true,
+    "kernel_sha256": "e232931821432c983770524e00e087c8c57716d32b5a724ff1fa9b49de782281"
+  },
+  "rows": [
+    {
+      "m": 32,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.5420373280843099,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.5416959921518961,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.29730133215586346,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.2969599962234497,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.5427199999491373,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.5416959921518961,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.30617600679397583,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.30754133065541583,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.5464746554692587,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.5457919836044312,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.3471359809239705,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.34781865278879803,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.544426679611206,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.544426679611206,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.3092479904492696,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.30856533845265705,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.549888014793396,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.5495466788609823,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.35123201211293537,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.3515733480453491,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.29422932863235474,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.2945706645647685,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.35020800431569415,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00023224425967782736,
+          "valid": true,
+          "median_ms": 0.34986666838328045,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          32,
+          128,
+          64,
+          4,
+          4,
+          0
+        ],
+        "nrmse": 0.00023224425967782736,
+        "valid": true,
+        "median_ms": 0.29422932863235474,
+        "registers": 140,
+        "shared_bytes": 61440,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.3170986572901408,
+          0.3170986572901408,
+          0.3170986572901408,
+          0.31778132915496826,
+          0.3170986572901408
+        ],
+        "lt": [
+          0.3174399932225545,
+          0.3174399932225545,
+          0.3170986572901408,
+          0.3170986572901408,
+          0.3170986572901408
+        ],
+        "pairdot": [
+          0.2945706645647685,
+          0.29422932863235474,
+          0.29422932863235474,
+          0.29422932863235474,
+          0.29422932863235474
+        ]
+      },
+      "speedup_vs_original": 1.0777262034484731,
+      "speedup_vs_lt": 1.0777262034484731,
+      "lt_hit": false
+    },
+    {
+      "m": 64,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5536426703135172,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5488640069961548,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.30139732360839844,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.2983253399531047,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5713920195897421,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.571733315785726,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.30822400252024335,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.30958932638168335,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5495466788609823,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5495466788609823,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.35123201211293537,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.35089067618052167,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5744640032450358,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5778773228327433,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.31539199749628705,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.31436800956726074,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.553984006245931,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.5536426703135172,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.35396265983581543,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.35396265983581543,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.2959360082944234,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.29661866029103595,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.353279987970988,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024694501189514995,
+          "valid": true,
+          "median_ms": 0.353279987970988,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          32,
+          128,
+          64,
+          4,
+          4,
+          0
+        ],
+        "nrmse": 0.00024694501189514995,
+        "valid": true,
+        "median_ms": 0.2959360082944234,
+        "registers": 140,
+        "shared_bytes": 61440,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.3300693432490031,
+          0.3300693432490031,
+          0.3293866713841756,
+          0.32972800731658936,
+          0.3304106593132019
+        ],
+        "lt": [
+          0.3188053369522095,
+          0.3188053369522095,
+          0.3184640010197957,
+          0.3184640010197957,
+          0.318122665087382
+        ],
+        "pairdot": [
+          0.29627732435862225,
+          0.2959360082944234,
+          0.2959360082944234,
+          0.2959360082944234,
+          0.29661866029103595
+        ]
+      },
+      "speedup_vs_original": 1.1140553667532047,
+      "speedup_vs_lt": 1.0761245407586881,
+      "lt_hit": true
+    },
+    {
+      "m": 120,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.566271980603536,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5683199961980184,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5478399991989136,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5502293507258097,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.566271980603536,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5631999969482422,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.3201706608136495,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.32494932413101196,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5614933172861735,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5604693492253622,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.35020800431569415,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.3505493402481079,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5734399954477946,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.5751466751098633,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.32358400026957196,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.32290132840474445,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.6468266646067301,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.6509226560592651,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.3553280035654704,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.3556693394978841,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.3293866713841756,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.3327999909718831,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.353279987970988,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025741333956830204,
+          "valid": true,
+          "median_ms": 0.3519146839777629,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          32,
+          128,
+          64,
+          4,
+          3,
+          0
+        ],
+        "nrmse": 0.00025741333956830204,
+        "valid": true,
+        "median_ms": 0.3201706608136495,
+        "registers": 140,
+        "shared_bytes": 40960,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.36932265758514404,
+          0.3696639935175578,
+          0.3696639935175578,
+          0.36932265758514404,
+          0.3696639935175578
+        ],
+        "lt": [
+          0.33211733897527057,
+          0.3324586749076843,
+          0.3327999909718831,
+          0.3327999909718831,
+          0.3327999909718831
+        ],
+        "pairdot": [
+          0.32255999247233075,
+          0.3218773404757182,
+          0.32255999247233075,
+          0.32358400026957196,
+          0.3232426643371582
+        ]
+      },
+      "speedup_vs_original": 1.1449735435395776,
+      "speedup_vs_lt": 1.0296296711494983,
+      "lt_hit": true
+    },
+    {
+      "m": 128,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5546666781107584,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.552618662516276,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5123413403828939,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5133653481801351,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5608106851577759,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5631999969482422,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3242666721343994,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3259733319282532,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5625173250834147,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5611519813537598,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3515733480453491,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.35123201211293537,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5744640032450358,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.5768533150355021,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3256319959958394,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.32358400026957196,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.6485333442687988,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.6505813201268514,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3563520113627116,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3566933472951253,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3314346671104431,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3351893424987793,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.3529386520385742,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00026245517074130476,
+          "valid": true,
+          "median_ms": 0.35259731610616046,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          32,
+          256,
+          64,
+          8,
+          3,
+          1
+        ],
+        "nrmse": 0.00026245517074130476,
+        "valid": true,
+        "median_ms": 0.32358400026957196,
+        "registers": 128,
+        "shared_bytes": 73728,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.37273601690928143,
+          0.3723946809768677,
+          0.37273601690928143,
+          0.3723946809768677,
+          0.37273601690928143
+        ],
+        "lt": [
+          0.3351893424987793,
+          0.3351893424987793,
+          0.33450667063395184,
+          0.33553067843119305,
+          0.3351893424987793
+        ],
+        "pairdot": [
+          0.3232426643371582,
+          0.32358400026957196,
+          0.32392533620198566,
+          0.3232426643371582,
+          0.32358400026957196
+        ]
+      },
+      "speedup_vs_original": 1.1518987854738238,
+      "speedup_vs_lt": 1.0358650063647743,
+      "lt_hit": true
+    },
+    {
+      "m": 136,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.599722663561503,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.6021120150883993,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5676373243331909,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5666133165359497,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5430613358815511,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5468159914016724,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.37649067242940265,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.37751468022664386,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.6034773190816244,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.6062080065409342,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.3461120128631592,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.343722661336263,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5672959884007772,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5666133165359497,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.3614720106124878,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.35942399501800537,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5775359869003296,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.5785599946975708,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.3781973520914714,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.37887998421986896,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.3839999834696452,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.3843413194020589,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.33928533395131427,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002528242184780538,
+          "valid": true,
+          "median_ms": 0.33894399801890057,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          128,
+          64,
+          4,
+          3,
+          1
+        ],
+        "nrmse": 0.0002528242184780538,
+        "valid": true,
+        "median_ms": 0.33894399801890057,
+        "registers": 168,
+        "shared_bytes": 49152,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.3768320083618164,
+          0.37751468022664386,
+          0.3778560161590576,
+          0.3778560161590576,
+          0.37649067242940265
+        ],
+        "lt": [
+          0.3829760154088338,
+          0.38331735134124756,
+          0.3826346794764201,
+          0.38331735134124756,
+          0.38365864753723145
+        ],
+        "pairdot": [
+          0.33553067843119305,
+          0.33791999022165936,
+          0.33826132615407306,
+          0.3386026620864868,
+          0.33928533395131427
+        ]
+      },
+      "speedup_vs_original": 1.1170535528112657,
+      "speedup_vs_lt": 1.132056520108928,
+      "lt_hit": true
+    },
+    {
+      "m": 160,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.6536533435185751,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.6468266646067301,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.634879986445109,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.6352213223775228,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.5485226710637411,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.5502293507258097,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.38741334279378253,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.3891199827194214,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.6062080065409342,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.609279990196228,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.35259731610616046,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.3519146839777629,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.5683199961980184,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.5672959884007772,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.36932265758514404,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.3662506739298503,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.5765120188395182,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.5785599946975708,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.3839999834696452,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.38468265533447266,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.3938986857732137,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.39628799756368,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.34884266058603924,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025277494569309056,
+          "valid": true,
+          "median_ms": 0.3495253324508667,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          128,
+          64,
+          4,
+          3,
+          0
+        ],
+        "nrmse": 0.00025277494569309056,
+        "valid": true,
+        "median_ms": 0.34884266058603924,
+        "registers": 168,
+        "shared_bytes": 49152,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.3863893349965413,
+          0.3860479990641276,
+          0.38570666313171387,
+          0.38570666313171387,
+          0.3860479990641276
+        ],
+        "lt": [
+          0.38570666313171387,
+          0.3860479990641276,
+          0.3863893349965413,
+          0.3860479990641276,
+          0.3863893349965413
+        ],
+        "pairdot": [
+          0.34986666838328045,
+          0.3495253324508667,
+          0.3485013246536255,
+          0.3485013246536255,
+          0.34986666838328045
+        ]
+      },
+      "speedup_vs_original": 1.1044921876110223,
+      "speedup_vs_lt": 1.1044921876110223,
+      "lt_hit": false
+    },
+    {
+      "m": 168,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.7075839837392172,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.7031466960906982,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.6901760101318359,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.6905173460642496,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.559445341428121,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.5655893484751383,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.44066135088602704,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.4403200149536133,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.6075733502705892,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.6109866698582967,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.35498666763305664,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.3546453317006429,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.5860693454742432,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.5884586572647095,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.4222293297449748,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.4235946734746297,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.5782186587651571,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.5802666743596395,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.3860479990641276,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.38741334279378253,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.4457813501358032,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.4471466541290283,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.35259731610616046,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002658927987795323,
+          "valid": true,
+          "median_ms": 0.3505493402481079,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          128,
+          64,
+          4,
+          3,
+          1
+        ],
+        "nrmse": 0.0002658927987795323,
+        "valid": true,
+        "median_ms": 0.3505493402481079,
+        "registers": 168,
+        "shared_bytes": 49152,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.3891199827194214,
+          0.38980265458424884,
+          0.38980265458424884,
+          0.39048532644907635,
+          0.3911679983139038
+        ],
+        "lt": [
+          0.38946131865183514,
+          0.38980265458424884,
+          0.38980265458424884,
+          0.39048532644907635,
+          0.3911679983139038
+        ],
+        "pairdot": [
+          0.35123201211293537,
+          0.3515733480453491,
+          0.3519146839777629,
+          0.35089067618052167,
+          0.33723731835683185
+        ]
+      },
+      "speedup_vs_original": 1.1087377833144751,
+      "speedup_vs_lt": 1.1088434573742882,
+      "lt_hit": false
+    },
+    {
+      "m": 184,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.7837013403574625,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.7813119888305664,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.7673172950744629,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.7693653106689453,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.5611519813537598,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.5679786602656046,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.45021867752075195,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.4495360056559245,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.6096213261286417,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.6116693417231241,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.36181334654490155,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.36078933874766034,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.5870933135350546,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.5894826650619507,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.4304213523864746,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.42803200085957843,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.5789013306299845,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.5802666743596395,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.38946131865183514,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.3901439905166626,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.4580693244934082,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.45533867677052814,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.3573760191599528,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002346381515963003,
+          "valid": true,
+          "median_ms": 0.3573760191599528,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          128,
+          64,
+          4,
+          3,
+          0
+        ],
+        "nrmse": 0.0002346381515963003,
+        "valid": true,
+        "median_ms": 0.3573760191599528,
+        "registers": 168,
+        "shared_bytes": 49152,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.39560532569885254,
+          0.39662933349609375,
+          0.3959466616312663,
+          0.3949226538340251,
+          0.3959466616312663
+        ],
+        "lt": [
+          0.3959466616312663,
+          0.39628799756368,
+          0.3959466616312663,
+          0.39662933349609375,
+          0.3969706694285075
+        ],
+        "pairdot": [
+          0.3573760191599528,
+          0.3566933472951253,
+          0.35703468322753906,
+          0.3573760191599528,
+          0.3580586512883504
+        ]
+      },
+      "speedup_vs_original": 1.1069722211041508,
+      "speedup_vs_lt": 1.1089865501356027,
+      "lt_hit": false
+    },
+    {
+      "m": 192,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.7741440137227377,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.7690239747365316,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.7454720338185629,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.7475199699401855,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.5638826688130697,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.5690026680628458,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.4532906611760457,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.45431466897328693,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.6106453339258829,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.6140586535135905,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.36181334654490155,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.36113067468007404,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.5901653369267782,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.5908480087916056,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.4334933360417684,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.43246932824452716,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.5829973220825195,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.5819733142852783,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.3911679983139038,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.3911679983139038,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.45875199635823566,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.4618240197499593,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.36317865053812665,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.000267455936409533,
+          "valid": true,
+          "median_ms": 0.36317865053812665,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          128,
+          64,
+          8,
+          3,
+          1
+        ],
+        "nrmse": 0.000267455936409533,
+        "valid": true,
+        "median_ms": 0.36113067468007404,
+        "registers": 97,
+        "shared_bytes": 49152,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.40174933274586994,
+          0.4020906686782837,
+          0.4010666608810425,
+          0.3990186850229899,
+          0.4020906686782837
+        ],
+        "lt": [
+          0.3993599812189738,
+          0.39867734909057617,
+          0.3997013171513875,
+          0.3990186850229899,
+          0.4020906686782837
+        ],
+        "pairdot": [
+          0.3628373146057129,
+          0.3614720106124878,
+          0.36215468247731525,
+          0.36556800206502277,
+          0.3662506739298503
+        ]
+      },
+      "speedup_vs_original": 1.1072437055776412,
+      "speedup_vs_lt": 1.1006585186888764,
+      "lt_hit": false
+    },
+    {
+      "m": 200,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.8301226298014323,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.8294400374094645,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.8065706888834635,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.8089599609375,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.582314650217692,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.5894506772359213,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.5232640107472738,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.5218986670176188,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.6307839949925741,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.6311253309249878,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.4843519926071167,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.48605867226918537,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.6174720128377279,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.6198613246281942,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.5075626770655314,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.5021013418833414,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.661845326423645,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.6652586857477824,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.46250665187835693,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.4631893237431844,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.5239466826121012,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.5266773303349813,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.4809386730194092,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002436349168419838,
+          "valid": true,
+          "median_ms": 0.4802560011545817,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          256,
+          64,
+          8,
+          3,
+          0
+        ],
+        "nrmse": 0.0002436349168419838,
+        "valid": true,
+        "median_ms": 0.46250665187835693,
+        "registers": 178,
+        "shared_bytes": 81920,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.49698134263356525,
+          0.48605867226918537,
+          0.48469332853953045,
+          0.4809386730194092,
+          0.49698134263356525
+        ],
+        "lt": [
+          0.49595733483632404,
+          0.4843519926071167,
+          0.48503466447194415,
+          0.4805973370869954,
+          0.4986879825592041
+        ],
+        "pairdot": [
+          0.4614826838175456,
+          0.47035733858744305,
+          0.47035733858744305,
+          0.4710400104522705,
+          0.4618240197499593
+        ]
+      },
+      "speedup_vs_original": 1.033381712994839,
+      "speedup_vs_lt": 1.0312046282270824,
+      "lt_hit": false
+    },
+    {
+      "m": 256,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 1.0130773385365803,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 1.0291199684143066,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 1.0007893244425456,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 1.0004479885101318,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6277120113372803,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6232746839523315,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6027946472167969,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.5812906821568807,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6516053279240926,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6440960168838501,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.49425065517425537,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.500053326288859,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6215680042902628,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6246399879455566,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.5942613283793131,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.5922133525212606,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6652586857477824,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6693546772003174,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.474453330039978,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.475818673769633,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6027946472167969,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.6027946472167969,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.49595733483632404,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00024349316663574427,
+          "valid": true,
+          "median_ms": 0.49425065517425537,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          256,
+          64,
+          8,
+          3,
+          0
+        ],
+        "nrmse": 0.00024349316663574427,
+        "valid": true,
+        "median_ms": 0.474453330039978,
+        "registers": 178,
+        "shared_bytes": 81920,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.5362346569697062,
+          0.5372586647669474,
+          0.535210649172465,
+          0.5372586647669474,
+          0.5358933210372925
+        ],
+        "lt": [
+          0.53657599290212,
+          0.5369173288345337,
+          0.5372586647669474,
+          0.5362346569697062,
+          0.5358933210372925
+        ],
+        "pairdot": [
+          0.47377065817515057,
+          0.47377065817515057,
+          0.47377065817515057,
+          0.47172268231709796,
+          0.4734293222427368
+        ]
+      },
+      "speedup_vs_original": 1.1319394381798116,
+      "speedup_vs_lt": 1.1332853134100975,
+      "lt_hit": false
+    },
+    {
+      "m": 512,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 2.016597270965576,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 2.023423989613851,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 2.0268373489379883,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 2.0241066614786782,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.1980799833933513,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.1950080394744873,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.1366399923960369,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.125696023305257,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.9318400224049886,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.93559463818868,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.9052159786224365,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.905898650487264,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.140394687652588,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.140053351720174,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.083733320236206,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.085034688313802,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.9359359741210938,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.9393493334452311,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.9188693364461263,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.9198933442433676,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.1438079675038655,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 1.140053351720174,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.8994133472442627,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002565862378105521,
+          "valid": true,
+          "median_ms": 0.8915627002716064,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          128,
+          64,
+          4,
+          3,
+          1
+        ],
+        "nrmse": 0.0002565862378105521,
+        "valid": true,
+        "median_ms": 0.8915627002716064,
+        "registers": 168,
+        "shared_bytes": 49152,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          0.9734826882680258,
+          0.9854293664296468,
+          0.9854293664296468,
+          0.9786026477813721,
+          0.9840640226999918
+        ],
+        "lt": [
+          0.9260373115539551,
+          0.9260373115539551,
+          0.9229653676350912,
+          0.9260373115539551,
+          0.9260373115539551
+        ],
+        "pairdot": [
+          0.8867839972178141,
+          0.8854186534881592,
+          0.8915627002716064,
+          0.8888320128122965,
+          0.8874666690826416
+        ]
+      },
+      "speedup_vs_original": 1.1052833032712615,
+      "speedup_vs_lt": 1.0434615110798282,
+      "lt_hit": true
+    },
+    {
+      "m": 768,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 3.0812158584594727,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 3.079509417215983,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 3.0846293767293296,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 3.079509417215983,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.7745919227600098,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.7401173909505208,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.6776533126831055,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.6895999908447266,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.3547520637512207,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.3151573340098064,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.3175466855367024,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.310378630956014,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.6421546936035156,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.6571733156840007,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.5919787089029949,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.5936853090922039,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.2489386399586995,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.2861440181732178,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.290239969889323,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.2936533292134602,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.7073493003845215,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.7138346036275227,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.2861440181732178,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025213047047145665,
+          "valid": true,
+          "median_ms": 1.2847786744435628,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          256,
+          32,
+          8,
+          3,
+          0
+        ],
+        "nrmse": 0.00025213047047145665,
+        "valid": true,
+        "median_ms": 1.2489386399586995,
+        "registers": 128,
+        "shared_bytes": 40960,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          1.4039039611816406,
+          1.4766079584757488,
+          1.4039039611816406,
+          1.3875199953715007,
+          1.3967359860738118
+        ],
+        "lt": [
+          1.362602710723877,
+          1.3076480229695637,
+          1.3079893589019775,
+          1.3093547026316326,
+          1.3069653511047363
+        ],
+        "pairdot": [
+          1.2898986339569092,
+          1.2759040196736653,
+          1.2868266900380452,
+          1.2789759635925293,
+          1.2881920337677002
+        ]
+      },
+      "speedup_vs_original": 1.0883831676563664,
+      "speedup_vs_lt": 1.0237523924638678,
+      "lt_hit": true
+    },
+    {
+      "m": 1024,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 4.196352005004883,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 4.197375933329265,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 4.136277198791504,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 4.126720110575358,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.352128028869629,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.352469285329183,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.257578690846761,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.2623039881388345,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.7814186414082844,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.7783466974894206,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.71997865041097,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.7295360565185547,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.2203733126322427,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.2169599533081055,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.12445863087972,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.128554662068685,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.7346560160319011,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.730218728383382,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.7694719632466633,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.749674638112386,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.2975145975748696,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 2.2981972694396973,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.700522740681966,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002455173816997558,
+          "valid": true,
+          "median_ms": 1.688576062520345,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          128,
+          64,
+          4,
+          3,
+          1
+        ],
+        "nrmse": 0.0002455173816997558,
+        "valid": true,
+        "median_ms": 1.688576062520345,
+        "registers": 168,
+        "shared_bytes": 49152,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          1.825109322865804,
+          1.8534399668375652,
+          1.8244266510009766,
+          1.8305706977844238,
+          1.853098710378011
+        ],
+        "lt": [
+          1.9070293108622234,
+          1.826133410135905,
+          1.9042986234029133,
+          1.9073707262674968,
+          1.82476806640625
+        ],
+        "pairdot": [
+          1.691989262898763,
+          1.691648006439209,
+          1.705301284790039,
+          1.705301284790039,
+          1.7008639971415203
+        ]
+      },
+      "speedup_vs_original": 1.078676657639645,
+      "speedup_vs_lt": 1.1166933611015109,
+      "lt_hit": false
+    },
+    {
+      "m": 1536,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 6.386346817016602,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 6.388053258260091,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 6.261760075887044,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 6.247082392374675,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.564202626546224,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.564202626546224,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.4522453943888345,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.4443947474161782,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.65011199315389,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.6579626401265464,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.5941333770751953,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.5709226926167807,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.3228801091512046,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.283967971801758,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.1836160024007163,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.220479965209961,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.5364480018615723,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.5292159716288247,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.583552042643229,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.5903786023457847,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.437568028767904,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 3.4805758794148765,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.5473705927530923,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.0002501099370419979,
+          "valid": true,
+          "median_ms": 2.546687920888265,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          256,
+          32,
+          8,
+          3,
+          1
+        ],
+        "nrmse": 0.0002501099370419979,
+        "valid": true,
+        "median_ms": 2.5292159716288247,
+        "registers": 128,
+        "shared_bytes": 40960,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          2.7589972813924155,
+          2.770602544148763,
+          2.761727968851725,
+          2.909184137980143,
+          2.7637761433919272
+        ],
+        "lt": [
+          2.6258773803710938,
+          2.6255359649658203,
+          2.637141386667887,
+          2.636799971262614,
+          2.6258773803710938
+        ],
+        "pairdot": [
+          2.5477120081583657,
+          2.532693386077881,
+          2.5364480018615723,
+          2.5473705927530923,
+          2.5477120081583657
+        ]
+      },
+      "speedup_vs_original": 1.0888171044014359,
+      "speedup_vs_lt": 1.0351065442790048,
+      "lt_hit": true
+    },
+    {
+      "m": 2048,
+      "options": [
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 8.613141377766928,
+          "registers": 56,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 8.592021306355795,
+          "registers": 55,
+          "shared_bytes": 18432,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 8.324437459309896,
+          "registers": 80,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            16,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 8.30190912882487,
+          "registers": 72,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.8257706960042315,
+          "registers": 80,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.81382401784261,
+          "registers": 78,
+          "shared_bytes": 20480,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.608682632446289,
+          "registers": 140,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.611071904500325,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.5310932795206704,
+          "registers": 154,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            32,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.54474671681722,
+          "registers": 141,
+          "shared_bytes": 24576,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.406165440877279,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.40445868174235,
+          "registers": 97,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.43562666575114,
+          "registers": 94,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.4629332224528,
+          "registers": 102,
+          "shared_bytes": 36864,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.280319849650065,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.27451737721761,
+          "registers": 128,
+          "shared_bytes": 73728,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.344383875528971,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            32,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.3641812006632485,
+          "registers": 128,
+          "shared_bytes": 40960,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.417429288228353,
+          "registers": 178,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            256,
+            64,
+            8,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.436544100443522,
+          "registers": 176,
+          "shared_bytes": 81920,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.623701413472493,
+          "registers": 140,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            32,
+            128,
+            64,
+            4,
+            4,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 4.641791979471843,
+          "registers": 128,
+          "shared_bytes": 61440,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            0
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.4030933380126953,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        },
+        {
+          "config": [
+            64,
+            128,
+            64,
+            4,
+            3,
+            1
+          ],
+          "nrmse": 0.00025338519481010735,
+          "valid": true,
+          "median_ms": 3.3897813161214194,
+          "registers": 168,
+          "shared_bytes": 49152,
+          "spills": 0
+        }
+      ],
+      "selected": {
+        "config": [
+          64,
+          256,
+          32,
+          8,
+          3,
+          0
+        ],
+        "nrmse": 0.00025338519481010735,
+        "valid": true,
+        "median_ms": 3.344383875528971,
+        "registers": 128,
+        "shared_bytes": 40960,
+        "spills": 0
+      },
+      "paired_ms": {
+        "original": [
+          3.6727466583251953,
+          3.6864000956217446,
+          3.67957337697347,
+          3.6765012741088867,
+          3.6819626490275064
+        ],
+        "lt": [
+          3.5549866358439126,
+          3.5710293451944985,
+          3.571370760599772,
+          3.5710293451944985,
+          3.5679572423299155
+        ],
+        "pairdot": [
+          3.3457492192586265,
+          3.3648640314737954,
+          3.351893424987793,
+          3.3522345225016275,
+          3.3542826970418296
+        ]
+      },
+      "speedup_vs_original": 1.0976900224523891,
+      "speedup_vs_lt": 1.0637020086221496,
+      "lt_hit": true
+    }
+  ]
+}

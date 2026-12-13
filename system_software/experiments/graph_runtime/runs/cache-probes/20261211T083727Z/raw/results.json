@@ -1,0 +1,172 @@
+{
+  "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py",
+  "source_sha256": "a7400dcd2271640139386dcabf596ca7a0437d70ad1b9195db705da5f1495e3f",
+  "behavior_checks": [
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        64,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        64,
+        true
+      ],
+      "mode": "PIECEWISE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "NONE",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "direct"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "FULL",
+      "debug": false,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "direct"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": true,
+      "pointer": 100,
+      "outcome": [
+        "ok",
+        "graph"
+      ]
+    },
+    {
+      "key": [
+        128,
+        false
+      ],
+      "mode": "PIECEWISE",
+      "debug": true,
+      "pointer": 101,
+      "outcome": [
+        "assert"
+      ]
+    }
+  ],
+  "capture_transition_checked": true,
+  "rows": [
+    {
+      "pattern": "constant",
+      "pairs_ns_per_call": [
+        {
+          "base": 680.38755,
+          "candidate": 537.68479
+        },
+        {
+          "candidate": 528.46548,
+          "base": 682.99425
+        },
+        {
+          "base": 675.53564,
+          "candidate": 534.76657
+        },
+        {
+          "candidate": 527.6442,
+          "base": 681.92431
+        },
+        {
+          "base": 672.5377,
+          "candidate": 534.64451
+        },
+        {
+          "candidate": 531.31965,
+          "base": 684.59202
+        },
+        {
+          "base": 676.06042,
+          "candidate": 535.51861
+        }
+      ],
+      "median_saved_ns_per_call": 142.70276,
+      "estimated_saved_ms_per_29piece_step": 0.00413838004,
+      "scope": "Stub replay isolates Python dispatch only; not GPU latency."
+    },
+    {
+      "pattern": "observed",
+      "pairs_ns_per_call": [
+        {
+          "base": 679.24989,
+          "candidate": 636.36451
+        },
+        {
+          "candidate": 647.09134,
+          "base": 683.61508
+        },
+        {
+          "base": 680.04649,
+          "candidate": 635.26481
+        },
+        {
+          "candidate": 631.44327,
+          "base": 681.56491
+        },
+        {
+          "base": 681.63585,
+          "candidate": 636.36067
+        },
+        {
+          "candidate": 637.74852,
+          "base": 681.01012
+        },
+        {
+          "base": 679.9381,
+          "candidate": 638.05645
+        }
+      ],
+      "median_saved_ns_per_call": 43.261600000000044,
+      "estimated_saved_ms_per_29piece_step": 0.0012545864000000012,
+      "scope": "Stub replay isolates Python dispatch only; not GPU latency."
+    }
+  ],
+  "limitation": "Isolated source method with stub CUDA replay; cache assumes captured entry map is not externally cleared. Not installed or enabled."
+}

@@ -1,0 +1,9 @@
+{
+  "candidate_interval": [
+    8,
+    16
+  ],
+  "status": "completed",
+  "runs": 10,
+  "note": "Finite-batch search; interpret queue and latency with throughput."
+}

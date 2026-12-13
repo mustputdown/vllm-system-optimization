@@ -1,0 +1,86 @@
+[
+  {
+    "phase": "baseline_before",
+    "file": "sharegpt_holdout128-rep1.json",
+    "exact_text_matches": 128,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_before",
+    "file": "sharegpt_holdout128-rep2.json",
+    "exact_text_matches": 67,
+    "requests": 128
+  },
+  {
+    "phase": "combined",
+    "file": "sharegpt_holdout128-rep1.json",
+    "exact_text_matches": 40,
+    "requests": 128
+  },
+  {
+    "phase": "combined",
+    "file": "sharegpt_holdout128-rep2.json",
+    "exact_text_matches": 44,
+    "requests": 128
+  },
+  {
+    "phase": "combined",
+    "file": "sharegpt_holdout128-rep3.json",
+    "exact_text_matches": 38,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_after",
+    "file": "sharegpt_holdout128-rep1.json",
+    "exact_text_matches": 66,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_after",
+    "file": "sharegpt_holdout128-rep2.json",
+    "exact_text_matches": 49,
+    "requests": 128
+  },
+  {
+    "phase": "baseline_before",
+    "file": "burst_holdout96-rep1.json",
+    "exact_text_matches": 96,
+    "requests": 96
+  },
+  {
+    "phase": "baseline_before",
+    "file": "burst_holdout96-rep2.json",
+    "exact_text_matches": 96,
+    "requests": 96
+  },
+  {
+    "phase": "combined",
+    "file": "burst_holdout96-rep1.json",
+    "exact_text_matches": 21,
+    "requests": 96
+  },
+  {
+    "phase": "combined",
+    "file": "burst_holdout96-rep2.json",
+    "exact_text_matches": 21,
+    "requests": 96
+  },
+  {
+    "phase": "combined",
+    "file": "burst_holdout96-rep3.json",
+    "exact_text_matches": 21,
+    "requests": 96
+  },
+  {
+    "phase": "baseline_after",
+    "file": "burst_holdout96-rep1.json",
+    "exact_text_matches": 28,
+    "requests": 96
+  },
+  {
+    "phase": "baseline_after",
+    "file": "burst_holdout96-rep2.json",
+    "exact_text_matches": 28,
+    "requests": 96
+  }
+]

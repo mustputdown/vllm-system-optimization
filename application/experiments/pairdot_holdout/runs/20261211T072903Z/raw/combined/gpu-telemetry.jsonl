@@ -1,0 +1,12 @@
+{"utc": "2026-12-11T07:30:58.361075+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 29.63, 45", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T07:31:03.446494+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 20.67, 43", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T07:31:08.593061+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 19.54, 42", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T07:31:13.674869+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1, 0, 19.46, 41", "gpu_error": null, "processes": "", "processes_error": null}
+{"utc": "2026-12-11T07:31:18.780070+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 15152, 29, 59.03, 41", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3840717, 15142", "processes_error": null}
+{"utc": "2026-12-11T07:31:23.847952+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 15116, 0, 56.90, 41", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3840717, 15106", "processes_error": null}
+{"utc": "2026-12-11T07:31:28.970731+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 15116, 0, 57.51, 40", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3840717, 15106", "processes_error": null}
+{"utc": "2026-12-11T07:31:34.095829+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 20984, 69, 267.82, 53", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3840717, 20992", "processes_error": null}
+{"utc": "2026-12-11T07:31:39.200387+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 394, 0, 72.33, 42", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3841213, 384", "processes_error": null}
+{"utc": "2026-12-11T07:31:44.316451+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 394, 0, 57.52, 40", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3841213, 384", "processes_error": null}
+{"utc": "2026-12-11T07:31:49.449785+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 394, 0, 57.38, 40", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3841213, 384", "processes_error": null}
+{"utc": "2026-12-11T07:31:54.582521+00:00", "gpu": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 1236, 2, 57.29, 39", "gpu_error": null, "processes": "GPU-5846733f-3223-f757-17dc-dbc47ac83ccf, 3841213, 1226", "processes_error": null}

@@ -1,0 +1,7 @@
+{
+  "runs": 11,
+  "all_workload_checks_passed": true,
+  "all_stage_counts_513": true,
+  "measured_requests_completed": 5632,
+  "metrics_sampling_errors": 0
+}

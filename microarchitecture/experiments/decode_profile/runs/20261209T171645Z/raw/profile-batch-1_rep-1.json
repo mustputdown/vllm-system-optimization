@@ -1,0 +1,36 @@
+{
+  "batch": 1,
+  "input_tokens": 256,
+  "output_tokens_per_request": 1024,
+  "profile": true,
+  "duration_s": 46.8722216039896,
+  "output_token_throughput": 21.846628236474302,
+  "requests": [
+    {
+      "ttft_s": 0.03880275599658489,
+      "latency_s": 46.87153842812404,
+      "tpot_s": 0.045779800266009245,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 1280,
+        "completion_tokens": 1024
+      },
+      "text_chunks": 1024
+    }
+  ],
+  "capture_window": {
+    "completed_before_start": 0,
+    "start_request_wall_s": 1796836738.7723591,
+    "start_ack_wall_s": 1796836738.8347476,
+    "stop_request_wall_s": 1796836741.8357158,
+    "completed_before_stop": 0,
+    "stop_ack_wall_s": 1796836771.983365
+  },
+  "pure_decode_capture": true,
+  "preemptions": 0.0,
+  "label": "profile-batch-1_rep-1",
+  "validated": true,
+  "trace_files": [
+    "traces/batch-1/4090_2269646.1796836743257942963.pt.trace.json.gz"
+  ]
+}

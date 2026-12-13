@@ -1,0 +1,26 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt128",
+    "decode64",
+    "phase_shift96"
+  ],
+  "reference_run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/runtime_policies/balanced-runs/20261210T171012Z",
+  "phases": [
+    {
+      "name": "numa_local",
+      "budget": 2048,
+      "affinity": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "numa_restore",
+      "budget": 2048
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "weight_only/quality-summary.json": [
+    {
+      "path": "weight_only/quality.json",
+      "sha256": "b3847685c105832d897c2d27484d0cfed5400eef7961eeac0e2cb9a86c79d283"
+    }
+  ]
+}

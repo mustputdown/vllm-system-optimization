@@ -1,0 +1,6358 @@
+{
+  "completed": 1,
+  "duration_s": 6.216167901176959,
+  "output_token_throughput": 61.77439317996769,
+  "max_admission_lag_s": 0.0001478050835430622,
+  "summaries": {
+    "all": {
+      "count": 1,
+      "p50_ttft_ms": 36.633997689932585,
+      "p50_tpot_ms": 16.132786091874223,
+      "p50_e2e_ms": 6215.491070877761,
+      "p95_ttft_ms": 36.633997689932585,
+      "p95_tpot_ms": 16.132786091874223,
+      "p95_e2e_ms": 6215.491070877761,
+      "p99_ttft_ms": 36.633997689932585,
+      "p99_tpot_ms": 16.132786091874223,
+      "p99_e2e_ms": 6215.491070877761
+    },
+    "single_decode": {
+      "count": 1,
+      "p50_ttft_ms": 36.633997689932585,
+      "p50_tpot_ms": 16.132786091874223,
+      "p50_e2e_ms": 6215.491070877761,
+      "p95_ttft_ms": 36.633997689932585,
+      "p95_tpot_ms": 16.132786091874223,
+      "p95_e2e_ms": 6215.491070877761,
+      "p99_ttft_ms": 36.633997689932585,
+      "p99_tpot_ms": 16.132786091874223,
+      "p99_e2e_ms": 6215.491070877761
+    }
+  },
+  "requests": [
+    {
+      "id": "single-decode",
+      "class": "single_decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0001478050835430622,
+      "admission_lag_s": 0.0001478050835430622,
+      "ttft_ms": 36.633997689932585,
+      "tpot_ms": 16.132786091874223,
+      "e2e_ms": 6215.491070877761,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    }
+  ],
+  "validated": true,
+  "phase": "bf16_tuned",
+  "workload": "decode1",
+  "repeat": 3,
+  "window_start": 1796928307.5583467,
+  "window_end": 1796928313.7781045,
+  "preemptions": 0.0,
+  "process_before": [
+    {
+      "pid": 3431370,
+      "cpu_seconds": 54.53,
+      "rss_bytes": 1061507072,
+      "threads": 135,
+      "voluntary_context_switches": 15211,
+      "involuntary_context_switches": 458
+    },
+    {
+      "pid": 3431768,
+      "cpu_seconds": 262.27,
+      "rss_bytes": 2208997376,
+      "threads": 310,
+      "voluntary_context_switches": 14090,
+      "involuntary_context_switches": 715
+    },
+    {
+      "pid": 3431767,
+      "cpu_seconds": 0.04,
+      "rss_bytes": 17321984,
+      "threads": 1,
+      "voluntary_context_switches": 2,
+      "involuntary_context_switches": 0
+    }
+  ],
+  "process_after": [
+    {
+      "pid": 3431370,
+      "cpu_seconds": 54.71,
+      "rss_bytes": 1061535744,
+      "threads": 135,
+      "voluntary_context_switches": 15672,
+      "involuntary_context_switches": 458
+    },
+    {
+      "pid": 3431768,
+      "cpu_seconds": 268.54,
+      "rss_bytes": 2208997376,
+      "threads": 310,
+      "voluntary_context_switches": 14913,
+      "involuntary_context_switches": 724
+    },
+    {
+      "pid": 3431767,
+      "cpu_seconds": 0.04,
+      "rss_bytes": 17321984,
+      "threads": 1,
+      "voluntary_context_switches": 2,
+      "involuntary_context_switches": 0
+    }
+  ],
+  "thread_schedstat_before": [
+    {
+      "pid": 3431370,
+      "tid": 3431370,
+      "runtime_ns": 36767328505,
+      "runqueue_wait_ns": 31666682,
+      "timeslices": 15669
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431380,
+      "runtime_ns": 134260983,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431381,
+      "runtime_ns": 134249429,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431382,
+      "runtime_ns": 134249885,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431383,
+      "runtime_ns": 134249176,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431384,
+      "runtime_ns": 134172441,
+      "runqueue_wait_ns": 75380,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431385,
+      "runtime_ns": 134223186,
+      "runqueue_wait_ns": 23087,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431386,
+      "runtime_ns": 134251227,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431387,
+      "runtime_ns": 134250539,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431388,
+      "runtime_ns": 134128678,
+      "runqueue_wait_ns": 121658,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431389,
+      "runtime_ns": 134132413,
+      "runqueue_wait_ns": 103842,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431390,
+      "runtime_ns": 134241367,
+      "runqueue_wait_ns": 9454,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431391,
+      "runtime_ns": 134240928,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431392,
+      "runtime_ns": 134220136,
+      "runqueue_wait_ns": 31787,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431393,
+      "runtime_ns": 134251199,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431394,
+      "runtime_ns": 134115306,
+      "runqueue_wait_ns": 139096,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431395,
+      "runtime_ns": 134250115,
+      "runqueue_wait_ns": 4319,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431396,
+      "runtime_ns": 133785126,
+      "runqueue_wait_ns": 465276,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431397,
+      "runtime_ns": 134257518,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431398,
+      "runtime_ns": 134238402,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431399,
+      "runtime_ns": 134248568,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431400,
+      "runtime_ns": 134237686,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431401,
+      "runtime_ns": 134195822,
+      "runqueue_wait_ns": 55714,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431402,
+      "runtime_ns": 133951251,
+      "runqueue_wait_ns": 299626,
+      "timeslices": 27
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431403,
+      "runtime_ns": 134245462,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431404,
+      "runtime_ns": 134095514,
+      "runqueue_wait_ns": 143555,
+      "timeslices": 46
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431405,
+      "runtime_ns": 134226860,
+      "runqueue_wait_ns": 22005,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431406,
+      "runtime_ns": 133683946,
+      "runqueue_wait_ns": 547042,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431407,
+      "runtime_ns": 134232848,
+      "runqueue_wait_ns": 17640,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431408,
+      "runtime_ns": 131331831,
+      "runqueue_wait_ns": 2917029,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431409,
+      "runtime_ns": 131676639,
+      "runqueue_wait_ns": 2570708,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431410,
+      "runtime_ns": 134246057,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431411,
+      "runtime_ns": 134237914,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431412,
+      "runtime_ns": 134238514,
+      "runqueue_wait_ns": 12371,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431413,
+      "runtime_ns": 133356424,
+      "runqueue_wait_ns": 885940,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431414,
+      "runtime_ns": 134196783,
+      "runqueue_wait_ns": 41454,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431415,
+      "runtime_ns": 134243924,
+      "runqueue_wait_ns": 22542,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431416,
+      "runtime_ns": 133829056,
+      "runqueue_wait_ns": 422837,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431417,
+      "runtime_ns": 133991371,
+      "runqueue_wait_ns": 244226,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431418,
+      "runtime_ns": 134248789,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431419,
+      "runtime_ns": 134076098,
+      "runqueue_wait_ns": 170130,
+      "timeslices": 42
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431420,
+      "runtime_ns": 133975367,
+      "runqueue_wait_ns": 263424,
+      "timeslices": 34
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431421,
+      "runtime_ns": 134008435,
+      "runqueue_wait_ns": 235757,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431422,
+      "runtime_ns": 133827918,
+      "runqueue_wait_ns": 490250,
+      "timeslices": 64
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431423,
+      "runtime_ns": 132038081,
+      "runqueue_wait_ns": 2239819,
+      "timeslices": 89
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431424,
+      "runtime_ns": 134244190,
+      "runqueue_wait_ns": 42602,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431425,
+      "runtime_ns": 134225838,
+      "runqueue_wait_ns": 8418912,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431426,
+      "runtime_ns": 134233308,
+      "runqueue_wait_ns": 5319677,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431427,
+      "runtime_ns": 134251424,
+      "runqueue_wait_ns": 6485522,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431428,
+      "runtime_ns": 134242208,
+      "runqueue_wait_ns": 12382109,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431429,
+      "runtime_ns": 131996427,
+      "runqueue_wait_ns": 14527443,
+      "timeslices": 11
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431430,
+      "runtime_ns": 134253575,
+      "runqueue_wait_ns": 10001823,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431431,
+      "runtime_ns": 134252477,
+      "runqueue_wait_ns": 12238375,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431432,
+      "runtime_ns": 133941695,
+      "runqueue_wait_ns": 12406932,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431433,
+      "runtime_ns": 134232186,
+      "runqueue_wait_ns": 12100149,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431434,
+      "runtime_ns": 134246519,
+      "runqueue_wait_ns": 7517595,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431435,
+      "runtime_ns": 134232572,
+      "runqueue_wait_ns": 11044620,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431436,
+      "runtime_ns": 134241525,
+      "runqueue_wait_ns": 11279692,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431437,
+      "runtime_ns": 134246111,
+      "runqueue_wait_ns": 11328473,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431438,
+      "runtime_ns": 134244844,
+      "runqueue_wait_ns": 11112682,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431439,
+      "runtime_ns": 134249083,
+      "runqueue_wait_ns": 4712298,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431440,
+      "runtime_ns": 134244099,
+      "runqueue_wait_ns": 5040305,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431441,
+      "runtime_ns": 134245036,
+      "runqueue_wait_ns": 7072144,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431442,
+      "runtime_ns": 134241433,
+      "runqueue_wait_ns": 6304170,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431447,
+      "runtime_ns": 134227592,
+      "runqueue_wait_ns": 21565,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431448,
+      "runtime_ns": 134211792,
+      "runqueue_wait_ns": 29807,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431449,
+      "runtime_ns": 134242367,
+      "runqueue_wait_ns": 4228,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431450,
+      "runtime_ns": 134094498,
+      "runqueue_wait_ns": 152719,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431451,
+      "runtime_ns": 134022550,
+      "runqueue_wait_ns": 222011,
+      "timeslices": 47
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431452,
+      "runtime_ns": 134216469,
+      "runqueue_wait_ns": 28578,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431453,
+      "runtime_ns": 134237915,
+      "runqueue_wait_ns": 6893,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431454,
+      "runtime_ns": 134243644,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431455,
+      "runtime_ns": 134243794,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431456,
+      "runtime_ns": 134242741,
+      "runqueue_wait_ns": 5880,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431457,
+      "runtime_ns": 132985764,
+      "runqueue_wait_ns": 1260806,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431458,
+      "runtime_ns": 134240939,
+      "runqueue_wait_ns": 6614,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431459,
+      "runtime_ns": 134247621,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431460,
+      "runtime_ns": 131915567,
+      "runqueue_wait_ns": 2316414,
+      "timeslices": 10
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431461,
+      "runtime_ns": 134228173,
+      "runqueue_wait_ns": 18602,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431462,
+      "runtime_ns": 134232277,
+      "runqueue_wait_ns": 16495,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431463,
+      "runtime_ns": 134078451,
+      "runqueue_wait_ns": 165307,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431464,
+      "runtime_ns": 134249329,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431465,
+      "runtime_ns": 134238172,
+      "runqueue_wait_ns": 4367,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431466,
+      "runtime_ns": 134190327,
+      "runqueue_wait_ns": 46302,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431467,
+      "runtime_ns": 134247203,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431468,
+      "runtime_ns": 134239048,
+      "runqueue_wait_ns": 2929,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431469,
+      "runtime_ns": 134232435,
+      "runqueue_wait_ns": 14435,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431470,
+      "runtime_ns": 134222047,
+      "runqueue_wait_ns": 23215,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431471,
+      "runtime_ns": 134217888,
+      "runqueue_wait_ns": 36047,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431472,
+      "runtime_ns": 134044406,
+      "runqueue_wait_ns": 198297,
+      "timeslices": 41
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431473,
+      "runtime_ns": 134175306,
+      "runqueue_wait_ns": 67562,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431474,
+      "runtime_ns": 134210179,
+      "runqueue_wait_ns": 47952,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431475,
+      "runtime_ns": 134212193,
+      "runqueue_wait_ns": 32834,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431476,
+      "runtime_ns": 134242975,
+      "runqueue_wait_ns": 4652,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431477,
+      "runtime_ns": 134048060,
+      "runqueue_wait_ns": 194932,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431478,
+      "runtime_ns": 134210419,
+      "runqueue_wait_ns": 38850,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431479,
+      "runtime_ns": 134085486,
+      "runqueue_wait_ns": 158663,
+      "timeslices": 40
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431480,
+      "runtime_ns": 133891089,
+      "runqueue_wait_ns": 354215,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431481,
+      "runtime_ns": 134222080,
+      "runqueue_wait_ns": 20273,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431482,
+      "runtime_ns": 134258220,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431483,
+      "runtime_ns": 134249866,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431484,
+      "runtime_ns": 133928433,
+      "runqueue_wait_ns": 311482,
+      "timeslices": 26
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431485,
+      "runtime_ns": 134083771,
+      "runqueue_wait_ns": 156179,
+      "timeslices": 21
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431486,
+      "runtime_ns": 134032004,
+      "runqueue_wait_ns": 199894,
+      "timeslices": 27
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431487,
+      "runtime_ns": 134219723,
+      "runqueue_wait_ns": 20005,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431488,
+      "runtime_ns": 134237028,
+      "runqueue_wait_ns": 4541,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431489,
+      "runtime_ns": 134182351,
+      "runqueue_wait_ns": 52196,
+      "timeslices": 15
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431490,
+      "runtime_ns": 134232786,
+      "runqueue_wait_ns": 2926110,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431491,
+      "runtime_ns": 134230889,
+      "runqueue_wait_ns": 2152795,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431492,
+      "runtime_ns": 134247332,
+      "runqueue_wait_ns": 1308441,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431493,
+      "runtime_ns": 134253699,
+      "runqueue_wait_ns": 2931433,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431494,
+      "runtime_ns": 134245419,
+      "runqueue_wait_ns": 1340669,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431495,
+      "runtime_ns": 134229358,
+      "runqueue_wait_ns": 1699135,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431496,
+      "runtime_ns": 134231035,
+      "runqueue_wait_ns": 3241696,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431497,
+      "runtime_ns": 134236032,
+      "runqueue_wait_ns": 1857496,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431498,
+      "runtime_ns": 134229748,
+      "runqueue_wait_ns": 2386833,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431499,
+      "runtime_ns": 134253977,
+      "runqueue_wait_ns": 2620564,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431500,
+      "runtime_ns": 134249985,
+      "runqueue_wait_ns": 1306202,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431501,
+      "runtime_ns": 134279726,
+      "runqueue_wait_ns": 1623131,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431502,
+      "runtime_ns": 134244900,
+      "runqueue_wait_ns": 2449162,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431503,
+      "runtime_ns": 134247054,
+      "runqueue_wait_ns": 1396325,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431504,
+      "runtime_ns": 134244643,
+      "runqueue_wait_ns": 969355,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431505,
+      "runtime_ns": 134252357,
+      "runqueue_wait_ns": 2922588,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431506,
+      "runtime_ns": 134254492,
+      "runqueue_wait_ns": 692874,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431507,
+      "runtime_ns": 134230781,
+      "runqueue_wait_ns": 3380005,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431508,
+      "runtime_ns": 134236115,
+      "runqueue_wait_ns": 2617909,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431509,
+      "runtime_ns": 134242512,
+      "runqueue_wait_ns": 2661414,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431510,
+      "runtime_ns": 124490,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431518,
+      "runtime_ns": 122932,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432680,
+      "runtime_ns": 32617,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432681,
+      "runtime_ns": 143392949,
+      "runqueue_wait_ns": 108748,
+      "timeslices": 6166
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432682,
+      "runtime_ns": 47078817,
+      "runqueue_wait_ns": 33999,
+      "timeslices": 1875
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432683,
+      "runtime_ns": 250484,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432753,
+      "runtime_ns": 588226745,
+      "runqueue_wait_ns": 51824,
+      "timeslices": 3491
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432757,
+      "runtime_ns": 95521813,
+      "runqueue_wait_ns": 92470,
+      "timeslices": 28
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431768,
+      "runtime_ns": 230341137100,
+      "runqueue_wait_ns": 42588690,
+      "timeslices": 14805
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431769,
+      "runtime_ns": 134252880,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431770,
+      "runtime_ns": 134249931,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431771,
+      "runtime_ns": 134239587,
+      "runqueue_wait_ns": 7269,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431772,
+      "runtime_ns": 134190112,
+      "runqueue_wait_ns": 60458,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431773,
+      "runtime_ns": 134235820,
+      "runqueue_wait_ns": 13582,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431774,
+      "runtime_ns": 134243699,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431775,
+      "runtime_ns": 134249398,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431776,
+      "runtime_ns": 134244780,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431777,
+      "runtime_ns": 134120428,
+      "runqueue_wait_ns": 128744,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431778,
+      "runtime_ns": 134175912,
+      "runqueue_wait_ns": 71705,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431779,
+      "runtime_ns": 134109263,
+      "runqueue_wait_ns": 136705,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431780,
+      "runtime_ns": 134234788,
+      "runqueue_wait_ns": 15010,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431781,
+      "runtime_ns": 134248575,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431782,
+      "runtime_ns": 134236650,
+      "runqueue_wait_ns": 11385,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431783,
+      "runtime_ns": 134245831,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431784,
+      "runtime_ns": 134244609,
+      "runqueue_wait_ns": 5920,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431785,
+      "runtime_ns": 134248583,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431786,
+      "runtime_ns": 134199272,
+      "runqueue_wait_ns": 53322,
+      "timeslices": 12
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431787,
+      "runtime_ns": 134164171,
+      "runqueue_wait_ns": 87633,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431788,
+      "runtime_ns": 134233970,
+      "runqueue_wait_ns": 14820,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431789,
+      "runtime_ns": 133338241,
+      "runqueue_wait_ns": 903689,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431790,
+      "runtime_ns": 134222364,
+      "runqueue_wait_ns": 24864,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431791,
+      "runtime_ns": 134059997,
+      "runqueue_wait_ns": 180297,
+      "timeslices": 35
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431792,
+      "runtime_ns": 134227855,
+      "runqueue_wait_ns": 20275,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431793,
+      "runtime_ns": 134203178,
+      "runqueue_wait_ns": 43010,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431794,
+      "runtime_ns": 134258167,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431795,
+      "runtime_ns": 134243197,
+      "runqueue_wait_ns": 9708,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431796,
+      "runtime_ns": 134239126,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431797,
+      "runtime_ns": 134206879,
+      "runqueue_wait_ns": 39088,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431798,
+      "runtime_ns": 133989654,
+      "runqueue_wait_ns": 257595,
+      "timeslices": 32
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431799,
+      "runtime_ns": 134244700,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431800,
+      "runtime_ns": 134245981,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431801,
+      "runtime_ns": 134245916,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431802,
+      "runtime_ns": 134245775,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431803,
+      "runtime_ns": 134243232,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431804,
+      "runtime_ns": 134249605,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431805,
+      "runtime_ns": 134245533,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431806,
+      "runtime_ns": 134238113,
+      "runqueue_wait_ns": 7457,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431807,
+      "runtime_ns": 134246027,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431808,
+      "runtime_ns": 134246775,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431809,
+      "runtime_ns": 133265192,
+      "runqueue_wait_ns": 971948,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431810,
+      "runtime_ns": 134249572,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431811,
+      "runtime_ns": 133975524,
+      "runqueue_wait_ns": 263430,
+      "timeslices": 30
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431812,
+      "runtime_ns": 134246648,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431813,
+      "runtime_ns": 134036090,
+      "runqueue_wait_ns": 258171,
+      "timeslices": 29
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431814,
+      "runtime_ns": 134241830,
+      "runqueue_wait_ns": 1728434,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431815,
+      "runtime_ns": 134234803,
+      "runqueue_wait_ns": 2057859,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431816,
+      "runtime_ns": 134234498,
+      "runqueue_wait_ns": 1782128,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431817,
+      "runtime_ns": 134250901,
+      "runqueue_wait_ns": 2770620,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431818,
+      "runtime_ns": 134233963,
+      "runqueue_wait_ns": 2807286,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431819,
+      "runtime_ns": 134227576,
+      "runqueue_wait_ns": 2900916,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431820,
+      "runtime_ns": 134246237,
+      "runqueue_wait_ns": 3443651,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431821,
+      "runtime_ns": 134245129,
+      "runqueue_wait_ns": 3455608,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431822,
+      "runtime_ns": 134247351,
+      "runqueue_wait_ns": 3766072,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431823,
+      "runtime_ns": 134243274,
+      "runqueue_wait_ns": 3809483,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431824,
+      "runtime_ns": 134240926,
+      "runqueue_wait_ns": 2297927,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431825,
+      "runtime_ns": 134244160,
+      "runqueue_wait_ns": 4435538,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431826,
+      "runtime_ns": 134238402,
+      "runqueue_wait_ns": 4432678,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431827,
+      "runtime_ns": 134248627,
+      "runqueue_wait_ns": 23924,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431828,
+      "runtime_ns": 134240930,
+      "runqueue_wait_ns": 42794,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431829,
+      "runtime_ns": 134232657,
+      "runqueue_wait_ns": 1123990,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431830,
+      "runtime_ns": 134245178,
+      "runqueue_wait_ns": 263865,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431831,
+      "runtime_ns": 134239406,
+      "runqueue_wait_ns": 1026706,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431877,
+      "runtime_ns": 134220722,
+      "runqueue_wait_ns": 23058,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431878,
+      "runtime_ns": 133468910,
+      "runqueue_wait_ns": 763417,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431879,
+      "runtime_ns": 134240467,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431880,
+      "runtime_ns": 134239388,
+      "runqueue_wait_ns": 6335,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431881,
+      "runtime_ns": 133900866,
+      "runqueue_wait_ns": 345634,
+      "timeslices": 42
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431882,
+      "runtime_ns": 134238303,
+      "runqueue_wait_ns": 6359,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431883,
+      "runtime_ns": 134219145,
+      "runqueue_wait_ns": 31200,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431884,
+      "runtime_ns": 133972692,
+      "runqueue_wait_ns": 269011,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431885,
+      "runtime_ns": 134233764,
+      "runqueue_wait_ns": 8106,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431886,
+      "runtime_ns": 134234165,
+      "runqueue_wait_ns": 8823,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431887,
+      "runtime_ns": 134203332,
+      "runqueue_wait_ns": 40291,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431888,
+      "runtime_ns": 134195554,
+      "runqueue_wait_ns": 53496,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431889,
+      "runtime_ns": 133970222,
+      "runqueue_wait_ns": 278868,
+      "timeslices": 33
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431890,
+      "runtime_ns": 134236312,
+      "runqueue_wait_ns": 7373,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431891,
+      "runtime_ns": 134218397,
+      "runqueue_wait_ns": 34619,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431892,
+      "runtime_ns": 134212719,
+      "runqueue_wait_ns": 31743,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431893,
+      "runtime_ns": 134194899,
+      "runqueue_wait_ns": 39952,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431894,
+      "runtime_ns": 133565094,
+      "runqueue_wait_ns": 678669,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431895,
+      "runtime_ns": 134236683,
+      "runqueue_wait_ns": 11016,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431896,
+      "runtime_ns": 134212704,
+      "runqueue_wait_ns": 26449,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431897,
+      "runtime_ns": 134219003,
+      "runqueue_wait_ns": 23077,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431898,
+      "runtime_ns": 134233467,
+      "runqueue_wait_ns": 12492,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431899,
+      "runtime_ns": 134240451,
+      "runqueue_wait_ns": 8941,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431900,
+      "runtime_ns": 134237010,
+      "runqueue_wait_ns": 5947,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431901,
+      "runtime_ns": 134200397,
+      "runqueue_wait_ns": 42656,
+      "timeslices": 10
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431902,
+      "runtime_ns": 134241996,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431903,
+      "runtime_ns": 134243247,
+      "runqueue_wait_ns": 7293,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431904,
+      "runtime_ns": 134176428,
+      "runqueue_wait_ns": 63170,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431905,
+      "runtime_ns": 134231824,
+      "runqueue_wait_ns": 8865,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431906,
+      "runtime_ns": 134247414,
+      "runqueue_wait_ns": 8555,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431907,
+      "runtime_ns": 134241341,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431908,
+      "runtime_ns": 134205894,
+      "runqueue_wait_ns": 44201,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431909,
+      "runtime_ns": 134182618,
+      "runqueue_wait_ns": 76127,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431910,
+      "runtime_ns": 132918053,
+      "runqueue_wait_ns": 1315301,
+      "timeslices": 44
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431911,
+      "runtime_ns": 134247005,
+      "runqueue_wait_ns": 8142,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431912,
+      "runtime_ns": 134243468,
+      "runqueue_wait_ns": 13127,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431913,
+      "runtime_ns": 134181371,
+      "runqueue_wait_ns": 75649,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431914,
+      "runtime_ns": 134227152,
+      "runqueue_wait_ns": 9522,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431915,
+      "runtime_ns": 134255354,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431916,
+      "runtime_ns": 134210589,
+      "runqueue_wait_ns": 32923,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431917,
+      "runtime_ns": 133815880,
+      "runqueue_wait_ns": 417730,
+      "timeslices": 25
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431918,
+      "runtime_ns": 134231863,
+      "runqueue_wait_ns": 13252,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431919,
+      "runtime_ns": 134227924,
+      "runqueue_wait_ns": 11324,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431920,
+      "runtime_ns": 134083348,
+      "runqueue_wait_ns": 1272082,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431921,
+      "runtime_ns": 134231620,
+      "runqueue_wait_ns": 2499373,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431922,
+      "runtime_ns": 134231324,
+      "runqueue_wait_ns": 1914054,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431923,
+      "runtime_ns": 134241510,
+      "runqueue_wait_ns": 2693783,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431924,
+      "runtime_ns": 134239295,
+      "runqueue_wait_ns": 1970477,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431925,
+      "runtime_ns": 134246078,
+      "runqueue_wait_ns": 1650151,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431926,
+      "runtime_ns": 134240112,
+      "runqueue_wait_ns": 1919113,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431927,
+      "runtime_ns": 134246743,
+      "runqueue_wait_ns": 2166141,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431928,
+      "runtime_ns": 134231421,
+      "runqueue_wait_ns": 2543563,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431929,
+      "runtime_ns": 134242361,
+      "runqueue_wait_ns": 2526226,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431930,
+      "runtime_ns": 134241698,
+      "runqueue_wait_ns": 3779882,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431931,
+      "runtime_ns": 134227455,
+      "runqueue_wait_ns": 3842053,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431932,
+      "runtime_ns": 134241175,
+      "runqueue_wait_ns": 1533389,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431933,
+      "runtime_ns": 134245679,
+      "runqueue_wait_ns": 2542751,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431934,
+      "runtime_ns": 134278467,
+      "runqueue_wait_ns": 1362504,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431935,
+      "runtime_ns": 134223917,
+      "runqueue_wait_ns": 1597458,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431936,
+      "runtime_ns": 134225141,
+      "runqueue_wait_ns": 1499783,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431937,
+      "runtime_ns": 134174391,
+      "runqueue_wait_ns": 57626,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431938,
+      "runtime_ns": 134218118,
+      "runqueue_wait_ns": 1479894,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431939,
+      "runtime_ns": 134235905,
+      "runqueue_wait_ns": 1678512,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431942,
+      "runtime_ns": 158971,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431952,
+      "runtime_ns": 116410,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431959,
+      "runtime_ns": 134329909,
+      "runqueue_wait_ns": 26431,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431960,
+      "runtime_ns": 134031811,
+      "runqueue_wait_ns": 286704,
+      "timeslices": 28
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431961,
+      "runtime_ns": 134305129,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431962,
+      "runtime_ns": 73620390,
+      "runqueue_wait_ns": 60674598,
+      "timeslices": 68689
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431963,
+      "runtime_ns": 133712157,
+      "runqueue_wait_ns": 598795,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431964,
+      "runtime_ns": 134268556,
+      "runqueue_wait_ns": 20776,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431965,
+      "runtime_ns": 134143727,
+      "runqueue_wait_ns": 161385,
+      "timeslices": 59
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431966,
+      "runtime_ns": 134302827,
+      "runqueue_wait_ns": 3730,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431967,
+      "runtime_ns": 132973181,
+      "runqueue_wait_ns": 1309208,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431968,
+      "runtime_ns": 134258205,
+      "runqueue_wait_ns": 25861,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431969,
+      "runtime_ns": 72656137,
+      "runqueue_wait_ns": 61617884,
+      "timeslices": 69376
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431970,
+      "runtime_ns": 134312332,
+      "runqueue_wait_ns": 0,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431971,
+      "runtime_ns": 134257894,
+      "runqueue_wait_ns": 35102,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431972,
+      "runtime_ns": 134285931,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431973,
+      "runtime_ns": 110165666,
+      "runqueue_wait_ns": 24120948,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431974,
+      "runtime_ns": 72451085,
+      "runqueue_wait_ns": 61847776,
+      "timeslices": 69561
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431975,
+      "runtime_ns": 134177574,
+      "runqueue_wait_ns": 135241,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431976,
+      "runtime_ns": 134254891,
+      "runqueue_wait_ns": 22172,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431977,
+      "runtime_ns": 119024036,
+      "runqueue_wait_ns": 15291652,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431978,
+      "runtime_ns": 134287930,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431979,
+      "runtime_ns": 121937306,
+      "runqueue_wait_ns": 12438035,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431980,
+      "runtime_ns": 133849542,
+      "runqueue_wait_ns": 404010,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431981,
+      "runtime_ns": 134237683,
+      "runqueue_wait_ns": 49687,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431982,
+      "runtime_ns": 134239987,
+      "runqueue_wait_ns": 33223,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431983,
+      "runtime_ns": 134261281,
+      "runqueue_wait_ns": 5730,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431984,
+      "runtime_ns": 72156890,
+      "runqueue_wait_ns": 62107647,
+      "timeslices": 70196
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431985,
+      "runtime_ns": 134038201,
+      "runqueue_wait_ns": 246615,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431986,
+      "runtime_ns": 134292263,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431987,
+      "runtime_ns": 134243101,
+      "runqueue_wait_ns": 23889,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431988,
+      "runtime_ns": 134272726,
+      "runqueue_wait_ns": 16275,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431989,
+      "runtime_ns": 134265510,
+      "runqueue_wait_ns": 19194,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431990,
+      "runtime_ns": 134290659,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431991,
+      "runtime_ns": 72122723,
+      "runqueue_wait_ns": 62151585,
+      "timeslices": 70209
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431992,
+      "runtime_ns": 72098424,
+      "runqueue_wait_ns": 62216638,
+      "timeslices": 69953
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431993,
+      "runtime_ns": 134233614,
+      "runqueue_wait_ns": 45314,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431994,
+      "runtime_ns": 133548594,
+      "runqueue_wait_ns": 730161,
+      "timeslices": 87
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431995,
+      "runtime_ns": 133214254,
+      "runqueue_wait_ns": 1051535,
+      "timeslices": 128
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431996,
+      "runtime_ns": 134288312,
+      "runqueue_wait_ns": 27700,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431997,
+      "runtime_ns": 134248566,
+      "runqueue_wait_ns": 43065,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431998,
+      "runtime_ns": 78090692,
+      "runqueue_wait_ns": 56179695,
+      "timeslices": 64389
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431999,
+      "runtime_ns": 133629408,
+      "runqueue_wait_ns": 653201,
+      "timeslices": 84
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432000,
+      "runtime_ns": 134260948,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432001,
+      "runtime_ns": 134255910,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432002,
+      "runtime_ns": 134273633,
+      "runqueue_wait_ns": 99759,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432003,
+      "runtime_ns": 134186764,
+      "runqueue_wait_ns": 5150383,
+      "timeslices": 15
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432004,
+      "runtime_ns": 110497226,
+      "runqueue_wait_ns": 24666106,
+      "timeslices": 64
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432005,
+      "runtime_ns": 134294580,
+      "runqueue_wait_ns": 45980,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432006,
+      "runtime_ns": 134342222,
+      "runqueue_wait_ns": 5222859,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432007,
+      "runtime_ns": 134419009,
+      "runqueue_wait_ns": 1394834,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432008,
+      "runtime_ns": 134159251,
+      "runqueue_wait_ns": 1678618,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432009,
+      "runtime_ns": 132591316,
+      "runqueue_wait_ns": 3200184,
+      "timeslices": 1659
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432010,
+      "runtime_ns": 72129422,
+      "runqueue_wait_ns": 70107068,
+      "timeslices": 70195
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432011,
+      "runtime_ns": 134290048,
+      "runqueue_wait_ns": 169074,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432012,
+      "runtime_ns": 134283063,
+      "runqueue_wait_ns": 1181409,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432013,
+      "runtime_ns": 134190307,
+      "runqueue_wait_ns": 4959487,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432014,
+      "runtime_ns": 132791541,
+      "runqueue_wait_ns": 4777787,
+      "timeslices": 190
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432015,
+      "runtime_ns": 134286093,
+      "runqueue_wait_ns": 811808,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432016,
+      "runtime_ns": 134261915,
+      "runqueue_wait_ns": 4737881,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432017,
+      "runtime_ns": 72109854,
+      "runqueue_wait_ns": 70151378,
+      "timeslices": 70207
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432018,
+      "runtime_ns": 110544171,
+      "runqueue_wait_ns": 24680276,
+      "timeslices": 97
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432019,
+      "runtime_ns": 72028325,
+      "runqueue_wait_ns": 70217204,
+      "timeslices": 69950
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432020,
+      "runtime_ns": 133620339,
+      "runqueue_wait_ns": 5381397,
+      "timeslices": 72
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432021,
+      "runtime_ns": 134191651,
+      "runqueue_wait_ns": 1780477,
+      "timeslices": 14
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432022,
+      "runtime_ns": 129550219,
+      "runqueue_wait_ns": 9146429,
+      "timeslices": 170
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432023,
+      "runtime_ns": 132832232,
+      "runqueue_wait_ns": 3322884,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432024,
+      "runtime_ns": 134241406,
+      "runqueue_wait_ns": 1635705,
+      "timeslices": 14
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432025,
+      "runtime_ns": 134252359,
+      "runqueue_wait_ns": 1584179,
+      "timeslices": 26
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432026,
+      "runtime_ns": 78059098,
+      "runqueue_wait_ns": 64185401,
+      "timeslices": 64388
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432027,
+      "runtime_ns": 133997822,
+      "runqueue_wait_ns": 355449,
+      "timeslices": 66
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432028,
+      "runtime_ns": 133023273,
+      "runqueue_wait_ns": 1999164,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432029,
+      "runtime_ns": 134586736,
+      "runqueue_wait_ns": 793344,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432030,
+      "runtime_ns": 134272447,
+      "runqueue_wait_ns": 723681,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432031,
+      "runtime_ns": 134274514,
+      "runqueue_wait_ns": 524686,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432032,
+      "runtime_ns": 134476112,
+      "runqueue_wait_ns": 584802,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432033,
+      "runtime_ns": 132626141,
+      "runqueue_wait_ns": 2279962,
+      "timeslices": 1657
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432034,
+      "runtime_ns": 134294490,
+      "runqueue_wait_ns": 387061,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432035,
+      "runtime_ns": 133378089,
+      "runqueue_wait_ns": 4866864,
+      "timeslices": 166
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432036,
+      "runtime_ns": 134246798,
+      "runqueue_wait_ns": 891095,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432037,
+      "runtime_ns": 132389685,
+      "runqueue_wait_ns": 5978462,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432038,
+      "runtime_ns": 66851873,
+      "runqueue_wait_ns": 71503445,
+      "timeslices": 71504
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432039,
+      "runtime_ns": 134362698,
+      "runqueue_wait_ns": 890563,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432040,
+      "runtime_ns": 134326442,
+      "runqueue_wait_ns": 627739,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432041,
+      "runtime_ns": 72388080,
+      "runqueue_wait_ns": 69848782,
+      "timeslices": 69555
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432042,
+      "runtime_ns": 134287988,
+      "runqueue_wait_ns": 2632418,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432043,
+      "runtime_ns": 72611131,
+      "runqueue_wait_ns": 69619282,
+      "timeslices": 69375
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432044,
+      "runtime_ns": 134287839,
+      "runqueue_wait_ns": 3603,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432045,
+      "runtime_ns": 133764198,
+      "runqueue_wait_ns": 630878,
+      "timeslices": 120
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432046,
+      "runtime_ns": 73084335,
+      "runqueue_wait_ns": 61252051,
+      "timeslices": 69425
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432047,
+      "runtime_ns": 102140170,
+      "runqueue_wait_ns": 32848756,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432048,
+      "runtime_ns": 70874343,
+      "runqueue_wait_ns": 65972330,
+      "timeslices": 71507
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432049,
+      "runtime_ns": 73037403,
+      "runqueue_wait_ns": 69193118,
+      "timeslices": 69425
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432050,
+      "runtime_ns": 134277728,
+      "runqueue_wait_ns": 316343,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432051,
+      "runtime_ns": 134242887,
+      "runqueue_wait_ns": 352510,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432052,
+      "runtime_ns": 134247175,
+      "runqueue_wait_ns": 874424,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432053,
+      "runtime_ns": 73555729,
+      "runqueue_wait_ns": 68678748,
+      "timeslices": 68689
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432057,
+      "runtime_ns": 9993618,
+      "runqueue_wait_ns": 14758,
+      "timeslices": 499
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432058,
+      "runtime_ns": 72763912,
+      "runqueue_wait_ns": 160277,
+      "timeslices": 2501
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432059,
+      "runtime_ns": 31975278,
+      "runqueue_wait_ns": 82333,
+      "timeslices": 262
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432060,
+      "runtime_ns": 34665383,
+      "runqueue_wait_ns": 34723,
+      "timeslices": 2483
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432061,
+      "runtime_ns": 27649888,
+      "runqueue_wait_ns": 5725,
+      "timeslices": 499
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432062,
+      "runtime_ns": 32812181,
+      "runqueue_wait_ns": 43328,
+      "timeslices": 2483
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432063,
+      "runtime_ns": 48965,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432064,
+      "runtime_ns": 191229037,
+      "runqueue_wait_ns": 371890,
+      "timeslices": 24692
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432065,
+      "runtime_ns": 28385,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432066,
+      "runtime_ns": 28730,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432067,
+      "runtime_ns": 30813954,
+      "runqueue_wait_ns": 70707,
+      "timeslices": 2485
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432068,
+      "runtime_ns": 191135905,
+      "runqueue_wait_ns": 4106164,
+      "timeslices": 24692
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432069,
+      "runtime_ns": 45121,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432070,
+      "runtime_ns": 29263,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432071,
+      "runtime_ns": 27557,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432072,
+      "runtime_ns": 33283290,
+      "runqueue_wait_ns": 84816,
+      "timeslices": 2482
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432073,
+      "runtime_ns": 186973555,
+      "runqueue_wait_ns": 393669,
+      "timeslices": 24691
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432074,
+      "runtime_ns": 44971,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432075,
+      "runtime_ns": 19621,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432076,
+      "runtime_ns": 33600,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432077,
+      "runtime_ns": 29803962,
+      "runqueue_wait_ns": 94956,
+      "timeslices": 2483
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432078,
+      "runtime_ns": 40661,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432079,
+      "runtime_ns": 188910173,
+      "runqueue_wait_ns": 477791,
+      "timeslices": 24691
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432080,
+      "runtime_ns": 23193,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432081,
+      "runtime_ns": 22080,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432082,
+      "runtime_ns": 28969707,
+      "runqueue_wait_ns": 93145,
+      "timeslices": 2483
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432083,
+      "runtime_ns": 47483,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432084,
+      "runtime_ns": 189391600,
+      "runqueue_wait_ns": 337470,
+      "timeslices": 24693
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432085,
+      "runtime_ns": 20877,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432086,
+      "runtime_ns": 20078,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432087,
+      "runtime_ns": 8241583,
+      "runqueue_wait_ns": 5377,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432088,
+      "runtime_ns": 8702649,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432089,
+      "runtime_ns": 8522506,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432090,
+      "runtime_ns": 8190554,
+      "runqueue_wait_ns": 375635,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432091,
+      "runtime_ns": 8194375,
+      "runqueue_wait_ns": 0,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432092,
+      "runtime_ns": 8570550,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432093,
+      "runtime_ns": 8488111,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432094,
+      "runtime_ns": 8385942,
+      "runqueue_wait_ns": 10355,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432095,
+      "runtime_ns": 8428669,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432096,
+      "runtime_ns": 8363337,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432097,
+      "runtime_ns": 8487865,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432098,
+      "runtime_ns": 8165299,
+      "runqueue_wait_ns": 43810,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432099,
+      "runtime_ns": 8373407,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432100,
+      "runtime_ns": 8393775,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432101,
+      "runtime_ns": 7486679,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432102,
+      "runtime_ns": 7896779,
+      "runqueue_wait_ns": 0,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432103,
+      "runtime_ns": 8237644,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432104,
+      "runtime_ns": 8204509,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432105,
+      "runtime_ns": 7978983,
+      "runqueue_wait_ns": 10675,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432106,
+      "runtime_ns": 7848519,
+      "runqueue_wait_ns": 23947,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432107,
+      "runtime_ns": 7292845,
+      "runqueue_wait_ns": 0,
+      "timeslices": 57
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432108,
+      "runtime_ns": 8145507,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432109,
+      "runtime_ns": 8218166,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432110,
+      "runtime_ns": 8092648,
+      "runqueue_wait_ns": 14640,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432111,
+      "runtime_ns": 7768483,
+      "runqueue_wait_ns": 87082,
+      "timeslices": 28
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432112,
+      "runtime_ns": 7667769,
+      "runqueue_wait_ns": 0,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432113,
+      "runtime_ns": 8023935,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432114,
+      "runtime_ns": 8090354,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432115,
+      "runtime_ns": 7606517,
+      "runqueue_wait_ns": 0,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432116,
+      "runtime_ns": 7897323,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432117,
+      "runtime_ns": 7907287,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432118,
+      "runtime_ns": 8449330,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432119,
+      "runtime_ns": 8427296,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432120,
+      "runtime_ns": 8006608,
+      "runqueue_wait_ns": 329542,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432121,
+      "runtime_ns": 8364507,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432122,
+      "runtime_ns": 6784047,
+      "runqueue_wait_ns": 504928,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432123,
+      "runtime_ns": 8309180,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432124,
+      "runtime_ns": 8234204,
+      "runqueue_wait_ns": 13865,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432125,
+      "runtime_ns": 8216790,
+      "runqueue_wait_ns": 42075,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432126,
+      "runtime_ns": 8511416,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432127,
+      "runtime_ns": 8475627,
+      "runqueue_wait_ns": 7528,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432128,
+      "runtime_ns": 8463347,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432129,
+      "runtime_ns": 8054994,
+      "runqueue_wait_ns": 37054,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432130,
+      "runtime_ns": 7986246,
+      "runqueue_wait_ns": 74453,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432131,
+      "runtime_ns": 7926450,
+      "runqueue_wait_ns": 380064,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432132,
+      "runtime_ns": 7573055,
+      "runqueue_wait_ns": 73814,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432133,
+      "runtime_ns": 7939870,
+      "runqueue_wait_ns": 232819,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432134,
+      "runtime_ns": 18030221,
+      "runqueue_wait_ns": 97524,
+      "timeslices": 68
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432148,
+      "runtime_ns": 4060004,
+      "runqueue_wait_ns": 0,
+      "timeslices": 54
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432186,
+      "runtime_ns": 4020162,
+      "runqueue_wait_ns": 0,
+      "timeslices": 33
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432674,
+      "runtime_ns": 274531485,
+      "runqueue_wait_ns": 182058,
+      "timeslices": 2284
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432675,
+      "runtime_ns": 868037263,
+      "runqueue_wait_ns": 333371,
+      "timeslices": 25688
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432676,
+      "runtime_ns": 39274,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432677,
+      "runtime_ns": 43921908,
+      "runqueue_wait_ns": 46979,
+      "timeslices": 1873
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432678,
+      "runtime_ns": 59241,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432679,
+      "runtime_ns": 170353466,
+      "runqueue_wait_ns": 67435,
+      "timeslices": 6165
+    },
+    {
+      "pid": 3431767,
+      "tid": 3431767,
+      "runtime_ns": 46055828,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    }
+  ],
+  "thread_schedstat_after": [
+    {
+      "pid": 3431370,
+      "tid": 3431370,
+      "runtime_ns": 36951412625,
+      "runqueue_wait_ns": 31666682,
+      "timeslices": 16130
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431380,
+      "runtime_ns": 134260983,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431381,
+      "runtime_ns": 134249429,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431382,
+      "runtime_ns": 134249885,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431383,
+      "runtime_ns": 134249176,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431384,
+      "runtime_ns": 134172441,
+      "runqueue_wait_ns": 75380,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431385,
+      "runtime_ns": 134223186,
+      "runqueue_wait_ns": 23087,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431386,
+      "runtime_ns": 134251227,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431387,
+      "runtime_ns": 134250539,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431388,
+      "runtime_ns": 134128678,
+      "runqueue_wait_ns": 121658,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431389,
+      "runtime_ns": 134132413,
+      "runqueue_wait_ns": 103842,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431390,
+      "runtime_ns": 134241367,
+      "runqueue_wait_ns": 9454,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431391,
+      "runtime_ns": 134240928,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431392,
+      "runtime_ns": 134220136,
+      "runqueue_wait_ns": 31787,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431393,
+      "runtime_ns": 134251199,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431394,
+      "runtime_ns": 134115306,
+      "runqueue_wait_ns": 139096,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431395,
+      "runtime_ns": 134250115,
+      "runqueue_wait_ns": 4319,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431396,
+      "runtime_ns": 133785126,
+      "runqueue_wait_ns": 465276,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431397,
+      "runtime_ns": 134257518,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431398,
+      "runtime_ns": 134238402,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431399,
+      "runtime_ns": 134248568,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431400,
+      "runtime_ns": 134237686,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431401,
+      "runtime_ns": 134195822,
+      "runqueue_wait_ns": 55714,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431402,
+      "runtime_ns": 133951251,
+      "runqueue_wait_ns": 299626,
+      "timeslices": 27
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431403,
+      "runtime_ns": 134245462,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431404,
+      "runtime_ns": 134095514,
+      "runqueue_wait_ns": 143555,
+      "timeslices": 46
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431405,
+      "runtime_ns": 134226860,
+      "runqueue_wait_ns": 22005,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431406,
+      "runtime_ns": 133683946,
+      "runqueue_wait_ns": 547042,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431407,
+      "runtime_ns": 134232848,
+      "runqueue_wait_ns": 17640,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431408,
+      "runtime_ns": 131331831,
+      "runqueue_wait_ns": 2917029,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431409,
+      "runtime_ns": 131676639,
+      "runqueue_wait_ns": 2570708,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431410,
+      "runtime_ns": 134246057,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431411,
+      "runtime_ns": 134237914,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431412,
+      "runtime_ns": 134238514,
+      "runqueue_wait_ns": 12371,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431413,
+      "runtime_ns": 133356424,
+      "runqueue_wait_ns": 885940,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431414,
+      "runtime_ns": 134196783,
+      "runqueue_wait_ns": 41454,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431415,
+      "runtime_ns": 134243924,
+      "runqueue_wait_ns": 22542,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431416,
+      "runtime_ns": 133829056,
+      "runqueue_wait_ns": 422837,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431417,
+      "runtime_ns": 133991371,
+      "runqueue_wait_ns": 244226,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431418,
+      "runtime_ns": 134248789,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431419,
+      "runtime_ns": 134076098,
+      "runqueue_wait_ns": 170130,
+      "timeslices": 42
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431420,
+      "runtime_ns": 133975367,
+      "runqueue_wait_ns": 263424,
+      "timeslices": 34
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431421,
+      "runtime_ns": 134008435,
+      "runqueue_wait_ns": 235757,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431422,
+      "runtime_ns": 133827918,
+      "runqueue_wait_ns": 490250,
+      "timeslices": 64
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431423,
+      "runtime_ns": 132038081,
+      "runqueue_wait_ns": 2239819,
+      "timeslices": 89
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431424,
+      "runtime_ns": 134244190,
+      "runqueue_wait_ns": 42602,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431425,
+      "runtime_ns": 134225838,
+      "runqueue_wait_ns": 8418912,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431426,
+      "runtime_ns": 134233308,
+      "runqueue_wait_ns": 5319677,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431427,
+      "runtime_ns": 134251424,
+      "runqueue_wait_ns": 6485522,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431428,
+      "runtime_ns": 134242208,
+      "runqueue_wait_ns": 12382109,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431429,
+      "runtime_ns": 131996427,
+      "runqueue_wait_ns": 14527443,
+      "timeslices": 11
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431430,
+      "runtime_ns": 134253575,
+      "runqueue_wait_ns": 10001823,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431431,
+      "runtime_ns": 134252477,
+      "runqueue_wait_ns": 12238375,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431432,
+      "runtime_ns": 133941695,
+      "runqueue_wait_ns": 12406932,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431433,
+      "runtime_ns": 134232186,
+      "runqueue_wait_ns": 12100149,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431434,
+      "runtime_ns": 134246519,
+      "runqueue_wait_ns": 7517595,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431435,
+      "runtime_ns": 134232572,
+      "runqueue_wait_ns": 11044620,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431436,
+      "runtime_ns": 134241525,
+      "runqueue_wait_ns": 11279692,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431437,
+      "runtime_ns": 134246111,
+      "runqueue_wait_ns": 11328473,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431438,
+      "runtime_ns": 134244844,
+      "runqueue_wait_ns": 11112682,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431439,
+      "runtime_ns": 134249083,
+      "runqueue_wait_ns": 4712298,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431440,
+      "runtime_ns": 134244099,
+      "runqueue_wait_ns": 5040305,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431441,
+      "runtime_ns": 134245036,
+      "runqueue_wait_ns": 7072144,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431442,
+      "runtime_ns": 134241433,
+      "runqueue_wait_ns": 6304170,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431447,
+      "runtime_ns": 134227592,
+      "runqueue_wait_ns": 21565,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431448,
+      "runtime_ns": 134211792,
+      "runqueue_wait_ns": 29807,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431449,
+      "runtime_ns": 134242367,
+      "runqueue_wait_ns": 4228,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431450,
+      "runtime_ns": 134094498,
+      "runqueue_wait_ns": 152719,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431451,
+      "runtime_ns": 134022550,
+      "runqueue_wait_ns": 222011,
+      "timeslices": 47
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431452,
+      "runtime_ns": 134216469,
+      "runqueue_wait_ns": 28578,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431453,
+      "runtime_ns": 134237915,
+      "runqueue_wait_ns": 6893,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431454,
+      "runtime_ns": 134243644,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431455,
+      "runtime_ns": 134243794,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431456,
+      "runtime_ns": 134242741,
+      "runqueue_wait_ns": 5880,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431457,
+      "runtime_ns": 132985764,
+      "runqueue_wait_ns": 1260806,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431458,
+      "runtime_ns": 134240939,
+      "runqueue_wait_ns": 6614,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431459,
+      "runtime_ns": 134247621,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431460,
+      "runtime_ns": 131915567,
+      "runqueue_wait_ns": 2316414,
+      "timeslices": 10
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431461,
+      "runtime_ns": 134228173,
+      "runqueue_wait_ns": 18602,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431462,
+      "runtime_ns": 134232277,
+      "runqueue_wait_ns": 16495,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431463,
+      "runtime_ns": 134078451,
+      "runqueue_wait_ns": 165307,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431464,
+      "runtime_ns": 134249329,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431465,
+      "runtime_ns": 134238172,
+      "runqueue_wait_ns": 4367,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431466,
+      "runtime_ns": 134190327,
+      "runqueue_wait_ns": 46302,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431467,
+      "runtime_ns": 134247203,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431468,
+      "runtime_ns": 134239048,
+      "runqueue_wait_ns": 2929,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431469,
+      "runtime_ns": 134232435,
+      "runqueue_wait_ns": 14435,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431470,
+      "runtime_ns": 134222047,
+      "runqueue_wait_ns": 23215,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431471,
+      "runtime_ns": 134217888,
+      "runqueue_wait_ns": 36047,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431472,
+      "runtime_ns": 134044406,
+      "runqueue_wait_ns": 198297,
+      "timeslices": 41
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431473,
+      "runtime_ns": 134175306,
+      "runqueue_wait_ns": 67562,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431474,
+      "runtime_ns": 134210179,
+      "runqueue_wait_ns": 47952,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431475,
+      "runtime_ns": 134212193,
+      "runqueue_wait_ns": 32834,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431476,
+      "runtime_ns": 134242975,
+      "runqueue_wait_ns": 4652,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431477,
+      "runtime_ns": 134048060,
+      "runqueue_wait_ns": 194932,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431478,
+      "runtime_ns": 134210419,
+      "runqueue_wait_ns": 38850,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431479,
+      "runtime_ns": 134085486,
+      "runqueue_wait_ns": 158663,
+      "timeslices": 40
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431480,
+      "runtime_ns": 133891089,
+      "runqueue_wait_ns": 354215,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431481,
+      "runtime_ns": 134222080,
+      "runqueue_wait_ns": 20273,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431482,
+      "runtime_ns": 134258220,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431483,
+      "runtime_ns": 134249866,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431484,
+      "runtime_ns": 133928433,
+      "runqueue_wait_ns": 311482,
+      "timeslices": 26
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431485,
+      "runtime_ns": 134083771,
+      "runqueue_wait_ns": 156179,
+      "timeslices": 21
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431486,
+      "runtime_ns": 134032004,
+      "runqueue_wait_ns": 199894,
+      "timeslices": 27
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431487,
+      "runtime_ns": 134219723,
+      "runqueue_wait_ns": 20005,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431488,
+      "runtime_ns": 134237028,
+      "runqueue_wait_ns": 4541,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431489,
+      "runtime_ns": 134182351,
+      "runqueue_wait_ns": 52196,
+      "timeslices": 15
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431490,
+      "runtime_ns": 134232786,
+      "runqueue_wait_ns": 2926110,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431491,
+      "runtime_ns": 134230889,
+      "runqueue_wait_ns": 2152795,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431492,
+      "runtime_ns": 134247332,
+      "runqueue_wait_ns": 1308441,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431493,
+      "runtime_ns": 134253699,
+      "runqueue_wait_ns": 2931433,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431494,
+      "runtime_ns": 134245419,
+      "runqueue_wait_ns": 1340669,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431495,
+      "runtime_ns": 134229358,
+      "runqueue_wait_ns": 1699135,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431496,
+      "runtime_ns": 134231035,
+      "runqueue_wait_ns": 3241696,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431497,
+      "runtime_ns": 134236032,
+      "runqueue_wait_ns": 1857496,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431498,
+      "runtime_ns": 134229748,
+      "runqueue_wait_ns": 2386833,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431499,
+      "runtime_ns": 134253977,
+      "runqueue_wait_ns": 2620564,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431500,
+      "runtime_ns": 134249985,
+      "runqueue_wait_ns": 1306202,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431501,
+      "runtime_ns": 134279726,
+      "runqueue_wait_ns": 1623131,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431502,
+      "runtime_ns": 134244900,
+      "runqueue_wait_ns": 2449162,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431503,
+      "runtime_ns": 134247054,
+      "runqueue_wait_ns": 1396325,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431504,
+      "runtime_ns": 134244643,
+      "runqueue_wait_ns": 969355,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431505,
+      "runtime_ns": 134252357,
+      "runqueue_wait_ns": 2922588,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431506,
+      "runtime_ns": 134254492,
+      "runqueue_wait_ns": 692874,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431507,
+      "runtime_ns": 134230781,
+      "runqueue_wait_ns": 3380005,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431508,
+      "runtime_ns": 134236115,
+      "runqueue_wait_ns": 2617909,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431509,
+      "runtime_ns": 134242512,
+      "runqueue_wait_ns": 2661414,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431510,
+      "runtime_ns": 124490,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3431518,
+      "runtime_ns": 122932,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432680,
+      "runtime_ns": 32617,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432681,
+      "runtime_ns": 150245148,
+      "runqueue_wait_ns": 108748,
+      "timeslices": 6550
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432682,
+      "runtime_ns": 47122249,
+      "runqueue_wait_ns": 33999,
+      "timeslices": 1876
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432683,
+      "runtime_ns": 250484,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432753,
+      "runtime_ns": 588922125,
+      "runqueue_wait_ns": 51824,
+      "timeslices": 3493
+    },
+    {
+      "pid": 3431370,
+      "tid": 3432757,
+      "runtime_ns": 95521813,
+      "runqueue_wait_ns": 92470,
+      "timeslices": 28
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431768,
+      "runtime_ns": 236533404141,
+      "runqueue_wait_ns": 42692301,
+      "timeslices": 15637
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431769,
+      "runtime_ns": 134252880,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431770,
+      "runtime_ns": 134249931,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431771,
+      "runtime_ns": 134239587,
+      "runqueue_wait_ns": 7269,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431772,
+      "runtime_ns": 134190112,
+      "runqueue_wait_ns": 60458,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431773,
+      "runtime_ns": 134235820,
+      "runqueue_wait_ns": 13582,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431774,
+      "runtime_ns": 134243699,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431775,
+      "runtime_ns": 134249398,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431776,
+      "runtime_ns": 134244780,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431777,
+      "runtime_ns": 134120428,
+      "runqueue_wait_ns": 128744,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431778,
+      "runtime_ns": 134175912,
+      "runqueue_wait_ns": 71705,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431779,
+      "runtime_ns": 134109263,
+      "runqueue_wait_ns": 136705,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431780,
+      "runtime_ns": 134234788,
+      "runqueue_wait_ns": 15010,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431781,
+      "runtime_ns": 134248575,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431782,
+      "runtime_ns": 134236650,
+      "runqueue_wait_ns": 11385,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431783,
+      "runtime_ns": 134245831,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431784,
+      "runtime_ns": 134244609,
+      "runqueue_wait_ns": 5920,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431785,
+      "runtime_ns": 134248583,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431786,
+      "runtime_ns": 134199272,
+      "runqueue_wait_ns": 53322,
+      "timeslices": 12
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431787,
+      "runtime_ns": 134164171,
+      "runqueue_wait_ns": 87633,
+      "timeslices": 23
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431788,
+      "runtime_ns": 134233970,
+      "runqueue_wait_ns": 14820,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431789,
+      "runtime_ns": 133338241,
+      "runqueue_wait_ns": 903689,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431790,
+      "runtime_ns": 134222364,
+      "runqueue_wait_ns": 24864,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431791,
+      "runtime_ns": 134059997,
+      "runqueue_wait_ns": 180297,
+      "timeslices": 35
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431792,
+      "runtime_ns": 134227855,
+      "runqueue_wait_ns": 20275,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431793,
+      "runtime_ns": 134203178,
+      "runqueue_wait_ns": 43010,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431794,
+      "runtime_ns": 134258167,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431795,
+      "runtime_ns": 134243197,
+      "runqueue_wait_ns": 9708,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431796,
+      "runtime_ns": 134239126,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431797,
+      "runtime_ns": 134206879,
+      "runqueue_wait_ns": 39088,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431798,
+      "runtime_ns": 133989654,
+      "runqueue_wait_ns": 257595,
+      "timeslices": 32
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431799,
+      "runtime_ns": 134244700,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431800,
+      "runtime_ns": 134245981,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431801,
+      "runtime_ns": 134245916,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431802,
+      "runtime_ns": 134245775,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431803,
+      "runtime_ns": 134243232,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431804,
+      "runtime_ns": 134249605,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431805,
+      "runtime_ns": 134245533,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431806,
+      "runtime_ns": 134238113,
+      "runqueue_wait_ns": 7457,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431807,
+      "runtime_ns": 134246027,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431808,
+      "runtime_ns": 134246775,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431809,
+      "runtime_ns": 133265192,
+      "runqueue_wait_ns": 971948,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431810,
+      "runtime_ns": 134249572,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431811,
+      "runtime_ns": 133975524,
+      "runqueue_wait_ns": 263430,
+      "timeslices": 30
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431812,
+      "runtime_ns": 134246648,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431813,
+      "runtime_ns": 134036090,
+      "runqueue_wait_ns": 258171,
+      "timeslices": 29
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431814,
+      "runtime_ns": 134241830,
+      "runqueue_wait_ns": 1728434,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431815,
+      "runtime_ns": 134234803,
+      "runqueue_wait_ns": 2057859,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431816,
+      "runtime_ns": 134234498,
+      "runqueue_wait_ns": 1782128,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431817,
+      "runtime_ns": 134250901,
+      "runqueue_wait_ns": 2770620,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431818,
+      "runtime_ns": 134233963,
+      "runqueue_wait_ns": 2807286,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431819,
+      "runtime_ns": 134227576,
+      "runqueue_wait_ns": 2900916,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431820,
+      "runtime_ns": 134246237,
+      "runqueue_wait_ns": 3443651,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431821,
+      "runtime_ns": 134245129,
+      "runqueue_wait_ns": 3455608,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431822,
+      "runtime_ns": 134247351,
+      "runqueue_wait_ns": 3766072,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431823,
+      "runtime_ns": 134243274,
+      "runqueue_wait_ns": 3809483,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431824,
+      "runtime_ns": 134240926,
+      "runqueue_wait_ns": 2297927,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431825,
+      "runtime_ns": 134244160,
+      "runqueue_wait_ns": 4435538,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431826,
+      "runtime_ns": 134238402,
+      "runqueue_wait_ns": 4432678,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431827,
+      "runtime_ns": 134248627,
+      "runqueue_wait_ns": 23924,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431828,
+      "runtime_ns": 134240930,
+      "runqueue_wait_ns": 42794,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431829,
+      "runtime_ns": 134232657,
+      "runqueue_wait_ns": 1123990,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431830,
+      "runtime_ns": 134245178,
+      "runqueue_wait_ns": 263865,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431831,
+      "runtime_ns": 134239406,
+      "runqueue_wait_ns": 1026706,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431877,
+      "runtime_ns": 134220722,
+      "runqueue_wait_ns": 23058,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431878,
+      "runtime_ns": 133468910,
+      "runqueue_wait_ns": 763417,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431879,
+      "runtime_ns": 134240467,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431880,
+      "runtime_ns": 134239388,
+      "runqueue_wait_ns": 6335,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431881,
+      "runtime_ns": 133900866,
+      "runqueue_wait_ns": 345634,
+      "timeslices": 42
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431882,
+      "runtime_ns": 134238303,
+      "runqueue_wait_ns": 6359,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431883,
+      "runtime_ns": 134219145,
+      "runqueue_wait_ns": 31200,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431884,
+      "runtime_ns": 133972692,
+      "runqueue_wait_ns": 269011,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431885,
+      "runtime_ns": 134233764,
+      "runqueue_wait_ns": 8106,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431886,
+      "runtime_ns": 134234165,
+      "runqueue_wait_ns": 8823,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431887,
+      "runtime_ns": 134203332,
+      "runqueue_wait_ns": 40291,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431888,
+      "runtime_ns": 134195554,
+      "runqueue_wait_ns": 53496,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431889,
+      "runtime_ns": 133970222,
+      "runqueue_wait_ns": 278868,
+      "timeslices": 33
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431890,
+      "runtime_ns": 134236312,
+      "runqueue_wait_ns": 7373,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431891,
+      "runtime_ns": 134218397,
+      "runqueue_wait_ns": 34619,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431892,
+      "runtime_ns": 134212719,
+      "runqueue_wait_ns": 31743,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431893,
+      "runtime_ns": 134194899,
+      "runqueue_wait_ns": 39952,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431894,
+      "runtime_ns": 133565094,
+      "runqueue_wait_ns": 678669,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431895,
+      "runtime_ns": 134236683,
+      "runqueue_wait_ns": 11016,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431896,
+      "runtime_ns": 134212704,
+      "runqueue_wait_ns": 26449,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431897,
+      "runtime_ns": 134219003,
+      "runqueue_wait_ns": 23077,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431898,
+      "runtime_ns": 134233467,
+      "runqueue_wait_ns": 12492,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431899,
+      "runtime_ns": 134240451,
+      "runqueue_wait_ns": 8941,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431900,
+      "runtime_ns": 134237010,
+      "runqueue_wait_ns": 5947,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431901,
+      "runtime_ns": 134200397,
+      "runqueue_wait_ns": 42656,
+      "timeslices": 10
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431902,
+      "runtime_ns": 134241996,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431903,
+      "runtime_ns": 134243247,
+      "runqueue_wait_ns": 7293,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431904,
+      "runtime_ns": 134176428,
+      "runqueue_wait_ns": 63170,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431905,
+      "runtime_ns": 134231824,
+      "runqueue_wait_ns": 8865,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431906,
+      "runtime_ns": 134247414,
+      "runqueue_wait_ns": 8555,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431907,
+      "runtime_ns": 134241341,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431908,
+      "runtime_ns": 134205894,
+      "runqueue_wait_ns": 44201,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431909,
+      "runtime_ns": 134182618,
+      "runqueue_wait_ns": 76127,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431910,
+      "runtime_ns": 132918053,
+      "runqueue_wait_ns": 1315301,
+      "timeslices": 44
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431911,
+      "runtime_ns": 134247005,
+      "runqueue_wait_ns": 8142,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431912,
+      "runtime_ns": 134243468,
+      "runqueue_wait_ns": 13127,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431913,
+      "runtime_ns": 134181371,
+      "runqueue_wait_ns": 75649,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431914,
+      "runtime_ns": 134227152,
+      "runqueue_wait_ns": 9522,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431915,
+      "runtime_ns": 134255354,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431916,
+      "runtime_ns": 134210589,
+      "runqueue_wait_ns": 32923,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431917,
+      "runtime_ns": 133815880,
+      "runqueue_wait_ns": 417730,
+      "timeslices": 25
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431918,
+      "runtime_ns": 134231863,
+      "runqueue_wait_ns": 13252,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431919,
+      "runtime_ns": 134227924,
+      "runqueue_wait_ns": 11324,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431920,
+      "runtime_ns": 134083348,
+      "runqueue_wait_ns": 1272082,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431921,
+      "runtime_ns": 134231620,
+      "runqueue_wait_ns": 2499373,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431922,
+      "runtime_ns": 134231324,
+      "runqueue_wait_ns": 1914054,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431923,
+      "runtime_ns": 134241510,
+      "runqueue_wait_ns": 2693783,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431924,
+      "runtime_ns": 134239295,
+      "runqueue_wait_ns": 1970477,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431925,
+      "runtime_ns": 134246078,
+      "runqueue_wait_ns": 1650151,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431926,
+      "runtime_ns": 134240112,
+      "runqueue_wait_ns": 1919113,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431927,
+      "runtime_ns": 134246743,
+      "runqueue_wait_ns": 2166141,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431928,
+      "runtime_ns": 134231421,
+      "runqueue_wait_ns": 2543563,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431929,
+      "runtime_ns": 134242361,
+      "runqueue_wait_ns": 2526226,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431930,
+      "runtime_ns": 134241698,
+      "runqueue_wait_ns": 3779882,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431931,
+      "runtime_ns": 134227455,
+      "runqueue_wait_ns": 3842053,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431932,
+      "runtime_ns": 134241175,
+      "runqueue_wait_ns": 1533389,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431933,
+      "runtime_ns": 134245679,
+      "runqueue_wait_ns": 2542751,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431934,
+      "runtime_ns": 134278467,
+      "runqueue_wait_ns": 1362504,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431935,
+      "runtime_ns": 134223917,
+      "runqueue_wait_ns": 1597458,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431936,
+      "runtime_ns": 134225141,
+      "runqueue_wait_ns": 1499783,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431937,
+      "runtime_ns": 134174391,
+      "runqueue_wait_ns": 57626,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431938,
+      "runtime_ns": 134218118,
+      "runqueue_wait_ns": 1479894,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431939,
+      "runtime_ns": 134235905,
+      "runqueue_wait_ns": 1678512,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431942,
+      "runtime_ns": 158971,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431952,
+      "runtime_ns": 116410,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431959,
+      "runtime_ns": 134329909,
+      "runqueue_wait_ns": 26431,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431960,
+      "runtime_ns": 134031811,
+      "runqueue_wait_ns": 286704,
+      "timeslices": 28
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431961,
+      "runtime_ns": 134305129,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431962,
+      "runtime_ns": 73620390,
+      "runqueue_wait_ns": 60674598,
+      "timeslices": 68689
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431963,
+      "runtime_ns": 133712157,
+      "runqueue_wait_ns": 598795,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431964,
+      "runtime_ns": 134268556,
+      "runqueue_wait_ns": 20776,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431965,
+      "runtime_ns": 134143727,
+      "runqueue_wait_ns": 161385,
+      "timeslices": 59
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431966,
+      "runtime_ns": 134302827,
+      "runqueue_wait_ns": 3730,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431967,
+      "runtime_ns": 132973181,
+      "runqueue_wait_ns": 1309208,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431968,
+      "runtime_ns": 134258205,
+      "runqueue_wait_ns": 25861,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431969,
+      "runtime_ns": 72656137,
+      "runqueue_wait_ns": 61617884,
+      "timeslices": 69376
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431970,
+      "runtime_ns": 134312332,
+      "runqueue_wait_ns": 0,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431971,
+      "runtime_ns": 134257894,
+      "runqueue_wait_ns": 35102,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431972,
+      "runtime_ns": 134285931,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431973,
+      "runtime_ns": 110165666,
+      "runqueue_wait_ns": 24120948,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431974,
+      "runtime_ns": 72451085,
+      "runqueue_wait_ns": 61847776,
+      "timeslices": 69561
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431975,
+      "runtime_ns": 134177574,
+      "runqueue_wait_ns": 135241,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431976,
+      "runtime_ns": 134254891,
+      "runqueue_wait_ns": 22172,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431977,
+      "runtime_ns": 119024036,
+      "runqueue_wait_ns": 15291652,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431978,
+      "runtime_ns": 134287930,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431979,
+      "runtime_ns": 121937306,
+      "runqueue_wait_ns": 12438035,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431980,
+      "runtime_ns": 133849542,
+      "runqueue_wait_ns": 404010,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431981,
+      "runtime_ns": 134237683,
+      "runqueue_wait_ns": 49687,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431982,
+      "runtime_ns": 134239987,
+      "runqueue_wait_ns": 33223,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431983,
+      "runtime_ns": 134261281,
+      "runqueue_wait_ns": 5730,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431984,
+      "runtime_ns": 72156890,
+      "runqueue_wait_ns": 62107647,
+      "timeslices": 70196
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431985,
+      "runtime_ns": 134038201,
+      "runqueue_wait_ns": 246615,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431986,
+      "runtime_ns": 134292263,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431987,
+      "runtime_ns": 134243101,
+      "runqueue_wait_ns": 23889,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431988,
+      "runtime_ns": 134272726,
+      "runqueue_wait_ns": 16275,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431989,
+      "runtime_ns": 134265510,
+      "runqueue_wait_ns": 19194,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431990,
+      "runtime_ns": 134290659,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431991,
+      "runtime_ns": 72122723,
+      "runqueue_wait_ns": 62151585,
+      "timeslices": 70209
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431992,
+      "runtime_ns": 72098424,
+      "runqueue_wait_ns": 62216638,
+      "timeslices": 69953
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431993,
+      "runtime_ns": 134233614,
+      "runqueue_wait_ns": 45314,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431994,
+      "runtime_ns": 133548594,
+      "runqueue_wait_ns": 730161,
+      "timeslices": 87
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431995,
+      "runtime_ns": 133214254,
+      "runqueue_wait_ns": 1051535,
+      "timeslices": 128
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431996,
+      "runtime_ns": 134288312,
+      "runqueue_wait_ns": 27700,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431997,
+      "runtime_ns": 134248566,
+      "runqueue_wait_ns": 43065,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431998,
+      "runtime_ns": 78090692,
+      "runqueue_wait_ns": 56179695,
+      "timeslices": 64389
+    },
+    {
+      "pid": 3431768,
+      "tid": 3431999,
+      "runtime_ns": 133629408,
+      "runqueue_wait_ns": 653201,
+      "timeslices": 84
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432000,
+      "runtime_ns": 134260948,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432001,
+      "runtime_ns": 134255910,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432002,
+      "runtime_ns": 134273633,
+      "runqueue_wait_ns": 99759,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432003,
+      "runtime_ns": 134186764,
+      "runqueue_wait_ns": 5150383,
+      "timeslices": 15
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432004,
+      "runtime_ns": 110497226,
+      "runqueue_wait_ns": 24666106,
+      "timeslices": 64
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432005,
+      "runtime_ns": 134294580,
+      "runqueue_wait_ns": 45980,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432006,
+      "runtime_ns": 134342222,
+      "runqueue_wait_ns": 5222859,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432007,
+      "runtime_ns": 134419009,
+      "runqueue_wait_ns": 1394834,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432008,
+      "runtime_ns": 134159251,
+      "runqueue_wait_ns": 1678618,
+      "timeslices": 22
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432009,
+      "runtime_ns": 132591316,
+      "runqueue_wait_ns": 3200184,
+      "timeslices": 1659
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432010,
+      "runtime_ns": 72129422,
+      "runqueue_wait_ns": 70107068,
+      "timeslices": 70195
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432011,
+      "runtime_ns": 134290048,
+      "runqueue_wait_ns": 169074,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432012,
+      "runtime_ns": 134283063,
+      "runqueue_wait_ns": 1181409,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432013,
+      "runtime_ns": 134190307,
+      "runqueue_wait_ns": 4959487,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432014,
+      "runtime_ns": 132791541,
+      "runqueue_wait_ns": 4777787,
+      "timeslices": 190
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432015,
+      "runtime_ns": 134286093,
+      "runqueue_wait_ns": 811808,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432016,
+      "runtime_ns": 134261915,
+      "runqueue_wait_ns": 4737881,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432017,
+      "runtime_ns": 72109854,
+      "runqueue_wait_ns": 70151378,
+      "timeslices": 70207
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432018,
+      "runtime_ns": 110544171,
+      "runqueue_wait_ns": 24680276,
+      "timeslices": 97
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432019,
+      "runtime_ns": 72028325,
+      "runqueue_wait_ns": 70217204,
+      "timeslices": 69950
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432020,
+      "runtime_ns": 133620339,
+      "runqueue_wait_ns": 5381397,
+      "timeslices": 72
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432021,
+      "runtime_ns": 134191651,
+      "runqueue_wait_ns": 1780477,
+      "timeslices": 14
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432022,
+      "runtime_ns": 129550219,
+      "runqueue_wait_ns": 9146429,
+      "timeslices": 170
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432023,
+      "runtime_ns": 132832232,
+      "runqueue_wait_ns": 3322884,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432024,
+      "runtime_ns": 134241406,
+      "runqueue_wait_ns": 1635705,
+      "timeslices": 14
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432025,
+      "runtime_ns": 134252359,
+      "runqueue_wait_ns": 1584179,
+      "timeslices": 26
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432026,
+      "runtime_ns": 78059098,
+      "runqueue_wait_ns": 64185401,
+      "timeslices": 64388
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432027,
+      "runtime_ns": 133997822,
+      "runqueue_wait_ns": 355449,
+      "timeslices": 66
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432028,
+      "runtime_ns": 133023273,
+      "runqueue_wait_ns": 1999164,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432029,
+      "runtime_ns": 134586736,
+      "runqueue_wait_ns": 793344,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432030,
+      "runtime_ns": 134272447,
+      "runqueue_wait_ns": 723681,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432031,
+      "runtime_ns": 134274514,
+      "runqueue_wait_ns": 524686,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432032,
+      "runtime_ns": 134476112,
+      "runqueue_wait_ns": 584802,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432033,
+      "runtime_ns": 132626141,
+      "runqueue_wait_ns": 2279962,
+      "timeslices": 1657
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432034,
+      "runtime_ns": 134294490,
+      "runqueue_wait_ns": 387061,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432035,
+      "runtime_ns": 133378089,
+      "runqueue_wait_ns": 4866864,
+      "timeslices": 166
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432036,
+      "runtime_ns": 134246798,
+      "runqueue_wait_ns": 891095,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432037,
+      "runtime_ns": 132389685,
+      "runqueue_wait_ns": 5978462,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432038,
+      "runtime_ns": 66851873,
+      "runqueue_wait_ns": 71503445,
+      "timeslices": 71504
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432039,
+      "runtime_ns": 134362698,
+      "runqueue_wait_ns": 890563,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432040,
+      "runtime_ns": 134326442,
+      "runqueue_wait_ns": 627739,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432041,
+      "runtime_ns": 72388080,
+      "runqueue_wait_ns": 69848782,
+      "timeslices": 69555
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432042,
+      "runtime_ns": 134287988,
+      "runqueue_wait_ns": 2632418,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432043,
+      "runtime_ns": 72611131,
+      "runqueue_wait_ns": 69619282,
+      "timeslices": 69375
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432044,
+      "runtime_ns": 134287839,
+      "runqueue_wait_ns": 3603,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432045,
+      "runtime_ns": 133764198,
+      "runqueue_wait_ns": 630878,
+      "timeslices": 120
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432046,
+      "runtime_ns": 73084335,
+      "runqueue_wait_ns": 61252051,
+      "timeslices": 69425
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432047,
+      "runtime_ns": 102140170,
+      "runqueue_wait_ns": 32848756,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432048,
+      "runtime_ns": 70874343,
+      "runqueue_wait_ns": 65972330,
+      "timeslices": 71507
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432049,
+      "runtime_ns": 73037403,
+      "runqueue_wait_ns": 69193118,
+      "timeslices": 69425
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432050,
+      "runtime_ns": 134277728,
+      "runqueue_wait_ns": 316343,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432051,
+      "runtime_ns": 134242887,
+      "runqueue_wait_ns": 352510,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432052,
+      "runtime_ns": 134247175,
+      "runqueue_wait_ns": 874424,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432053,
+      "runtime_ns": 73555729,
+      "runqueue_wait_ns": 68678748,
+      "timeslices": 68689
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432057,
+      "runtime_ns": 10188621,
+      "runqueue_wait_ns": 14758,
+      "timeslices": 511
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432058,
+      "runtime_ns": 74516813,
+      "runqueue_wait_ns": 160277,
+      "timeslices": 2563
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432059,
+      "runtime_ns": 32630792,
+      "runqueue_wait_ns": 82333,
+      "timeslices": 268
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432060,
+      "runtime_ns": 35432332,
+      "runqueue_wait_ns": 34723,
+      "timeslices": 2545
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432061,
+      "runtime_ns": 28234227,
+      "runqueue_wait_ns": 5725,
+      "timeslices": 511
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432062,
+      "runtime_ns": 33524838,
+      "runqueue_wait_ns": 45307,
+      "timeslices": 2545
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432063,
+      "runtime_ns": 48965,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432064,
+      "runtime_ns": 196159851,
+      "runqueue_wait_ns": 371890,
+      "timeslices": 25312
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432065,
+      "runtime_ns": 28385,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432066,
+      "runtime_ns": 28730,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432067,
+      "runtime_ns": 31455324,
+      "runqueue_wait_ns": 70707,
+      "timeslices": 2547
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432068,
+      "runtime_ns": 195992445,
+      "runqueue_wait_ns": 4118940,
+      "timeslices": 25311
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432069,
+      "runtime_ns": 45121,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432070,
+      "runtime_ns": 29263,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432071,
+      "runtime_ns": 27557,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432072,
+      "runtime_ns": 34095668,
+      "runqueue_wait_ns": 90612,
+      "timeslices": 2545
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432073,
+      "runtime_ns": 191917343,
+      "runqueue_wait_ns": 398180,
+      "timeslices": 25310
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432074,
+      "runtime_ns": 44971,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432075,
+      "runtime_ns": 19621,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432076,
+      "runtime_ns": 33600,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432077,
+      "runtime_ns": 30682929,
+      "runqueue_wait_ns": 94956,
+      "timeslices": 2545
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432078,
+      "runtime_ns": 40661,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432079,
+      "runtime_ns": 193843190,
+      "runqueue_wait_ns": 498626,
+      "timeslices": 25310
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432080,
+      "runtime_ns": 23193,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432081,
+      "runtime_ns": 22080,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432082,
+      "runtime_ns": 29670630,
+      "runqueue_wait_ns": 93145,
+      "timeslices": 2545
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432083,
+      "runtime_ns": 47483,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432084,
+      "runtime_ns": 194355562,
+      "runqueue_wait_ns": 349475,
+      "timeslices": 25312
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432085,
+      "runtime_ns": 20877,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432086,
+      "runtime_ns": 20078,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432087,
+      "runtime_ns": 8241583,
+      "runqueue_wait_ns": 5377,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432088,
+      "runtime_ns": 8702649,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432089,
+      "runtime_ns": 8522506,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432090,
+      "runtime_ns": 8190554,
+      "runqueue_wait_ns": 375635,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432091,
+      "runtime_ns": 8194375,
+      "runqueue_wait_ns": 0,
+      "timeslices": 8
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432092,
+      "runtime_ns": 8570550,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432093,
+      "runtime_ns": 8488111,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432094,
+      "runtime_ns": 8385942,
+      "runqueue_wait_ns": 10355,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432095,
+      "runtime_ns": 8428669,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432096,
+      "runtime_ns": 8363337,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432097,
+      "runtime_ns": 8487865,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432098,
+      "runtime_ns": 8165299,
+      "runqueue_wait_ns": 43810,
+      "timeslices": 9
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432099,
+      "runtime_ns": 8373407,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432100,
+      "runtime_ns": 8393775,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432101,
+      "runtime_ns": 7486679,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432102,
+      "runtime_ns": 7896779,
+      "runqueue_wait_ns": 0,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432103,
+      "runtime_ns": 8237644,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432104,
+      "runtime_ns": 8204509,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432105,
+      "runtime_ns": 7978983,
+      "runqueue_wait_ns": 10675,
+      "timeslices": 7
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432106,
+      "runtime_ns": 7848519,
+      "runqueue_wait_ns": 23947,
+      "timeslices": 6
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432107,
+      "runtime_ns": 7292845,
+      "runqueue_wait_ns": 0,
+      "timeslices": 57
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432108,
+      "runtime_ns": 8145507,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432109,
+      "runtime_ns": 8218166,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432110,
+      "runtime_ns": 8092648,
+      "runqueue_wait_ns": 14640,
+      "timeslices": 4
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432111,
+      "runtime_ns": 7768483,
+      "runqueue_wait_ns": 87082,
+      "timeslices": 28
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432112,
+      "runtime_ns": 7667769,
+      "runqueue_wait_ns": 0,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432113,
+      "runtime_ns": 8023935,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432114,
+      "runtime_ns": 8090354,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432115,
+      "runtime_ns": 7606517,
+      "runqueue_wait_ns": 0,
+      "timeslices": 5
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432116,
+      "runtime_ns": 7897323,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432117,
+      "runtime_ns": 7907287,
+      "runqueue_wait_ns": 0,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432118,
+      "runtime_ns": 8449330,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432119,
+      "runtime_ns": 8427296,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432120,
+      "runtime_ns": 8006608,
+      "runqueue_wait_ns": 329542,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432121,
+      "runtime_ns": 8364507,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432122,
+      "runtime_ns": 6784047,
+      "runqueue_wait_ns": 504928,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432123,
+      "runtime_ns": 8309180,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432124,
+      "runtime_ns": 8234204,
+      "runqueue_wait_ns": 13865,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432125,
+      "runtime_ns": 8216790,
+      "runqueue_wait_ns": 42075,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432126,
+      "runtime_ns": 8511416,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432127,
+      "runtime_ns": 8475627,
+      "runqueue_wait_ns": 7528,
+      "timeslices": 2
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432128,
+      "runtime_ns": 8463347,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432129,
+      "runtime_ns": 8054994,
+      "runqueue_wait_ns": 37054,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432130,
+      "runtime_ns": 7986246,
+      "runqueue_wait_ns": 74453,
+      "timeslices": 3
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432131,
+      "runtime_ns": 7926450,
+      "runqueue_wait_ns": 380064,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432132,
+      "runtime_ns": 7573055,
+      "runqueue_wait_ns": 73814,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432133,
+      "runtime_ns": 7939870,
+      "runqueue_wait_ns": 232819,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432134,
+      "runtime_ns": 18030221,
+      "runqueue_wait_ns": 97524,
+      "timeslices": 68
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432148,
+      "runtime_ns": 4245574,
+      "runqueue_wait_ns": 0,
+      "timeslices": 55
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432186,
+      "runtime_ns": 4216598,
+      "runqueue_wait_ns": 0,
+      "timeslices": 34
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432674,
+      "runtime_ns": 274760448,
+      "runqueue_wait_ns": 182058,
+      "timeslices": 2285
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432675,
+      "runtime_ns": 899175272,
+      "runqueue_wait_ns": 347007,
+      "timeslices": 27177
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432676,
+      "runtime_ns": 39274,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432677,
+      "runtime_ns": 43980711,
+      "runqueue_wait_ns": 46979,
+      "timeslices": 1874
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432678,
+      "runtime_ns": 59241,
+      "runqueue_wait_ns": 0,
+      "timeslices": 1
+    },
+    {
+      "pid": 3431768,
+      "tid": 3432679,
+      "runtime_ns": 179042250,
+      "runqueue_wait_ns": 69706,
+      "timeslices": 6549
+    },
+    {
+      "pid": 3431767,
+      "tid": 3431767,
+      "runtime_ns": 46055828,
+      "runqueue_wait_ns": 0,
+      "timeslices": 2
+    }
+  ]
+}

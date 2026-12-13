@@ -1,0 +1,319 @@
+{
+  "schedstat_wait_enabled": false,
+  "checks": [
+    {
+      "phase": "baseline_before",
+      "file": "decode1-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "decode1-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "decode32-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "decode32-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "decode64-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "decode64-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "sharegpt512-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "sharegpt512-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "decode1-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "decode1-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "decode32-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "decode32-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "decode64-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "decode64-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "sharegpt512-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "lt_only",
+      "file": "sharegpt512-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "decode1-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "decode1-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "decode32-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "decode32-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "decode64-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "decode64-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "sharegpt512-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "pairdot_only",
+      "file": "sharegpt512-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode1-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode1-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode1-rep3.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode32-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode32-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode32-rep3.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode64-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode64-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "decode64-rep3.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "sharegpt512-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "sharegpt512-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "sharegpt512-rep3.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode1-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode1-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode32-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode32-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode64-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "decode64-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "sharegpt512-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "sharegpt512-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    }
+  ],
+  "all_fixed_work": true,
+  "no_observed_foreign_gpu_processes": true,
+  "all_zero_preemptions": true,
+  "runs": 44,
+  "completed_requests": 6699,
+  "notes": "CPU user+sys from common own PIDs, all threads; no CPU cycles. Telemetry every 5 s cannot rule out all unobserved interference. Classes are analysis labels, not policy inputs."
+}

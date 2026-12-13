@@ -1,0 +1,6 @@
+{
+  "vllm": "0.10.1",
+  "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py",
+  "baseline_sha256": "3ab8e87f1e61f92207715e56c9b39b40d28157c43127387ba799fef5b562c797",
+  "patched_sha256": "318bb48ffa4197795a4d0bc3e914408b3a661bd2b250fdab36ec1641bc5ca864"
+}

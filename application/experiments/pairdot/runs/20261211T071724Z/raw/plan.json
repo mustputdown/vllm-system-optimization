@@ -1,0 +1,51 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt512",
+    "decode1",
+    "decode32",
+    "decode64"
+  ],
+  "acceptance": {
+    "primary": "sharegpt512",
+    "minimum_throughput_gain": 0.03,
+    "max_secondary_regression": 0.02,
+    "precision": "BF16 projection rounding retained, FP32 accumulation and activation; no quantization",
+    "default_enabled": false
+  },
+  "phases": [
+    {
+      "name": "baseline_before",
+      "reference_only": true,
+      "source_phase": "baseline_before"
+    },
+    {
+      "name": "lt_only",
+      "reference_only": true,
+      "source_phase": "lt_only"
+    },
+    {
+      "name": "pairdot_only",
+      "reference_only": true,
+      "source_phase": "pairdot_only"
+    },
+    {
+      "name": "combined",
+      "budget": 2048,
+      "pairdot": true,
+      "bf16_tuned": true,
+      "repeats": 3,
+      "quality": true
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048,
+      "quality": true
+    }
+  ],
+  "design": "Four-way ablation, all math/data BF16 with FP32 paired projection accumulation, unmodified requests. All shape configs warmed before graph capture.",
+  "reference_run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot/runs/20261211T070044Z",
+  "reference_allow_partial": true,
+  "correction": "Reuse only verified completed baseline/LT/pairdot phases; discard mislabeled combined; rerun corrected combined and fresh restoration."
+}

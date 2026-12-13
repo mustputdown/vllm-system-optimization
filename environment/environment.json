@@ -1,0 +1,32 @@
+{
+  "reference_run": "application/experiments/graph_modes/runs/20261211T091537Z",
+  "reference_python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "python_note": "Current existing environment, not a newly reconstructed clean environment. Historical pip/GPU/CPU snapshots take precedence.",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cpu": "Intel Xeon Gold 5418Y",
+    "logical_cpus": 96,
+    "numa_nodes": 2
+  },
+  "software": {
+    "vllm": "0.10.1",
+    "torch": "2.7.1+cu128",
+    "triton": "3.3.1",
+    "transformers": "4.55.4",
+    "nvidia_driver": "570.211.01",
+    "cuda_driver_api": "12.8"
+  },
+  "configuration": {
+    "dtype": "bfloat16",
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "max_num_batched_tokens": 2048,
+    "prefix_cache": false,
+    "performance_profiler": false,
+    "original_graph": "PIECEWISE",
+    "candidate_graph": "FULL_AND_PIECEWISE"
+  },
+  "runtime_ai_required": false,
+  "runtime_formal_solver_required": false,
+  "fresh_environment_install_tested": false
+}

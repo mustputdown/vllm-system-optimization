@@ -1,0 +1,14 @@
+{
+  "A_before": {
+    "tokens": 58992,
+    "GiB": 3.15
+  },
+  "B_more_kv": {
+    "tokens": 103040,
+    "GiB": 5.5
+  },
+  "A_after": {
+    "tokens": 58992,
+    "GiB": 3.15
+  }
+}

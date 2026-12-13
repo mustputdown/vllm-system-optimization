@@ -1,0 +1,5 @@
+{
+"reference_run":"/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/linear_precision/runs/20261210T152134Z",
+"seed":20261209,"requests_per_run":512,"phases":[
+{"name":"weight_only","quantization":"fp8","force_marlin":true,"quality":true,"gpu_memory_utilization":0.9,"max_num_batched_tokens":2048,"rates":[16],"repeats":2},
+{"name":"baseline_after","quantization":null,"force_marlin":false,"quality":false,"gpu_memory_utilization":0.9,"max_num_batched_tokens":2048,"rates":[16],"repeats":2}]}

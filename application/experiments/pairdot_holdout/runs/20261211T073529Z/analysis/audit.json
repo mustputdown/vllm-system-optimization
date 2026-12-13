@@ -1,0 +1,109 @@
+{
+  "schedstat_wait_enabled": false,
+  "checks": [
+    {
+      "phase": "baseline_before",
+      "file": "burst_holdout96-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "burst_holdout96-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "sharegpt_holdout128-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_before",
+      "file": "sharegpt_holdout128-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "burst_holdout96-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "burst_holdout96-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "burst_holdout96-rep3.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "sharegpt_holdout128-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "sharegpt_holdout128-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "combined",
+      "file": "sharegpt_holdout128-rep3.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "burst_holdout96-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "burst_holdout96-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "sharegpt_holdout128-rep1.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    },
+    {
+      "phase": "baseline_after",
+      "file": "sharegpt_holdout128-rep2.json",
+      "fixed_work": true,
+      "observed_foreign_gpu_pids": [],
+      "zero_preemptions": true
+    }
+  ],
+  "all_fixed_work": true,
+  "no_observed_foreign_gpu_processes": true,
+  "all_zero_preemptions": true,
+  "runs": 14,
+  "completed_requests": 1568,
+  "notes": "CPU user+sys from common own PIDs, all threads; no CPU cycles. Telemetry every 5 s cannot rule out all unobserved interference. Classes are analysis labels, not policy inputs."
+}

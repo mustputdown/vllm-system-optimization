@@ -1,0 +1,9 @@
+{
+  "origin": "recorded verification from the original analysis",
+  "original_summary_sha256": "be194b6e1e7274627dff1019bbe6e43d494e6ae29a66618368401dee5a24d9e4",
+  "checks": {
+    "installed_qwen_source_unchanged": true,
+    "kernel_frozen": true,
+    "dynamic_activation_sha256": "275023775dff3721ded7507b3efaf3ddcdad01d2f334a336145c5d6af5f16fff"
+  }
+}

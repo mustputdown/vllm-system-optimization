@@ -1,0 +1,96 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.1+cu128",
+  "gemm": [
+    {
+      "median_ms": 6.782976150512695,
+      "min_ms": 6.776832103729248,
+      "max_ms": 6.847487926483154,
+      "name": "large_square",
+      "batch": 8192,
+      "k": 8192,
+      "n": 8192,
+      "TFLOP_s": 162.09870171707632,
+      "effective_weight_GB_s": 19.78743917444779,
+      "arithmetic_intensity": 2730.6666666666665
+    },
+    {
+      "median_ms": 0.2805759906768799,
+      "min_ms": 0.27955201268196106,
+      "max_ms": 0.2961280047893524,
+      "name": "mlp_up_b1",
+      "batch": 1,
+      "k": 3584,
+      "n": 37888,
+      "TFLOP_s": 0.9679416380026666,
+      "effective_weight_GB_s": 967.9416380026667,
+      "arithmetic_intensity": 0.9996946818094438
+    },
+    {
+      "median_ms": 0.3123199939727783,
+      "min_ms": 0.3112959861755371,
+      "max_ms": 0.3266560137271881,
+      "name": "mlp_up_b32",
+      "batch": 32,
+      "k": 3584,
+      "n": 37888,
+      "TFLOP_s": 27.825941520597844,
+      "effective_weight_GB_s": 869.5606725186826,
+      "arithmetic_intensity": 31.690285577727327
+    },
+    {
+      "median_ms": 0.3543039858341217,
+      "min_ms": 0.3532800078392029,
+      "max_ms": 0.37068799138069153,
+      "name": "mlp_up_b128",
+      "batch": 128,
+      "k": 3584,
+      "n": 37888,
+      "TFLOP_s": 98.11459351821992,
+      "effective_weight_GB_s": 766.5202618610931,
+      "arithmetic_intensity": 123.18439386901997
+    },
+    {
+      "median_ms": 0.14339199662208557,
+      "min_ms": 0.14233599603176117,
+      "max_ms": 0.15561600029468536,
+      "name": "mlp_down_b1",
+      "batch": 1,
+      "k": 18944,
+      "n": 3584,
+      "TFLOP_s": 0.9469886409203205,
+      "effective_weight_GB_s": 946.9886409203206,
+      "arithmetic_intensity": 0.999668305038748
+    },
+    {
+      "median_ms": 0.158720001578331,
+      "min_ms": 0.15769599378108978,
+      "max_ms": 0.1719679981470108,
+      "name": "mlp_down_b32",
+      "batch": 32,
+      "k": 18944,
+      "n": 3584,
+      "TFLOP_s": 27.3771352116294,
+      "effective_weight_GB_s": 855.5354753634189,
+      "arithmetic_intensity": 31.66380133715377
+    },
+    {
+      "median_ms": 0.1669120043516159,
+      "min_ms": 0.16383999586105347,
+      "max_ms": 0.17919999361038208,
+      "name": "mlp_down_b128",
+      "batch": 128,
+      "k": 18944,
+      "n": 3584,
+      "TFLOP_s": 104.13388685564442,
+      "effective_weight_GB_s": 813.545991059722,
+      "arithmetic_intensity": 122.78518518518518
+    }
+  ],
+  "device_copy": {
+    "median_ms": 1.1386879682540894,
+    "min_ms": 1.1368639469146729,
+    "max_ms": 1.1499520540237427,
+    "read_plus_write_GB_s": 942.9640550662276
+  }
+}

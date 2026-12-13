@@ -1,0 +1,26 @@
+{
+  "batch": 1,
+  "input_tokens": 256,
+  "output_tokens_per_request": 384,
+  "profile": false,
+  "duration_s": 6.2185773542150855,
+  "output_token_throughput": 61.75045804322375,
+  "requests": [
+    {
+      "ttft_s": 0.03622017800807953,
+      "latency_s": 6.217985945288092,
+      "tpot_s": 0.0161403805934204,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text_chunks": 384
+    }
+  ],
+  "capture_window": {},
+  "pure_decode_capture": true,
+  "preemptions": 0.0,
+  "label": "performance-batch-1_rep-1",
+  "validated": true
+}

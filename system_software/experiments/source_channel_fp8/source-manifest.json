@@ -1,0 +1,6 @@
+{
+  "vllm": "0.10.1",
+  "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/layers/quantization/fp8.py",
+  "baseline_sha256": "09bf2b937e5b23454149eb38732050203c99225a22b313b8123000c2242280ef",
+  "patched_sha256": "09248539c74a2cdea3f7570649ec735447401055d92ef5f28e56e82667a3ee24"
+}

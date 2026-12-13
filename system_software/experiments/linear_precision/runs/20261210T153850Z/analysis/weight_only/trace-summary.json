@@ -1,0 +1,61 @@
+[
+  {
+    "batch": 32,
+    "trace": "traces/batch-32/4090_3283186.1796917433257088691.pt.trace.json.gz",
+    "kernel_count": 106488,
+    "kernel_span_ms": 3011.4928984375,
+    "kernel_busy_fraction": 0.8820873437432433,
+    "max_gap_ms": 2.677515625,
+    "gap_over_100us_total_ms": 253.243248046875,
+    "cuda_graph_launches": 6728,
+    "category_shares": {
+      "Elementwise/norm/activation": 0.01983804043737077,
+      "Other": 0.020474567097028544,
+      "GEMM/GEMV": 0.8609678122961775,
+      "KV cache management": 0.005434325961546489,
+      "Attention": 0.09328525420787676
+    },
+    "top_kernels": [
+      {
+        "name": "void marlin::Marlin<__nv_bfloat16, 2814749767172868l, 1125899906909960l, 256, 2, 16, 4, false, 4, -1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, int4 const*, unsigned short const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        "duration_ms": 2011.1469680000002,
+        "count": 25984
+      },
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)",
+        "duration_ms": 276.85119,
+        "count": 232
+      },
+      {
+        "name": "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, false, false, false, false, true, false, true, false>(flash::Flash_fwd_params)",
+        "duration_ms": 226.37006099999917,
+        "count": 6496
+      },
+      {
+        "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})",
+        "duration_ms": 26.25361600000332,
+        "count": 12992
+      },
+      {
+        "name": "void flash::flash_fwd_splitkv_combine_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, 4, 1, true>(flash::Flash_fwd_params)",
+        "duration_ms": 21.53292300000054,
+        "count": 6496
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_2",
+        "duration_ms": 15.332800000000093,
+        "count": 6496
+      },
+      {
+        "name": "void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*)",
+        "duration_ms": 14.441570999999932,
+        "count": 6496
+      },
+      {
+        "name": "triton_red_fused__to_copy_add_mean_mul_pow_rsqrt_0",
+        "duration_ms": 12.23967700000033,
+        "count": 6496
+      }
+    ]
+  }
+]

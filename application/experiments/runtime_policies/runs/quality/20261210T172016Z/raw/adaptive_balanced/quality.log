@@ -1,0 +1,14 @@
+GSM8K completed 100 / 1319
+GSM8K completed 200 / 1319
+GSM8K completed 300 / 1319
+GSM8K completed 400 / 1319
+GSM8K completed 500 / 1319
+GSM8K completed 600 / 1319
+GSM8K completed 700 / 1319
+GSM8K completed 800 / 1319
+GSM8K completed 900 / 1319
+GSM8K completed 1000 / 1319
+GSM8K completed 1100 / 1319
+GSM8K completed 1200 / 1319
+GSM8K completed 1300 / 1319
+{"n": 1319, "correct": 1188, "accuracy": 0.9006823351023503, "format_failures": 12, "length_finishes": 7, "duration_s": 109.39246029686183, "output_tokens": 292162, "output_token_throughput": 2670.769075008923, "settings": {"temperature": 0, "seed": 20261209, "max_tokens": 512, "concurrency": 64, "parser": "last #### numeric answer; no fallback"}}

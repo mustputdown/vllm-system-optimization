@@ -1,0 +1,97 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt512",
+    "decode1",
+    "decode32",
+    "decode64"
+  ],
+  "acceptance": {
+    "primary": "sharegpt512",
+    "minimum_throughput_gain": 0.03,
+    "max_secondary_regression": 0.02,
+    "precision": "BF16 projection rounding retained, FP32 accumulation and activation; no quantization",
+    "default_enabled": false
+  },
+  "phases": [
+    {
+      "name": "baseline_before",
+      "budget": 2048,
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    },
+    {
+      "name": "bf16_fusion",
+      "budget": 2048,
+      "bf16_fusion": true,
+      "repeats": 3,
+      "quality": true,
+      "dynamic_activation": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_bf16_fusion_dynamic/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "1"
+        },
+        "startup_markers": []
+      }
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048,
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    }
+  ],
+  "change": "Only fallback activation TOTAL becomes runtime non-specialized integer; GEMM fusion config/math unchanged.",
+  "capture_files": [
+    {
+      "source": "application/experiments/source_bf16_fusion_dynamic/source-manifest.json",
+      "destination": "source_bf16_fusion/source-manifest.json"
+    }
+  ],
+  "quality_protocol": {
+    "script": "common/quality.py",
+    "dataset": "data/raw/gsm8k_test.jsonl",
+    "questions": 1319
+  },
+  "source_files": [
+    "application/experiments/source_bf16_fusion/dynamic_activation.py",
+    "application/experiments/source_bf16_fusion_dynamic/build.py",
+    "application/experiments/source_bf16_fusion_dynamic/runtime.py",
+    "application/experiments/source_bf16_fusion_dynamic/validate.py",
+    "application/experiments/source_bf16_gemm/fused_swiglu.py",
+    "application/experiments/source_block_table/build.py",
+    "application/experiments/source_block_table/validate.py"
+  ]
+}

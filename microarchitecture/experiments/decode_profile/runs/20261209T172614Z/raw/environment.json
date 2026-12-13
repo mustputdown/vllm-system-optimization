@@ -1,0 +1,7 @@
+{
+  "gpu": "4",
+  "port": 18880,
+  "model": "/HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-Instruct",
+  "memory_budget": 0.9,
+  "mode": "mixed"
+}

@@ -1,0 +1,38 @@
+INFO 12-09 15:23:14 [__init__.py:241] Automatically detected platform cuda.
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function BenchmarkServingSubcommand.cmd at 0x7f34286a37e0>, seed=20261209, num_prompts=100, dataset_name='sharegpt', no_stream=False, dataset_path='/HDD/users/fengangran/hw/system_optimizer/application/benchmark/prepared/sharegpt_baseline.json', custom_output_len=256, custom_skip_chat_template=False, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=1024, random_output_len=128, random_range_ratio=0.0, random_prefix_len=0, hf_subset=None, hf_split=None, hf_output_len=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, endpoint_type='openai', label=None, backend='vllm', base_url=None, host='127.0.0.1', port=18880, endpoint='/v1/completions', max_concurrency=None, model='/HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-Instruct', tokenizer=None, use_beam_search=False, logprobs=None, request_rate=4.0, burstiness=1.0, trust_remote_code=False, disable_tqdm=False, profile=False, save_result=True, save_detailed=True, append_result=False, metadata=None, result_dir='/HDD/users/fengangran/hw/system_optimizer/application/benchmark/runs/20261209T151033Z', result_filename='rate-4_rep-2.json', ignore_eos=True, percentile_metrics='ttft,tpot,e2el', metric_percentiles='50,95,99', goodput=None, top_p=None, top_k=None, min_p=None, temperature=0.0, tokenizer_mode='auto', served_model_name='qwen-baseline', lora_modules=None, ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=600)
+Starting initial single prompt test run...
+Waiting for endpoint to become up in 600 seconds
+ |          | 00:00 elapsed, ? remaining |          | 00:00 elapsed, 00:06 remaining |          | 00:02 elapsed, 279:57:53 remaining
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: 4.0
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: None
+  0%|          | 0/100 [00:00<?, ?it/s]  1%|          | 1/100 [00:03<06:09,  3.73s/it]  2%|▏         | 2/100 [00:04<02:46,  1.70s/it]  3%|▎         | 3/100 [00:04<01:48,  1.11s/it]  4%|▍         | 4/100 [00:05<01:44,  1.09s/it]  5%|▌         | 5/100 [00:05<01:12,  1.32it/s]  6%|▌         | 6/100 [00:06<01:09,  1.36it/s]  9%|▉         | 9/100 [00:06<00:35,  2.53it/s] 10%|█         | 10/100 [00:07<00:33,  2.65it/s] 12%|█▏        | 12/100 [00:07<00:30,  2.90it/s] 14%|█▍        | 14/100 [00:08<00:26,  3.24it/s] 16%|█▌        | 16/100 [00:08<00:27,  3.06it/s] 17%|█▋        | 17/100 [00:09<00:24,  3.32it/s] 18%|█▊        | 18/100 [00:09<00:25,  3.27it/s] 20%|██        | 20/100 [00:09<00:19,  4.12it/s] 21%|██        | 21/100 [00:09<00:17,  4.40it/s] 24%|██▍       | 24/100 [00:10<00:10,  7.19it/s] 26%|██▌       | 26/100 [00:10<00:10,  7.26it/s] 27%|██▋       | 27/100 [00:10<00:12,  5.75it/s] 28%|██▊       | 28/100 [00:11<00:17,  4.03it/s] 29%|██▉       | 29/100 [00:11<00:16,  4.40it/s] 31%|███       | 31/100 [00:12<00:20,  3.45it/s] 32%|███▏      | 32/100 [00:12<00:17,  3.98it/s] 33%|███▎      | 33/100 [00:13<00:30,  2.20it/s] 34%|███▍      | 34/100 [00:13<00:29,  2.25it/s] 35%|███▌      | 35/100 [00:13<00:23,  2.77it/s] 36%|███▌      | 36/100 [00:14<00:22,  2.82it/s] 40%|████      | 40/100 [00:14<00:14,  4.08it/s] 41%|████      | 41/100 [00:15<00:18,  3.25it/s] 42%|████▏     | 42/100 [00:15<00:17,  3.40it/s] 43%|████▎     | 43/100 [00:15<00:15,  3.68it/s] 45%|████▌     | 45/100 [00:16<00:11,  4.59it/s] 49%|████▉     | 49/100 [00:16<00:06,  7.84it/s] 52%|█████▏    | 52/100 [00:16<00:05,  9.41it/s] 54%|█████▍    | 54/100 [00:16<00:04,  9.43it/s] 56%|█████▌    | 56/100 [00:16<00:04, 10.91it/s] 58%|█████▊    | 58/100 [00:17<00:08,  5.18it/s] 59%|█████▉    | 59/100 [00:18<00:09,  4.11it/s] 61%|██████    | 61/100 [00:18<00:08,  4.42it/s] 62%|██████▏   | 62/100 [00:18<00:08,  4.70it/s] 63%|██████▎   | 63/100 [00:19<00:08,  4.62it/s] 64%|██████▍   | 64/100 [00:19<00:07,  4.63it/s] 65%|██████▌   | 65/100 [00:19<00:08,  4.08it/s] 67%|██████▋   | 67/100 [00:19<00:05,  6.07it/s] 68%|██████▊   | 68/100 [00:19<00:05,  5.87it/s] 70%|███████   | 70/100 [00:20<00:04,  6.88it/s] 71%|███████   | 71/100 [00:20<00:04,  6.94it/s] 72%|███████▏  | 72/100 [00:20<00:05,  5.52it/s] 73%|███████▎  | 73/100 [00:21<00:08,  3.28it/s] 74%|███████▍  | 74/100 [00:22<00:13,  1.91it/s] 77%|███████▋  | 77/100 [00:22<00:06,  3.35it/s] 78%|███████▊  | 78/100 [00:23<00:06,  3.20it/s] 79%|███████▉  | 79/100 [00:23<00:06,  3.12it/s] 80%|████████  | 80/100 [00:23<00:06,  3.26it/s] 81%|████████  | 81/100 [00:24<00:06,  2.79it/s] 82%|████████▏ | 82/100 [00:24<00:06,  2.77it/s] 83%|████████▎ | 83/100 [00:24<00:05,  3.34it/s] 84%|████████▍ | 84/100 [00:24<00:04,  3.73it/s] 85%|████████▌ | 85/100 [00:25<00:04,  3.26it/s] 87%|████████▋ | 87/100 [00:25<00:03,  3.93it/s] 88%|████████▊ | 88/100 [00:25<00:03,  3.91it/s] 89%|████████▉ | 89/100 [00:26<00:03,  2.93it/s] 91%|█████████ | 91/100 [00:27<00:02,  3.23it/s] 93%|█████████▎| 93/100 [00:27<00:01,  3.75it/s] 94%|█████████▍| 94/100 [00:27<00:01,  3.25it/s] 97%|█████████▋| 97/100 [00:28<00:00,  3.49it/s] 98%|█████████▊| 98/100 [00:29<00:00,  3.10it/s] 99%|█████████▉| 99/100 [00:29<00:00,  3.11it/s]100%|██████████| 100/100 [00:30<00:00,  1.73it/s]100%|██████████| 100/100 [00:30<00:00,  3.24it/s]
+============ Serving Benchmark Result ============
+Successful requests:                     100       
+Request rate configured (RPS):           4.00      
+Benchmark duration (s):                  30.91     
+Total input tokens:                      18263     
+Total generated tokens:                  21689     
+Request throughput (req/s):              3.24      
+Output token throughput (tok/s):         701.77    
+Total Token throughput (tok/s):          1292.69   
+---------------Time to First Token----------------
+Mean TTFT (ms):                          52.69     
+Median TTFT (ms):                        44.27     
+P50 TTFT (ms):                           44.27     
+P95 TTFT (ms):                           108.37    
+P99 TTFT (ms):                           114.66    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          18.87     
+Median TPOT (ms):                        18.71     
+P50 TPOT (ms):                           18.71     
+P95 TPOT (ms):                           20.44     
+P99 TPOT (ms):                           21.47     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          4120.92   
+Median E2EL (ms):                        3892.76   
+P50 E2EL (ms):                           3892.76   
+P95 E2EL (ms):                           8064.90   
+P99 E2EL (ms):                           9176.93   
+==================================================

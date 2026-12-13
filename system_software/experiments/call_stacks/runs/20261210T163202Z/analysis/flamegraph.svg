@@ -1,0 +1,944 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950">
+<style>text{font:11px monospace}rect:hover{stroke:black;stroke-width:1}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="20">Python stacks: 1104 active-thread observations; 49 Hz / 20 s; width is samples, not elapsed time.</text>
+<g><title>all sampled threads | 1104 samples | 100.00% of all thread observations</title><rect x="0.000" y="920" width="1499.700" height="19" fill="hsl(42,85%,70%)"/>
+<text x="2.000" y="933">all sampled threads</text>
+</g>
+<g><title>process 3330038:&quot;/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/python /HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/vllm serve /HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-Instruct --served-model-name qwen-baseline --host 127.0.0.1 --port 18880 --dtype bfloat16 --max-model-len 4096 --gpu-memory-utilization 0.9 --no-enable-prefix-caching --generation-config vllm --max-num-batched-tokens 2048&quot; | 1104 samples | 100.00% of all thread observations</title><rect x="0.000" y="900" width="1499.700" height="19" fill="hsl(2,85%,70%)"/>
+<text x="2.000" y="913">process 3330038:&quot;/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/python /HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/vllm serve /HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-In</text>
+</g>
+<g><title>process 3330841:&quot;VLLM::EngineCore&quot; | 924 samples | 83.70% of all thread observations</title><rect x="0.000" y="880" width="1255.135" height="19" fill="hsl(17,85%,70%)"/>
+<text x="2.000" y="893">process 3330841:&quot;VLLM::EngineCore&quot;</text>
+</g>
+<g><title>thread (3330841): MainThread | 922 samples | 83.51% of all thread observations</title><rect x="0.000" y="860" width="1252.417" height="19" fill="hsl(22,85%,70%)"/>
+<text x="2.000" y="873">thread (3330841): MainThread</text>
+</g>
+<g><title>&lt;genexpr&gt; (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_coordinator.py:98) | 1 samples | 0.09% of all thread observations</title><rect x="0.000" y="840" width="1.059" height="19" fill="hsl(42,85%,70%)"/>
+</g>
+<g><title>allocate_new_blocks (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/single_type_kv_cache_manager.py:123) | 1 samples | 0.09% of all thread observations</title><rect x="0.000" y="820" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>&lt;module&gt; (&lt;string&gt;:1) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="840" width="1248.341" height="19" fill="hsl(45,85%,70%)"/>
+<text x="3.359" y="853">&lt;module&gt; (&lt;string&gt;:1)</text>
+</g>
+<g><title>spawn_main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/spawn.py:122) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="820" width="1248.341" height="19" fill="hsl(25,85%,70%)"/>
+<text x="3.359" y="833">spawn_main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/spawn.py:122)</text>
+</g>
+<g><title>_main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/spawn.py:135) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="800" width="1248.341" height="19" fill="hsl(4,85%,70%)"/>
+<text x="3.359" y="813">_main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/spawn.py:135)</text>
+</g>
+<g><title>_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/process.py:314) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="780" width="1248.341" height="19" fill="hsl(18,85%,70%)"/>
+<text x="3.359" y="793">_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/process.py:314)</text>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/process.py:108) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="760" width="1248.341" height="19" fill="hsl(43,85%,70%)"/>
+<text x="3.359" y="773">run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/process.py:108)</text>
+</g>
+<g><title>run_engine_core (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:693) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="740" width="1248.341" height="19" fill="hsl(41,85%,70%)"/>
+<text x="3.359" y="753">run_engine_core (vllm/v1/engine/core.py:693)</text>
+</g>
+<g><title>run_busy_loop (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:720) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="720" width="1248.341" height="19" fill="hsl(14,85%,70%)"/>
+<text x="3.359" y="733">run_busy_loop (vllm/v1/engine/core.py:720)</text>
+</g>
+<g><title>_process_engine_step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:745) | 919 samples | 83.24% of all thread observations</title><rect x="1.359" y="700" width="1248.341" height="19" fill="hsl(3,85%,70%)"/>
+<text x="3.359" y="713">_process_engine_step (vllm/v1/engine/core.py:745)</text>
+</g>
+<g><title>step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:287) | 13 samples | 1.18% of all thread observations</title><rect x="1.359" y="680" width="17.363" height="19" fill="hsl(2,85%,70%)"/>
+<text x="3.359" y="693">s</text>
+</g>
+<g><title>schedule (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:206) | 1 samples | 0.09% of all thread observations</title><rect x="1.359" y="660" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>schedule (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:247) | 10 samples | 0.91% of all thread observations</title><rect x="2.717" y="660" width="13.287" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>allocate_slots (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py:213) | 2 samples | 0.18% of all thread observations</title><rect x="2.717" y="640" width="2.417" height="19" fill="hsl(44,85%,70%)"/>
+</g>
+<g><title>__init__ (&lt;string&gt;:3) | 2 samples | 0.18% of all thread observations</title><rect x="2.717" y="620" width="2.417" height="19" fill="hsl(47,85%,70%)"/>
+</g>
+<g><title>allocate_slots (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py:233) | 3 samples | 0.27% of all thread observations</title><rect x="5.435" y="640" width="3.776" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>allocate_slots (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py:244) | 1 samples | 0.09% of all thread observations</title><rect x="9.511" y="640" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>allocate_new_blocks (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_coordinator.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="9.511" y="620" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>allocate_slots (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py:256) | 1 samples | 0.09% of all thread observations</title><rect x="10.870" y="640" width="1.059" height="19" fill="hsl(3,85%,70%)"/>
+</g>
+<g><title>allocate_new_blocks (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_coordinator.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="10.870" y="620" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>get_block_ids (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py:49) | 1 samples | 0.09% of all thread observations</title><rect x="12.228" y="640" width="1.059" height="19" fill="hsl(3,85%,70%)"/>
+</g>
+<g><title>allocate_new_blocks (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_coordinator.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="12.228" y="620" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>schedule (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:295) | 1 samples | 0.09% of all thread observations</title><rect x="16.304" y="660" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>allocate_slots (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py:262) | 1 samples | 0.09% of all thread observations</title><rect x="16.304" y="640" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>schedule (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:554) | 1 samples | 0.09% of all thread observations</title><rect x="17.663" y="660" width="1.059" height="19" fill="hsl(47,85%,70%)"/>
+</g>
+<g><title>_make_cached_request_data (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:642) | 1 samples | 0.09% of all thread observations</title><rect x="17.663" y="640" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:288) | 895 samples | 81.07% of all thread observations</title><rect x="19.022" y="680" width="1215.733" height="19" fill="hsl(3,85%,70%)"/>
+<text x="21.022" y="693">step (vllm/v1/engine/core.py:288)</text>
+</g>
+<g><title>execute_model_with_error_logging (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:265) | 893 samples | 80.89% of all thread observations</title><rect x="19.022" y="660" width="1213.015" height="19" fill="hsl(31,85%,70%)"/>
+<text x="21.022" y="673">execute_model_with_error_logging (vllm/v1/engine/core.py:265)</text>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/executor/abstract.py:87) | 893 samples | 80.89% of all thread observations</title><rect x="19.022" y="640" width="1213.015" height="19" fill="hsl(27,85%,70%)"/>
+<text x="21.022" y="653">execute_model (vllm/v1/executor/abstract.py:87)</text>
+</g>
+<g><title>collective_rpc (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/executor/uniproc_executor.py:58) | 893 samples | 80.89% of all thread observations</title><rect x="19.022" y="620" width="1213.015" height="19" fill="hsl(40,85%,70%)"/>
+<text x="21.022" y="633">collective_rpc (vllm/executor/uniproc_executor.py:58)</text>
+</g>
+<g><title>run_method (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/utils/__init__.py:3007) | 893 samples | 80.89% of all thread observations</title><rect x="19.022" y="600" width="1213.015" height="19" fill="hsl(16,85%,70%)"/>
+<text x="21.022" y="613">run_method (vllm/utils/__init__.py:3007)</text>
+</g>
+<g><title>decorate_context (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/utils/_contextlib.py:116) | 893 samples | 80.89% of all thread observations</title><rect x="19.022" y="580" width="1213.015" height="19" fill="hsl(4,85%,70%)"/>
+<text x="21.022" y="593">decorate_context (torch/utils/_contextlib.py:116)</text>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py:362) | 893 samples | 80.89% of all thread observations</title><rect x="19.022" y="560" width="1213.015" height="19" fill="hsl(3,85%,70%)"/>
+<text x="21.022" y="573">execute_model (vllm/v1/worker/gpu_worker.py:362)</text>
+</g>
+<g><title>decorate_context (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/utils/_contextlib.py:116) | 893 samples | 80.89% of all thread observations</title><rect x="19.022" y="540" width="1213.015" height="19" fill="hsl(4,85%,70%)"/>
+<text x="21.022" y="553">decorate_context (torch/utils/_contextlib.py:116)</text>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1510) | 5 samples | 0.45% of all thread observations</title><rect x="19.022" y="520" width="6.493" height="19" fill="hsl(47,85%,70%)"/>
+</g>
+<g><title>_update_states (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:574) | 1 samples | 0.09% of all thread observations</title><rect x="19.022" y="500" width="1.059" height="19" fill="hsl(26,85%,70%)"/>
+</g>
+<g><title>_update_states (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:575) | 1 samples | 0.09% of all thread observations</title><rect x="20.380" y="500" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_update_states (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:593) | 2 samples | 0.18% of all thread observations</title><rect x="21.739" y="500" width="2.417" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_update_states (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:624) | 1 samples | 0.09% of all thread observations</title><rect x="24.457" y="500" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>add_request (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_input_batch.py:301) | 1 samples | 0.09% of all thread observations</title><rect x="24.457" y="480" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1522) | 16 samples | 1.45% of all thread observations</title><rect x="25.815" y="520" width="21.439" height="19" fill="hsl(2,85%,70%)"/>
+<text x="27.815" y="533">ex</text>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:708) | 5 samples | 0.45% of all thread observations</title><rect x="25.815" y="500" width="6.493" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>commit_block_table (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py:162) | 4 samples | 0.36% of all thread observations</title><rect x="25.815" y="480" width="5.135" height="19" fill="hsl(21,85%,70%)"/>
+</g>
+<g><title>commit_block_table (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py:101) | 4 samples | 0.36% of all thread observations</title><rect x="25.815" y="460" width="5.135" height="19" fill="hsl(14,85%,70%)"/>
+</g>
+<g><title>refresh_metadata (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_input_batch.py:637) | 1 samples | 0.09% of all thread observations</title><rect x="31.250" y="480" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>_make_sampling_metadata (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_input_batch.py:691) | 1 samples | 0.09% of all thread observations</title><rect x="31.250" y="460" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:723) | 3 samples | 0.27% of all thread observations</title><rect x="32.609" y="500" width="3.776" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_get_cumsum_and_arange (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:681) | 2 samples | 0.18% of all thread observations</title><rect x="32.609" y="480" width="2.417" height="19" fill="hsl(11,85%,70%)"/>
+</g>
+<g><title>_wrapfunc (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:57) | 1 samples | 0.09% of all thread observations</title><rect x="32.609" y="460" width="1.059" height="19" fill="hsl(30,85%,70%)"/>
+</g>
+<g><title>cumsum (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:2955) | 1 samples | 0.09% of all thread observations</title><rect x="33.967" y="460" width="1.059" height="19" fill="hsl(28,85%,70%)"/>
+</g>
+<g><title>repeat (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:506) | 1 samples | 0.09% of all thread observations</title><rect x="35.326" y="480" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:742) | 1 samples | 0.09% of all thread observations</title><rect x="36.685" y="500" width="1.059" height="19" fill="hsl(2,85%,70%)"/>
+</g>
+<g><title>_get_cumsum_and_arange (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:688) | 1 samples | 0.09% of all thread observations</title><rect x="36.685" y="480" width="1.059" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>cumsum (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:2955) | 1 samples | 0.09% of all thread observations</title><rect x="36.685" y="460" width="1.059" height="19" fill="hsl(28,85%,70%)"/>
+</g>
+<g><title>_wrapfunc (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:57) | 1 samples | 0.09% of all thread observations</title><rect x="36.685" y="440" width="1.059" height="19" fill="hsl(30,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:747) | 2 samples | 0.18% of all thread observations</title><rect x="38.043" y="500" width="2.417" height="19" fill="hsl(7,85%,70%)"/>
+</g>
+<g><title>_get_cumsum_and_arange (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:688) | 1 samples | 0.09% of all thread observations</title><rect x="38.043" y="480" width="1.059" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>repeat (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:506) | 1 samples | 0.09% of all thread observations</title><rect x="38.043" y="460" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>_wrapfunc (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:57) | 1 samples | 0.09% of all thread observations</title><rect x="38.043" y="440" width="1.059" height="19" fill="hsl(30,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:752) | 1 samples | 0.09% of all thread observations</title><rect x="40.761" y="500" width="1.059" height="19" fill="hsl(3,85%,70%)"/>
+</g>
+<g><title>compute_slot_mapping (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py:158) | 1 samples | 0.09% of all thread observations</title><rect x="40.761" y="480" width="1.059" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>compute_slot_mapping (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py:93) | 1 samples | 0.09% of all thread observations</title><rect x="40.761" y="460" width="1.059" height="19" fill="hsl(7,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:754) | 1 samples | 0.09% of all thread observations</title><rect x="42.120" y="500" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>commit_slot_mapping (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py:166) | 1 samples | 0.09% of all thread observations</title><rect x="42.120" y="480" width="1.059" height="19" fill="hsl(36,85%,70%)"/>
+</g>
+<g><title>compute_slot_mapping (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py:95) | 1 samples | 0.09% of all thread observations</title><rect x="42.120" y="460" width="1.059" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:779) | 1 samples | 0.09% of all thread observations</title><rect x="43.478" y="500" width="1.059" height="19" fill="hsl(12,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:803) | 1 samples | 0.09% of all thread observations</title><rect x="44.837" y="500" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:876) | 1 samples | 0.09% of all thread observations</title><rect x="46.196" y="500" width="1.059" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1525) | 1 samples | 0.09% of all thread observations</title><rect x="47.554" y="520" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1585) | 1 samples | 0.09% of all thread observations</title><rect x="48.913" y="520" width="1.059" height="19" fill="hsl(11,85%,70%)"/>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1611) | 30 samples | 2.72% of all thread observations</title><rect x="50.272" y="520" width="40.461" height="19" fill="hsl(1,85%,70%)"/>
+<text x="52.272" y="533">execu</text>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 30 samples | 2.72% of all thread observations</title><rect x="50.272" y="500" width="40.461" height="19" fill="hsl(27,85%,70%)"/>
+<text x="52.272" y="513">_wrap</text>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 30 samples | 2.72% of all thread observations</title><rect x="50.272" y="480" width="40.461" height="19" fill="hsl(43,85%,70%)"/>
+<text x="52.272" y="493">_call</text>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/models/qwen2.py:496) | 30 samples | 2.72% of all thread observations</title><rect x="50.272" y="460" width="40.461" height="19" fill="hsl(7,85%,70%)"/>
+<text x="52.272" y="473">forwa</text>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/decorators.py:279) | 30 samples | 2.72% of all thread observations</title><rect x="50.272" y="440" width="40.461" height="19" fill="hsl(47,85%,70%)"/>
+<text x="52.272" y="453">__cal</text>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/models/qwen2.py:338) | 30 samples | 2.72% of all thread observations</title><rect x="50.272" y="420" width="40.461" height="19" fill="hsl(2,85%,70%)"/>
+<text x="52.272" y="433">forwa</text>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 28 samples | 2.54% of all thread observations</title><rect x="50.272" y="400" width="37.743" height="19" fill="hsl(27,85%,70%)"/>
+<text x="52.272" y="413">_wra</text>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 28 samples | 2.54% of all thread observations</title><rect x="50.272" y="380" width="37.743" height="19" fill="hsl(43,85%,70%)"/>
+<text x="52.272" y="393">_cal</text>
+</g>
+<g><title>_fn (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:838) | 28 samples | 2.54% of all thread observations</title><rect x="50.272" y="360" width="37.743" height="19" fill="hsl(4,85%,70%)"/>
+<text x="52.272" y="373">_fn </text>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 28 samples | 2.54% of all thread observations</title><rect x="50.272" y="340" width="37.743" height="19" fill="hsl(35,85%,70%)"/>
+<text x="52.272" y="353">call</text>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 28 samples | 2.54% of all thread observations</title><rect x="50.272" y="320" width="37.743" height="19" fill="hsl(1,85%,70%)"/>
+<text x="52.272" y="333">__ca</text>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 28 samples | 2.54% of all thread observations</title><rect x="50.272" y="300" width="37.743" height="19" fill="hsl(27,85%,70%)"/>
+<text x="52.272" y="313">_wra</text>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 28 samples | 2.54% of all thread observations</title><rect x="50.272" y="280" width="37.743" height="19" fill="hsl(43,85%,70%)"/>
+<text x="52.272" y="293">_cal</text>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:206) | 1 samples | 0.09% of all thread observations</title><rect x="50.272" y="260" width="1.059" height="19" fill="hsl(8,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="50.272" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:212) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="260" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.2:5) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="160" width="1.059" height="19" fill="hsl(42,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:499) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="120" width="1.059" height="19" fill="hsl(29,85%,70%)"/>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/attention/backends/flash_attn.py:550) | 1 samples | 0.09% of all thread observations</title><rect x="51.630" y="100" width="1.059" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:219) | 1 samples | 0.09% of all thread observations</title><rect x="52.989" y="260" width="1.059" height="19" fill="hsl(12,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="52.989" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>replay (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/graphs.py:88) | 1 samples | 0.09% of all thread observations</title><rect x="52.989" y="220" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:227) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="260" width="2.417" height="19" fill="hsl(11,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="240" width="2.417" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="220" width="2.417" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="200" width="2.417" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="180" width="2.417" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.6:5) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="160" width="2.417" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="140" width="2.417" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="120" width="2.417" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/attention/backends/flash_attn.py:554) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="100" width="2.417" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="80" width="2.417" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 2 samples | 0.18% of all thread observations</title><rect x="54.348" y="60" width="2.417" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:240) | 2 samples | 0.18% of all thread observations</title><rect x="57.065" y="260" width="2.417" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="57.065" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>replay (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/graphs.py:88) | 1 samples | 0.09% of all thread observations</title><rect x="57.065" y="220" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="58.424" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>replay (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/graphs.py:88) | 1 samples | 0.09% of all thread observations</title><rect x="58.424" y="220" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:247) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="260" width="1.059" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.10:5) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="160" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>maybe_save_kv_layer_to_connector (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:431) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="100" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="80" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="59.783" y="60" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:255) | 1 samples | 0.09% of all thread observations</title><rect x="61.141" y="260" width="1.059" height="19" fill="hsl(12,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:269) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="260" width="1.059" height="19" fill="hsl(17,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.18:5) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="160" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/attention/backends/flash_attn.py:554) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="100" width="1.059" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="80" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="62.500" y="60" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:275) | 1 samples | 0.09% of all thread observations</title><rect x="63.859" y="260" width="1.059" height="19" fill="hsl(14,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="63.859" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:276) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="260" width="1.059" height="19" fill="hsl(15,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.20:5) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="160" width="1.059" height="19" fill="hsl(42,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/attention/backends/flash_attn.py:556) | 1 samples | 0.09% of all thread observations</title><rect x="65.217" y="100" width="1.059" height="19" fill="hsl(15,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:283) | 1 samples | 0.09% of all thread observations</title><rect x="66.576" y="260" width="1.059" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:119) | 1 samples | 0.09% of all thread observations</title><rect x="66.576" y="240" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_piecewise_backend.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="66.576" y="220" width="1.059" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>compiled_graph (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/compiler_interface.py:518) | 1 samples | 0.09% of all thread observations</title><rect x="66.576" y="200" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_inductor/output_code.py:460) | 1 samples | 0.09% of all thread observations</title><rect x="66.576" y="180" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>call (/HDD/users/fengangran/.cache/vllm/torch_compile_cache/c4ab7c7ceb/rank_0_0/inductor_cache/e2/ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts.py:483) | 1 samples | 0.09% of all thread observations</title><rect x="66.576" y="160" width="1.059" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:289) | 1 samples | 0.09% of all thread observations</title><rect x="67.935" y="260" width="1.059" height="19" fill="hsl(19,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="67.935" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>replay (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/graphs.py:88) | 1 samples | 0.09% of all thread observations</title><rect x="67.935" y="220" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:297) | 2 samples | 0.18% of all thread observations</title><rect x="69.293" y="260" width="2.417" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 2 samples | 0.18% of all thread observations</title><rect x="69.293" y="240" width="2.417" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 2 samples | 0.18% of all thread observations</title><rect x="69.293" y="220" width="2.417" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 2 samples | 0.18% of all thread observations</title><rect x="69.293" y="200" width="2.417" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 2 samples | 0.18% of all thread observations</title><rect x="69.293" y="180" width="2.417" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.26:5) | 2 samples | 0.18% of all thread observations</title><rect x="69.293" y="160" width="2.417" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1156) | 1 samples | 0.09% of all thread observations</title><rect x="69.293" y="140" width="1.059" height="19" fill="hsl(44,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="69.293" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/attention/backends/flash_attn.py:554) | 1 samples | 0.09% of all thread observations</title><rect x="69.293" y="100" width="1.059" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 1 samples | 0.09% of all thread observations</title><rect x="69.293" y="80" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="69.293" y="60" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="70.652" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="70.652" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>maybe_save_kv_layer_to_connector (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:431) | 1 samples | 0.09% of all thread observations</title><rect x="70.652" y="100" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:303) | 2 samples | 0.18% of all thread observations</title><rect x="72.011" y="260" width="2.417" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:121) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="240" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.26:5) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="160" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>maybe_save_kv_layer_to_connector (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:431) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="100" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="80" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="72.011" y="60" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="73.370" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>replay (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/graphs.py:88) | 1 samples | 0.09% of all thread observations</title><rect x="73.370" y="220" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:310) | 1 samples | 0.09% of all thread observations</title><rect x="74.728" y="260" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="74.728" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:317) | 2 samples | 0.18% of all thread observations</title><rect x="76.087" y="260" width="2.417" height="19" fill="hsl(11,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="76.087" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="76.087" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="76.087" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="76.087" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.30:5) | 1 samples | 0.09% of all thread observations</title><rect x="76.087" y="160" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="76.087" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="77.446" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>replay (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/graphs.py:88) | 1 samples | 0.09% of all thread observations</title><rect x="77.446" y="220" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:318) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="260" width="1.059" height="19" fill="hsl(12,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:119) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="240" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_piecewise_backend.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="220" width="1.059" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>compiled_graph (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/compiler_interface.py:518) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="200" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_inductor/output_code.py:460) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="180" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>call (/HDD/users/fengangran/.cache/vllm/torch_compile_cache/c4ab7c7ceb/rank_0_0/inductor_cache/e2/ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts.py:503) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="160" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_inductor/runtime/triton_heuristics.py:956) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="140" width="1.059" height="19" fill="hsl(26,85%,70%)"/>
+</g>
+<g><title>launcher (&lt;string&gt;:5) | 1 samples | 0.09% of all thread observations</title><rect x="78.804" y="120" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:338) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="260" width="1.059" height="19" fill="hsl(14,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.36:5) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="160" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>maybe_save_kv_layer_to_connector (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:431) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="100" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="80" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="80.163" y="60" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:345) | 1 samples | 0.09% of all thread observations</title><rect x="81.522" y="260" width="1.059" height="19" fill="hsl(12,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="81.522" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_piecewise_backend.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="81.522" y="220" width="1.059" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>compiled_graph (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/compiler_interface.py:518) | 1 samples | 0.09% of all thread observations</title><rect x="81.522" y="200" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_inductor/output_code.py:460) | 1 samples | 0.09% of all thread observations</title><rect x="81.522" y="180" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>call (/HDD/users/fengangran/.cache/vllm/torch_compile_cache/c4ab7c7ceb/rank_0_0/inductor_cache/e2/ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts.py:516) | 1 samples | 0.09% of all thread observations</title><rect x="81.522" y="160" width="1.059" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_inductor/runtime/triton_heuristics.py:956) | 1 samples | 0.09% of all thread observations</title><rect x="81.522" y="140" width="1.059" height="19" fill="hsl(26,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:352) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="260" width="1.059" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.40:5) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="160" width="1.059" height="19" fill="hsl(44,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>maybe_save_kv_layer_to_connector (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:431) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="100" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="80" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="82.880" y="60" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:359) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="260" width="1.059" height="19" fill="hsl(17,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="240" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="220" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="200" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="180" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.42:5) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="160" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="140" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>unified_attention_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/attention/layer.py:508) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="120" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/attention/backends/flash_attn.py:554) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="100" width="1.059" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>flash_attn_varlen_func (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/vllm_flash_attn/flash_attn_interface.py:254) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="80" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158) | 1 samples | 0.09% of all thread observations</title><rect x="84.239" y="60" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:374) | 1 samples | 0.09% of all thread observations</title><rect x="85.598" y="260" width="1.059" height="19" fill="hsl(14,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:119) | 1 samples | 0.09% of all thread observations</title><rect x="85.598" y="240" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_piecewise_backend.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="85.598" y="220" width="1.059" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>compiled_graph (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/compiler_interface.py:518) | 1 samples | 0.09% of all thread observations</title><rect x="85.598" y="200" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_inductor/output_code.py:460) | 1 samples | 0.09% of all thread observations</title><rect x="85.598" y="180" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>call (/HDD/users/fengangran/.cache/vllm/torch_compile_cache/c4ab7c7ceb/rank_0_0/inductor_cache/e2/ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts.py:503) | 1 samples | 0.09% of all thread observations</title><rect x="85.598" y="160" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>forward (&lt;eval_with_key&gt;.58:380) | 1 samples | 0.09% of all thread observations</title><rect x="86.957" y="260" width="1.059" height="19" fill="hsl(11,85%,70%)"/>
+</g>
+<g><title>call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830) | 1 samples | 0.09% of all thread observations</title><rect x="86.957" y="240" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1646) | 2 samples | 0.18% of all thread observations</title><rect x="91.033" y="520" width="2.417" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1733) | 837 samples | 75.82% of all thread observations</title><rect x="93.750" y="520" width="1136.928" height="19" fill="hsl(6,85%,70%)"/>
+<text x="95.750" y="533">execute_model (vllm/v1/worker/gpu_model_runner.py:1733)</text>
+</g>
+<g><title>execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1760) | 1 samples | 0.09% of all thread observations</title><rect x="1230.978" y="520" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>schedule (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:587) | 1 samples | 0.09% of all thread observations</title><rect x="1232.337" y="660" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>_make_cached_request_data (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:641) | 1 samples | 0.09% of all thread observations</title><rect x="1232.337" y="640" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>schedule (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:592) | 1 samples | 0.09% of all thread observations</title><rect x="1233.696" y="660" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_make_cached_request_data (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:666) | 1 samples | 0.09% of all thread observations</title><rect x="1233.696" y="640" width="1.059" height="19" fill="hsl(11,85%,70%)"/>
+</g>
+<g><title>step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:291) | 11 samples | 1.00% of all thread observations</title><rect x="1235.054" y="680" width="14.646" height="19" fill="hsl(45,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:770) | 1 samples | 0.09% of all thread observations</title><rect x="1235.054" y="660" width="1.059" height="19" fill="hsl(8,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:812) | 1 samples | 0.09% of all thread observations</title><rect x="1236.413" y="660" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>take_events (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/request.py:205) | 1 samples | 0.09% of all thread observations</title><rect x="1236.413" y="640" width="1.059" height="19" fill="hsl(16,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:816) | 3 samples | 0.27% of all thread observations</title><rect x="1237.772" y="660" width="3.776" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>_update_request_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:941) | 1 samples | 0.09% of all thread observations</title><rect x="1237.772" y="640" width="1.059" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>check_stop (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/utils.py:26) | 1 samples | 0.09% of all thread observations</title><rect x="1237.772" y="620" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:827) | 1 samples | 0.09% of all thread observations</title><rect x="1241.848" y="660" width="1.059" height="19" fill="hsl(11,85%,70%)"/>
+</g>
+<g><title>take_events (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/request.py:205) | 1 samples | 0.09% of all thread observations</title><rect x="1241.848" y="640" width="1.059" height="19" fill="hsl(16,85%,70%)"/>
+</g>
+<g><title>check_stop (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/utils.py:35) | 1 samples | 0.09% of all thread observations</title><rect x="1241.848" y="620" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:835) | 1 samples | 0.09% of all thread observations</title><rect x="1243.207" y="660" width="1.059" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>_update_request_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:941) | 1 samples | 0.09% of all thread observations</title><rect x="1243.207" y="640" width="1.059" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:877) | 1 samples | 0.09% of all thread observations</title><rect x="1244.565" y="660" width="1.059" height="19" fill="hsl(16,85%,70%)"/>
+</g>
+<g><title>_update_request_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:941) | 1 samples | 0.09% of all thread observations</title><rect x="1244.565" y="640" width="1.059" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:903) | 1 samples | 0.09% of all thread observations</title><rect x="1245.924" y="660" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>_update_request_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:941) | 1 samples | 0.09% of all thread observations</title><rect x="1245.924" y="640" width="1.059" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>check_stop (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/utils.py:35) | 1 samples | 0.09% of all thread observations</title><rect x="1245.924" y="620" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:923) | 2 samples | 0.18% of all thread observations</title><rect x="1247.283" y="660" width="2.417" height="19" fill="hsl(8,85%,70%)"/>
+</g>
+<g><title>make_stats (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:1060) | 2 samples | 0.18% of all thread observations</title><rect x="1247.283" y="640" width="2.417" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>__enter__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/autograd/grad_mode.py:270) | 1 samples | 0.09% of all thread observations</title><rect x="1250.000" y="840" width="1.059" height="19" fill="hsl(33,85%,70%)"/>
+</g>
+<g><title>__init__ (&lt;string&gt;:3) | 1 samples | 0.09% of all thread observations</title><rect x="1251.359" y="840" width="1.059" height="19" fill="hsl(47,85%,70%)"/>
+</g>
+<g><title>thread (3331556): Thread-2 (process_input_sockets) | 1 samples | 0.09% of all thread observations</title><rect x="1252.717" y="860" width="1.059" height="19" fill="hsl(14,85%,70%)"/>
+</g>
+<g><title>_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1032) | 1 samples | 0.09% of all thread observations</title><rect x="1252.717" y="840" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>_bootstrap_inner (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1075) | 1 samples | 0.09% of all thread observations</title><rect x="1252.717" y="820" width="1.059" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1012) | 1 samples | 0.09% of all thread observations</title><rect x="1252.717" y="800" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>process_input_sockets (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:856) | 1 samples | 0.09% of all thread observations</title><rect x="1252.717" y="780" width="1.059" height="19" fill="hsl(17,85%,70%)"/>
+</g>
+<g><title>recv_multipart (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/zmq/sugar/socket.py:813) | 1 samples | 0.09% of all thread observations</title><rect x="1252.717" y="760" width="1.059" height="19" fill="hsl(37,85%,70%)"/>
+</g>
+<g><title>thread (3331557): Thread-3 (process_output_sockets) | 1 samples | 0.09% of all thread observations</title><rect x="1254.076" y="860" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1032) | 1 samples | 0.09% of all thread observations</title><rect x="1254.076" y="840" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>_bootstrap_inner (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1075) | 1 samples | 0.09% of all thread observations</title><rect x="1254.076" y="820" width="1.059" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1012) | 1 samples | 0.09% of all thread observations</title><rect x="1254.076" y="800" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>process_output_sockets (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:900) | 1 samples | 0.09% of all thread observations</title><rect x="1254.076" y="780" width="1.059" height="19" fill="hsl(40,85%,70%)"/>
+</g>
+<g><title>get (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/queue.py:171) | 1 samples | 0.09% of all thread observations</title><rect x="1254.076" y="760" width="1.059" height="19" fill="hsl(37,85%,70%)"/>
+</g>
+<g><title>send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/zmq/sugar/socket.py:713) | 1 samples | 0.09% of all thread observations</title><rect x="1254.076" y="740" width="1.059" height="19" fill="hsl(45,85%,70%)"/>
+</g>
+<g><title>thread (3330038): MainThread | 163 samples | 14.76% of all thread observations</title><rect x="1255.435" y="880" width="221.167" height="19" fill="hsl(20,85%,70%)"/>
+<text x="1257.435" y="893">thread (3330038): MainThread</text>
+</g>
+<g><title>&lt;module&gt; (/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/vllm:10) | 127 samples | 11.50% of all thread observations</title><rect x="1255.435" y="860" width="172.254" height="19" fill="hsl(41,85%,70%)"/>
+<text x="1257.435" y="873">&lt;module&gt; (/HDD/users/fen</text>
+</g>
+<g><title>main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/cli/main.py:54) | 127 samples | 11.50% of all thread observations</title><rect x="1255.435" y="840" width="172.254" height="19" fill="hsl(41,85%,70%)"/>
+<text x="1257.435" y="853">main (vllm/entrypoints/c</text>
+</g>
+<g><title>cmd (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/cli/serve.py:50) | 127 samples | 11.50% of all thread observations</title><rect x="1255.435" y="820" width="172.254" height="19" fill="hsl(4,85%,70%)"/>
+<text x="1257.435" y="833">cmd (vllm/entrypoints/cl</text>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvloop/__init__.py:96) | 127 samples | 11.50% of all thread observations</title><rect x="1255.435" y="800" width="172.254" height="19" fill="hsl(15,85%,70%)"/>
+<text x="1257.435" y="813">run (uvloop/__init__.py:</text>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/asyncio/runners.py:195) | 127 samples | 11.50% of all thread observations</title><rect x="1255.435" y="780" width="172.254" height="19" fill="hsl(45,85%,70%)"/>
+<text x="1257.435" y="793">run (/HDD/users/fengangr</text>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/asyncio/runners.py:118) | 127 samples | 11.50% of all thread observations</title><rect x="1255.435" y="760" width="172.254" height="19" fill="hsl(40,85%,70%)"/>
+<text x="1257.435" y="773">run (/HDD/users/fengangr</text>
+</g>
+<g><title>_run_coro (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/anyio/_core/_tasks.py:327) | 1 samples | 0.09% of all thread observations</title><rect x="1255.435" y="740" width="1.059" height="19" fill="hsl(36,85%,70%)"/>
+</g>
+<g><title>wrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:281) | 1 samples | 0.09% of all thread observations</title><rect x="1255.435" y="720" width="1.059" height="19" fill="hsl(21,85%,70%)"/>
+</g>
+<g><title>stream_response (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:255) | 1 samples | 0.09% of all thread observations</title><rect x="1255.435" y="700" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>output_handler (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py:407) | 3 samples | 0.27% of all thread observations</title><rect x="1256.793" y="740" width="3.776" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>process_outputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/output_processor.py:407) | 1 samples | 0.09% of all thread observations</title><rect x="1256.793" y="720" width="1.059" height="19" fill="hsl(25,85%,70%)"/>
+</g>
+<g><title>update (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/detokenizer.py:118) | 1 samples | 0.09% of all thread observations</title><rect x="1256.793" y="700" width="1.059" height="19" fill="hsl(45,85%,70%)"/>
+</g>
+<g><title>_protected_step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/detokenizer.py:248) | 1 samples | 0.09% of all thread observations</title><rect x="1256.793" y="680" width="1.059" height="19" fill="hsl(2,85%,70%)"/>
+</g>
+<g><title>process_outputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/output_processor.py:419) | 1 samples | 0.09% of all thread observations</title><rect x="1258.152" y="720" width="1.059" height="19" fill="hsl(28,85%,70%)"/>
+</g>
+<g><title>make_request_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/output_processor.py:197) | 1 samples | 0.09% of all thread observations</title><rect x="1258.152" y="700" width="1.059" height="19" fill="hsl(3,85%,70%)"/>
+</g>
+<g><title>_new_request_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/output_processor.py:224) | 1 samples | 0.09% of all thread observations</title><rect x="1258.152" y="680" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>process_outputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/output_processor.py:424) | 1 samples | 0.09% of all thread observations</title><rect x="1259.511" y="720" width="1.059" height="19" fill="hsl(24,85%,70%)"/>
+</g>
+<g><title>make_request_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/output_processor.py:197) | 1 samples | 0.09% of all thread observations</title><rect x="1259.511" y="700" width="1.059" height="19" fill="hsl(3,85%,70%)"/>
+</g>
+<g><title>decode_next (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/detokenizer.py:231) | 1 samples | 0.09% of all thread observations</title><rect x="1259.511" y="680" width="1.059" height="19" fill="hsl(24,85%,70%)"/>
+</g>
+<g><title>_protected_step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/detokenizer.py:235) | 1 samples | 0.09% of all thread observations</title><rect x="1259.511" y="660" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>output_handler (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py:424) | 1 samples | 0.09% of all thread observations</title><rect x="1260.870" y="740" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>record (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/metrics/loggers.py:682) | 1 samples | 0.09% of all thread observations</title><rect x="1260.870" y="720" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>record (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/metrics/loggers.py:507) | 1 samples | 0.09% of all thread observations</title><rect x="1260.870" y="700" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>set (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/metrics.py:464) | 1 samples | 0.09% of all thread observations</title><rect x="1260.870" y="680" width="1.059" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>run_asgi (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py:420) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="740" width="2.417" height="19" fill="hsl(47,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py:63) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="720" width="2.417" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/applications.py:1224) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="700" width="2.417" height="19" fill="hsl(38,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/applications.py:96) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="680" width="2.417" height="19" fill="hsl(44,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/errors.py:164) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="660" width="2.417" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py:151) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="640" width="2.417" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/_body_limit.py:80) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="620" width="2.417" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/cors.py:91) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="600" width="2.417" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>simple_response (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/cors.py:149) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="580" width="2.417" height="19" fill="hsl(24,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/middleware.py:178) | 2 samples | 0.18% of all thread observations</title><rect x="1262.228" y="560" width="2.417" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/exceptions.py:63) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="540" width="1.059" height="19" fill="hsl(30,85%,70%)"/>
+</g>
+<g><title>wrapped_app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/_exception_handler.py:42) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="520" width="1.059" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:18) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="500" width="1.059" height="19" fill="hsl(26,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/routing.py:683) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="480" width="1.059" height="19" fill="hsl(15,85%,70%)"/>
+</g>
+<g><title>app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:2929) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="460" width="1.059" height="19" fill="hsl(29,85%,70%)"/>
+</g>
+<g><title>handle (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:1916) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="440" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>handle (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:3015) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="420" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_handle_selected (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:1945) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="400" width="1.059" height="19" fill="hsl(12,85%,70%)"/>
+</g>
+<g><title>handle (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:1373) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="380" width="1.059" height="19" fill="hsl(32,85%,70%)"/>
+</g>
+<g><title>app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:175) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="360" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>wrapped_app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/_exception_handler.py:42) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="340" width="1.059" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:161) | 1 samples | 0.09% of all thread observations</title><rect x="1262.228" y="320" width="1.059" height="19" fill="hsl(15,85%,70%)"/>
+</g>
+<g><title>_get_handler (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/middleware.py:245) | 1 samples | 0.09% of all thread observations</title><rect x="1263.587" y="540" width="1.059" height="19" fill="hsl(28,85%,70%)"/>
+</g>
+<g><title>get_route_name (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/routing.py:109) | 1 samples | 0.09% of all thread observations</title><rect x="1263.587" y="520" width="1.059" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>_get_route_name (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/routing.py:54) | 1 samples | 0.09% of all thread observations</title><rect x="1263.587" y="500" width="1.059" height="19" fill="hsl(37,85%,70%)"/>
+</g>
+<g><title>_effective_routes (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/routing.py:24) | 1 samples | 0.09% of all thread observations</title><rect x="1263.587" y="480" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py:151) | 1 samples | 0.09% of all thread observations</title><rect x="1427.989" y="860" width="1.059" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/_body_limit.py:80) | 1 samples | 0.09% of all thread observations</title><rect x="1427.989" y="840" width="1.059" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/cors.py:91) | 1 samples | 0.09% of all thread observations</title><rect x="1427.989" y="820" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>simple_response (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/cors.py:149) | 1 samples | 0.09% of all thread observations</title><rect x="1427.989" y="800" width="1.059" height="19" fill="hsl(24,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/middleware.py:209) | 1 samples | 0.09% of all thread observations</title><rect x="1427.989" y="780" width="1.059" height="19" fill="hsl(8,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/applications.py:96) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="860" width="1.059" height="19" fill="hsl(44,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/errors.py:164) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="840" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py:151) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="820" width="1.059" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/_body_limit.py:80) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="800" width="1.059" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/cors.py:91) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="780" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>simple_response (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/cors.py:149) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="760" width="1.059" height="19" fill="hsl(24,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/middleware.py:224) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="740" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>instrumentation (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/metrics.py:779) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="720" width="1.059" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>init_headers (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:66) | 1 samples | 0.09% of all thread observations</title><rect x="1429.348" y="700" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_run_coro (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/anyio/_core/_tasks.py:327) | 2 samples | 0.18% of all thread observations</title><rect x="1430.707" y="860" width="2.417" height="19" fill="hsl(36,85%,70%)"/>
+</g>
+<g><title>wrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:281) | 2 samples | 0.18% of all thread observations</title><rect x="1430.707" y="840" width="2.417" height="19" fill="hsl(21,85%,70%)"/>
+</g>
+<g><title>stream_response (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:258) | 2 samples | 0.18% of all thread observations</title><rect x="1430.707" y="820" width="2.417" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>completion_stream_generator (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/openai/serving_completion.py:416) | 1 samples | 0.09% of all thread observations</title><rect x="1430.707" y="800" width="1.059" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>completion_stream_generator (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/openai/serving_completion.py:425) | 1 samples | 0.09% of all thread observations</title><rect x="1432.065" y="800" width="1.059" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>_send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/errors.py:161) | 6 samples | 0.54% of all thread observations</title><rect x="1433.424" y="860" width="7.852" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py:542) | 5 samples | 0.45% of all thread observations</title><rect x="1433.424" y="840" width="6.493" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:161) | 1 samples | 0.09% of all thread observations</title><rect x="1441.576" y="860" width="1.059" height="19" fill="hsl(15,85%,70%)"/>
+</g>
+<g><title>app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:762) | 1 samples | 0.09% of all thread observations</title><rect x="1441.576" y="840" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>solve_dependencies (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/dependencies/utils.py:800) | 1 samples | 0.09% of all thread observations</title><rect x="1441.576" y="820" width="1.059" height="19" fill="hsl(44,85%,70%)"/>
+</g>
+<g><title>request_body_to_args (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/dependencies/utils.py:1239) | 1 samples | 0.09% of all thread observations</title><rect x="1441.576" y="800" width="1.059" height="19" fill="hsl(8,85%,70%)"/>
+</g>
+<g><title>_validate_value_with_model_field (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/dependencies/utils.py:841) | 1 samples | 0.09% of all thread observations</title><rect x="1441.576" y="780" width="1.059" height="19" fill="hsl(5,85%,70%)"/>
+</g>
+<g><title>validate (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/_compat/v2.py:182) | 1 samples | 0.09% of all thread observations</title><rect x="1441.576" y="760" width="1.059" height="19" fill="hsl(45,85%,70%)"/>
+</g>
+<g><title>validate_python (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/pydantic/type_adapter.py:410) | 1 samples | 0.09% of all thread observations</title><rect x="1441.576" y="740" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>completion_stream_generator (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/openai/serving_completion.py:340) | 3 samples | 0.27% of all thread observations</title><rect x="1442.935" y="860" width="3.776" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>model_dump_json (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/pydantic/main.py:604) | 3 samples | 0.27% of all thread observations</title><rect x="1442.935" y="840" width="3.776" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>completion_stream_generator (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/openai/serving_completion.py:444) | 4 samples | 0.36% of all thread observations</title><rect x="1447.011" y="860" width="5.135" height="19" fill="hsl(40,85%,70%)"/>
+</g>
+<g><title>model_dump_json (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/pydantic/main.py:587) | 3 samples | 0.27% of all thread observations</title><rect x="1447.011" y="840" width="3.776" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>model_dump_json (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/pydantic/main.py:604) | 1 samples | 0.09% of all thread observations</title><rect x="1451.087" y="840" width="1.059" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>get (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/output_processor.py:53) | 1 samples | 0.09% of all thread observations</title><rect x="1452.446" y="860" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>sender (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/_exception_handler.py:34) | 1 samples | 0.09% of all thread observations</title><rect x="1452.446" y="840" width="1.059" height="19" fill="hsl(17,85%,70%)"/>
+</g>
+<g><title>handle (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:3015) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="860" width="1.059" height="19" fill="hsl(27,85%,70%)"/>
+</g>
+<g><title>_handle_selected (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:1945) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="840" width="1.059" height="19" fill="hsl(12,85%,70%)"/>
+</g>
+<g><title>handle (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:1373) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="820" width="1.059" height="19" fill="hsl(32,85%,70%)"/>
+</g>
+<g><title>app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:175) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="800" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>wrapped_app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/_exception_handler.py:42) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="780" width="1.059" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>app (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/routing.py:162) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="760" width="1.059" height="19" fill="hsl(16,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:278) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="740" width="1.059" height="19" fill="hsl(41,85%,70%)"/>
+</g>
+<g><title>__aenter__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/contextlib.py:210) | 1 samples | 0.09% of all thread observations</title><rect x="1453.804" y="720" width="1.059" height="19" fill="hsl(17,85%,70%)"/>
+</g>
+<g><title>merge_async_iterators (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/utils/__init__.py:773) | 4 samples | 0.36% of all thread observations</title><rect x="1455.163" y="860" width="5.135" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>output_handler (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py:389) | 1 samples | 0.09% of all thread observations</title><rect x="1460.598" y="860" width="1.059" height="19" fill="hsl(32,85%,70%)"/>
+</g>
+<g><title>record (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/metrics/loggers.py:682) | 1 samples | 0.09% of all thread observations</title><rect x="1460.598" y="840" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>record (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/metrics/loggers.py:541) | 1 samples | 0.09% of all thread observations</title><rect x="1460.598" y="820" width="1.059" height="19" fill="hsl(25,85%,70%)"/>
+</g>
+<g><title>observe (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/metrics.py:680) | 1 samples | 0.09% of all thread observations</title><rect x="1460.598" y="800" width="1.059" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>inc (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/values.py:28) | 1 samples | 0.09% of all thread observations</title><rect x="1460.598" y="780" width="1.059" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/cors.py:153) | 2 samples | 0.18% of all thread observations</title><rect x="1461.957" y="860" width="2.417" height="19" fill="hsl(21,85%,70%)"/>
+</g>
+<g><title>_send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/errors.py:161) | 2 samples | 0.18% of all thread observations</title><rect x="1461.957" y="840" width="2.417" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py:559) | 3 samples | 0.27% of all thread observations</title><rect x="1464.674" y="860" width="3.776" height="19" fill="hsl(14,85%,70%)"/>
+</g>
+<g><title>sender (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/_exception_handler.py:39) | 3 samples | 0.27% of all thread observations</title><rect x="1468.750" y="860" width="3.776" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>send_wrapper (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/middleware.py:169) | 1 samples | 0.09% of all thread observations</title><rect x="1468.750" y="840" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>send_wrapper (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/middleware.py:175) | 2 samples | 0.18% of all thread observations</title><rect x="1470.109" y="840" width="2.417" height="19" fill="hsl(28,85%,70%)"/>
+</g>
+<g><title>stream_response (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:255) | 1 samples | 0.09% of all thread observations</title><rect x="1472.826" y="860" width="1.059" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>sender (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/_exception_handler.py:39) | 1 samples | 0.09% of all thread observations</title><rect x="1472.826" y="840" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>wrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:281) | 1 samples | 0.09% of all thread observations</title><rect x="1474.185" y="860" width="1.059" height="19" fill="hsl(21,85%,70%)"/>
+</g>
+<g><title>stream_response (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/responses.py:258) | 1 samples | 0.09% of all thread observations</title><rect x="1474.185" y="840" width="1.059" height="19" fill="hsl(9,85%,70%)"/>
+</g>
+<g><title>completion_stream_generator (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/openai/serving_completion.py:340) | 1 samples | 0.09% of all thread observations</title><rect x="1474.185" y="820" width="1.059" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>model_dump_json (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/pydantic/main.py:587) | 1 samples | 0.09% of all thread observations</title><rect x="1474.185" y="800" width="1.059" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>wrapper (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/utils.py:114) | 1 samples | 0.09% of all thread observations</title><rect x="1475.543" y="860" width="1.059" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>create_completion (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py:724) | 1 samples | 0.09% of all thread observations</title><rect x="1475.543" y="840" width="1.059" height="19" fill="hsl(4,85%,70%)"/>
+</g>
+<g><title>thread (3331833): ThreadPoolExecutor-5_0 | 13 samples | 1.18% of all thread observations</title><rect x="1476.902" y="880" width="17.363" height="19" fill="hsl(29,85%,70%)"/>
+<text x="1478.902" y="893">t</text>
+</g>
+<g><title>_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1032) | 13 samples | 1.18% of all thread observations</title><rect x="1476.902" y="860" width="17.363" height="19" fill="hsl(0,85%,70%)"/>
+<text x="1478.902" y="873">_</text>
+</g>
+<g><title>_bootstrap_inner (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1075) | 13 samples | 1.18% of all thread observations</title><rect x="1476.902" y="840" width="17.363" height="19" fill="hsl(18,85%,70%)"/>
+<text x="1478.902" y="853">_</text>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1012) | 13 samples | 1.18% of all thread observations</title><rect x="1476.902" y="820" width="17.363" height="19" fill="hsl(22,85%,70%)"/>
+<text x="1478.902" y="833">r</text>
+</g>
+<g><title>_worker (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/concurrent/futures/thread.py:90) | 10 samples | 0.91% of all thread observations</title><rect x="1476.902" y="800" width="13.287" height="19" fill="hsl(32,85%,70%)"/>
+</g>
+<g><title>_worker (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/concurrent/futures/thread.py:93) | 3 samples | 0.27% of all thread observations</title><rect x="1490.489" y="800" width="3.776" height="19" fill="hsl(35,85%,70%)"/>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/concurrent/futures/thread.py:59) | 3 samples | 0.27% of all thread observations</title><rect x="1490.489" y="780" width="3.776" height="19" fill="hsl(1,85%,70%)"/>
+</g>
+<g><title>&lt;lambda&gt; (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/utils/__init__.py:617) | 2 samples | 0.18% of all thread observations</title><rect x="1490.489" y="760" width="2.417" height="19" fill="hsl(10,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:2910) | 2 samples | 0.18% of all thread observations</title><rect x="1490.489" y="740" width="2.417" height="19" fill="hsl(25,85%,70%)"/>
+</g>
+<g><title>_call_one (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:3020) | 2 samples | 0.18% of all thread observations</title><rect x="1490.489" y="720" width="2.417" height="19" fill="hsl(6,85%,70%)"/>
+</g>
+<g><title>encode_plus (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:3095) | 2 samples | 0.18% of all thread observations</title><rect x="1490.489" y="700" width="2.417" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>_encode_plus (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py:627) | 2 samples | 0.18% of all thread observations</title><rect x="1490.489" y="680" width="2.417" height="19" fill="hsl(39,85%,70%)"/>
+</g>
+<g><title>_batch_encode_plus (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py:553) | 2 samples | 0.18% of all thread observations</title><rect x="1490.489" y="660" width="2.417" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:2910) | 1 samples | 0.09% of all thread observations</title><rect x="1493.207" y="760" width="1.059" height="19" fill="hsl(25,85%,70%)"/>
+</g>
+<g><title>_call_one (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:2998) | 1 samples | 0.09% of all thread observations</title><rect x="1493.207" y="740" width="1.059" height="19" fill="hsl(29,85%,70%)"/>
+</g>
+<g><title>batch_encode_plus (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:3199) | 1 samples | 0.09% of all thread observations</title><rect x="1493.207" y="720" width="1.059" height="19" fill="hsl(13,85%,70%)"/>
+</g>
+<g><title>_batch_encode_plus (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py:553) | 1 samples | 0.09% of all thread observations</title><rect x="1493.207" y="700" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>thread (3332366): AnyIO worker thread | 4 samples | 0.36% of all thread observations</title><rect x="1494.565" y="880" width="5.135" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1032) | 4 samples | 0.36% of all thread observations</title><rect x="1494.565" y="860" width="5.135" height="19" fill="hsl(0,85%,70%)"/>
+</g>
+<g><title>_bootstrap_inner (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1075) | 4 samples | 0.36% of all thread observations</title><rect x="1494.565" y="840" width="5.135" height="19" fill="hsl(18,85%,70%)"/>
+</g>
+<g><title>run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/anyio/_backends/_asyncio.py:1124) | 4 samples | 0.36% of all thread observations</title><rect x="1494.565" y="820" width="5.135" height="19" fill="hsl(17,85%,70%)"/>
+</g>
+<g><title>_run_sync_endpoint (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/fastapi/telemetry/_api.py:244) | 4 samples | 0.36% of all thread observations</title><rect x="1494.565" y="800" width="5.135" height="19" fill="hsl(43,85%,70%)"/>
+</g>
+<g><title>metrics (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/instrumentation.py:301) | 4 samples | 0.36% of all thread observations</title><rect x="1494.565" y="780" width="5.135" height="19" fill="hsl(38,85%,70%)"/>
+</g>
+<g><title>generate_latest (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/exposition.py:317) | 2 samples | 0.18% of all thread observations</title><rect x="1494.565" y="760" width="2.417" height="19" fill="hsl(20,85%,70%)"/>
+</g>
+<g><title>collect (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/registry.py:107) | 2 samples | 0.18% of all thread observations</title><rect x="1494.565" y="740" width="2.417" height="19" fill="hsl(7,85%,70%)"/>
+</g>
+<g><title>collect (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/metrics.py:91) | 1 samples | 0.09% of all thread observations</title><rect x="1494.565" y="720" width="1.059" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>floatToGoString (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/utils.py:24) | 1 samples | 0.09% of all thread observations</title><rect x="1494.565" y="700" width="1.059" height="19" fill="hsl(45,85%,70%)"/>
+</g>
+<g><title>collect (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/process_collector.py:92) | 1 samples | 0.09% of all thread observations</title><rect x="1495.924" y="720" width="1.059" height="19" fill="hsl(38,85%,70%)"/>
+</g>
+<g><title>generate_latest (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/exposition.py:337) | 1 samples | 0.09% of all thread observations</title><rect x="1497.283" y="760" width="1.059" height="19" fill="hsl(22,85%,70%)"/>
+</g>
+<g><title>collect (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/registry.py:107) | 1 samples | 0.09% of all thread observations</title><rect x="1497.283" y="740" width="1.059" height="19" fill="hsl(7,85%,70%)"/>
+</g>
+<g><title>collect (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/metrics.py:91) | 1 samples | 0.09% of all thread observations</title><rect x="1497.283" y="720" width="1.059" height="19" fill="hsl(23,85%,70%)"/>
+</g>
+<g><title>add_sample (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/metrics_core.py:39) | 1 samples | 0.09% of all thread observations</title><rect x="1497.283" y="700" width="1.059" height="19" fill="hsl(21,85%,70%)"/>
+</g>
+<g><title>_child_samples (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/metrics.py:365) | 1 samples | 0.09% of all thread observations</title><rect x="1497.283" y="680" width="1.059" height="19" fill="hsl(28,85%,70%)"/>
+</g>
+<g><title>generate_latest (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/exposition.py:348) | 1 samples | 0.09% of all thread observations</title><rect x="1498.641" y="760" width="1.059" height="19" fill="hsl(24,85%,70%)"/>
+</g>
+<g><title>sample_line (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/exposition.py:299) | 1 samples | 0.09% of all thread observations</title><rect x="1498.641" y="740" width="1.059" height="19" fill="hsl(31,85%,70%)"/>
+</g>
+<g><title>floatToGoString (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/utils.py:25) | 1 samples | 0.09% of all thread observations</title><rect x="1498.641" y="720" width="1.059" height="19" fill="hsl(46,85%,70%)"/>
+</g>
+<g><title>_is_valid_legacy_labelname (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_client/validation.py:98) | 1 samples | 0.09% of all thread observations</title><rect x="1498.641" y="700" width="1.059" height="19" fill="hsl(26,85%,70%)"/>
+</g>
+</svg>

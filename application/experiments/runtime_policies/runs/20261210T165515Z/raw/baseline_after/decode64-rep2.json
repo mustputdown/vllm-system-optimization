@@ -1,0 +1,1181 @@
+{
+  "completed": 64,
+  "duration_s": 9.640713157132268,
+  "output_token_throughput": 2549.1890070205545,
+  "max_admission_lag_s": 0.00866108201444149,
+  "summaries": {
+    "all": {
+      "count": 64,
+      "p50_ttft_ms": 894.5653506089002,
+      "p50_tpot_ms": 22.648227473419382,
+      "p50_e2e_ms": 9569.065503543243,
+      "p95_ttft_ms": 1555.802165926434,
+      "p95_tpot_ms": 24.133012148760763,
+      "p95_e2e_ms": 9629.987627454102,
+      "p99_ttft_ms": 1555.887604728341,
+      "p99_tpot_ms": 24.28722909628596,
+      "p99_e2e_ms": 9630.077140708454
+    },
+    "decode": {
+      "count": 64,
+      "p50_ttft_ms": 894.5653506089002,
+      "p50_tpot_ms": 22.648227473419382,
+      "p50_e2e_ms": 9569.065503543243,
+      "p95_ttft_ms": 1555.802165926434,
+      "p95_tpot_ms": 24.133012148760763,
+      "p95_e2e_ms": 9629.987627454102,
+      "p99_ttft_ms": 1555.887604728341,
+      "p99_tpot_ms": 24.28722909628596,
+      "p99_e2e_ms": 9630.077140708454
+    }
+  },
+  "requests": [
+    {
+      "id": "decode-0",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.000553579069674015,
+      "admission_lag_s": 0.000553579069674015,
+      "ttft_ms": 74.05626028776169,
+      "tpot_ms": 24.5487835980446,
+      "e2e_ms": 9476.240378338844,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-1",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.001168323215097189,
+      "admission_lag_s": 0.001168323215097189,
+      "ttft_ms": 256.790388841182,
+      "tpot_ms": 24.129976133035385,
+      "e2e_ms": 9498.571247793734,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-2",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0014112493954598904,
+      "admission_lag_s": 0.0014112493954598904,
+      "ttft_ms": 256.6119027324021,
+      "tpot_ms": 24.131052623996535,
+      "e2e_ms": 9498.805057723075,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-3",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0018245293758809566,
+      "admission_lag_s": 0.0018245293758809566,
+      "ttft_ms": 256.3365139067173,
+      "tpot_ms": 24.13193943518805,
+      "e2e_ms": 9498.86931758374,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-4",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.002016519196331501,
+      "admission_lag_s": 0.002016519196331501,
+      "ttft_ms": 256.1940927989781,
+      "tpot_ms": 24.132600298525848,
+      "e2e_ms": 9498.980007134378,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-5",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0021419040858745575,
+      "admission_lag_s": 0.0021419040858745575,
+      "ttft_ms": 256.15045288577676,
+      "tpot_ms": 24.133084828213985,
+      "e2e_ms": 9499.121942091733,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-6",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0022442941553890705,
+      "admission_lag_s": 0.0022442941553890705,
+      "ttft_ms": 256.1264578253031,
+      "tpot_ms": 24.133442227507384,
+      "e2e_ms": 9499.234830960631,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-7",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.002345824148505926,
+      "admission_lag_s": 0.002345824148505926,
+      "ttft_ms": 256.09235325828195,
+      "tpot_ms": 24.133617722237236,
+      "e2e_ms": 9499.267940875143,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n",
+      "text_sha256": "9eb99a5a9c79493aa0247b41ec39ce18b2d694760eeba904feeda22b331ed291"
+    },
+    {
+      "id": "decode-8",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.002448117360472679,
+      "admission_lag_s": 0.002448117360472679,
+      "ttft_ms": 437.75963364169,
+      "tpot_ms": 23.70944626473727,
+      "e2e_ms": 9518.477553036064,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-9",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.002550725359469652,
+      "admission_lag_s": 0.002550725359469652,
+      "ttft_ms": 437.7410658635199,
+      "tpot_ms": 23.71019272099665,
+      "e2e_ms": 9518.744878005236,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-10",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.002656612079590559,
+      "admission_lag_s": 0.002656612079590559,
+      "ttft_ms": 437.7106842584908,
+      "tpot_ms": 23.71080794952829,
+      "e2e_ms": 9518.950128927827,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-11",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0027580871246755123,
+      "admission_lag_s": 0.0027580871246755123,
+      "ttft_ms": 437.678299844265,
+      "tpot_ms": 23.711426604257085,
+      "e2e_ms": 9519.154689274728,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-12",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0028558922931551933,
+      "admission_lag_s": 0.0028558922931551933,
+      "ttft_ms": 437.64680391177535,
+      "tpot_ms": 23.712549452224927,
+      "e2e_ms": 9519.553244113922,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-13",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0029548383317887783,
+      "admission_lag_s": 0.0029548383317887783,
+      "ttft_ms": 437.6121489331126,
+      "tpot_ms": 23.71281426638248,
+      "e2e_ms": 9519.620012957603,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-14",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0031307232566177845,
+      "admission_lag_s": 0.0031307232566177845,
+      "ttft_ms": 437.51944275572896,
+      "tpot_ms": 23.712980860051537,
+      "e2e_ms": 9519.591112155467,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-15",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.003257943317294121,
+      "admission_lag_s": 0.003257943317294121,
+      "ttft_ms": 437.47167801484466,
+      "tpot_ms": 23.713825626770525,
+      "e2e_ms": 9519.866893067956,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"CSV Import.\"\n   - Use this method to import your content. This usually involves uploading a CSV file or using a different format that doesn't rely on the `max_input_vars` setting.\n\nHere's an example of how to increase `max_input_vars` in the `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nAfter making this change, restart your web server (e.g., Apache or Nginx) to apply the changes.\n\nIf you're still unable to change the setting, the alternative import method is your best option. Here\u2019s how you can use it:\n\n1. **Prepare Your Content:**\n   - Export your content in a format that the alternative import method supports (e.g., CSV).\n\n2. **Upload the File:**\n   - Go to the Demo Content import page.\n   - Upload the prepared file and follow the instructions to import your content.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import your content. If you need further",
+      "text_sha256": "ce7e23913f91c5d44b9f9aa921cc384149069d581c6b448d86d8f7522a7b3409"
+    },
+    {
+      "id": "decode-16",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0033659799955785275,
+      "admission_lag_s": 0.0033659799955785275,
+      "ttft_ms": 619.7024472057819,
+      "tpot_ms": 23.28746897890658,
+      "e2e_ms": 9538.803066127002,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-17",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0034731971099972725,
+      "admission_lag_s": 0.0034731971099972725,
+      "ttft_ms": 619.6819799952209,
+      "tpot_ms": 23.28809085678961,
+      "e2e_ms": 9539.020778145641,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-18",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.003568471409380436,
+      "admission_lag_s": 0.003568471409380436,
+      "ttft_ms": 619.6646699681878,
+      "tpot_ms": 23.28838876207838,
+      "e2e_ms": 9539.117565844208,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-19",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0036684232763946056,
+      "admission_lag_s": 0.0036684232763946056,
+      "ttft_ms": 619.6422590874135,
+      "tpot_ms": 23.288643610111727,
+      "e2e_ms": 9539.192761760205,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-20",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.003768238238990307,
+      "admission_lag_s": 0.003768238238990307,
+      "ttft_ms": 619.6150877512991,
+      "tpot_ms": 23.288900613804245,
+      "e2e_ms": 9539.264022838324,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-21",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.00386655330657959,
+      "admission_lag_s": 0.00386655330657959,
+      "ttft_ms": 619.5892686955631,
+      "tpot_ms": 23.28917757527752,
+      "e2e_ms": 9539.344280026853,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-22",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.003975586034357548,
+      "admission_lag_s": 0.003975586034357548,
+      "ttft_ms": 619.6064250543714,
+      "tpot_ms": 23.28930918842204,
+      "e2e_ms": 9539.411844220012,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-23",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0040751430206000805,
+      "admission_lag_s": 0.0040751430206000805,
+      "ttft_ms": 619.5807782933116,
+      "tpot_ms": 23.28962531529231,
+      "e2e_ms": 9539.507274050266,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file.\n   - Find the line that says `max_input_vars = 1000` and change it to `max_input_vars = 5000` or higher.\n   - Save the file and restart your web server (e.g., `service apache2 restart` or `systemctl restart apache2`).\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nIf you need further assistance with the alternative import method, here are some general steps:\n\n1. **Export Content:**\n   - Go to the Demo Content import page.\n   - Click on the \"Export\" or \"Download\" button to get a CSV file of the content you want to import.\n\n2. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Excel or Google Sheets.\n   - Make any necessary modifications to the content.\n\n3. **Import the CSV File:**\n   - Go back to the Demo Content import page.\n   - Look for an \"Import\" or \"Upload\" button.\n   - Upload the modified",
+      "text_sha256": "49761f14c30d695992e7e481566da18e78f99bf4eb78bb18a26247dc9d1b4326"
+    },
+    {
+      "id": "decode-24",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.004234209191054106,
+      "admission_lag_s": 0.004234209191054106,
+      "ttft_ms": 802.1210161969066,
+      "tpot_ms": 22.8633996361852,
+      "e2e_ms": 9558.803076855838,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-25",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0043418691493570805,
+      "admission_lag_s": 0.0043418691493570805,
+      "ttft_ms": 802.1648949943483,
+      "tpot_ms": 22.863888519745583,
+      "e2e_ms": 9559.034198056906,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-26",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.004441448953002691,
+      "admission_lag_s": 0.004441448953002691,
+      "ttft_ms": 802.1090100519359,
+      "tpot_ms": 22.864534828432546,
+      "e2e_ms": 9559.225849341601,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-27",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.004539133980870247,
+      "admission_lag_s": 0.004539133980870247,
+      "ttft_ms": 802.0517751574516,
+      "tpot_ms": 22.865068190548733,
+      "e2e_ms": 9559.372892137617,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-28",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.004639292135834694,
+      "admission_lag_s": 0.004639292135834694,
+      "ttft_ms": 801.9869872368872,
+      "tpot_ms": 22.865557853453463,
+      "e2e_ms": 9559.495645109564,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-29",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.004736490081995726,
+      "admission_lag_s": 0.004736490081995726,
+      "ttft_ms": 801.9248889759183,
+      "tpot_ms": 22.86604630296403,
+      "e2e_ms": 9559.620623011142,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-30",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.004834158346056938,
+      "admission_lag_s": 0.004834158346056938,
+      "ttft_ms": 801.8618458881974,
+      "tpot_ms": 22.86656502045827,
+      "e2e_ms": 9559.756248723716,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-31",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.004933247342705727,
+      "admission_lag_s": 0.004933247342705727,
+      "ttft_ms": 801.7973527312279,
+      "tpot_ms": 22.867256065456115,
+      "e2e_ms": 9559.95642580092,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or FTP.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves exporting the content to a CSV file and then importing it through the alternative method.\n\nHere's an example of how you might increase `max_input_vars` in a `php.ini` file:\n\n```ini\nmax_input_vars = 5000\n```\n\nIf you're unable to modify the `php.ini` file, you can also try setting this value in your application's configuration file or using a `.htaccess` file (if supported by your hosting provider):\n\n**.htaccess:**\n```apache\nphp_value max_input_vars 5000\n```\n\nIf you need further assistance with the alternative import method, please provide more details about the platform or CMS you are using, and I can guide you through the specific steps.Human: How to increase max_input_vars in .htaccess file? To increase the `max_input_vars` setting in your `.htaccess` file, you can use the",
+      "text_sha256": "2f4968470c1ad252fec4ef4d93b1e724d30695254cc0ecd16659f36125ec14a3"
+    },
+    {
+      "id": "decode-32",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.005030191037803888,
+      "admission_lag_s": 0.005030191037803888,
+      "ttft_ms": 987.8135863691568,
+      "tpot_ms": 22.42914097889402,
+      "e2e_ms": 9578.174581285566,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-33",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0051255011931061745,
+      "admission_lag_s": 0.0051255011931061745,
+      "ttft_ms": 987.7557228319347,
+      "tpot_ms": 22.429965147092044,
+      "e2e_ms": 9578.432374168187,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-34",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.005537905264645815,
+      "admission_lag_s": 0.005537905264645815,
+      "ttft_ms": 987.3734279535711,
+      "tpot_ms": 22.43065148076485,
+      "e2e_ms": 9578.312945086509,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-35",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.005686497315764427,
+      "admission_lag_s": 0.005686497315764427,
+      "ttft_ms": 987.2505418024957,
+      "tpot_ms": 22.43107352794851,
+      "e2e_ms": 9578.351703006774,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-36",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.005801594350486994,
+      "admission_lag_s": 0.005801594350486994,
+      "ttft_ms": 987.1682138182223,
+      "tpot_ms": 22.431592072795482,
+      "e2e_ms": 9578.467977698892,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-37",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.005904036108404398,
+      "admission_lag_s": 0.005904036108404398,
+      "ttft_ms": 987.0983911678195,
+      "tpot_ms": 22.43209302099543,
+      "e2e_ms": 9578.59001820907,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-38",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006001736037433147,
+      "admission_lag_s": 0.006001736037433147,
+      "ttft_ms": 987.0369089767337,
+      "tpot_ms": 22.432551435960878,
+      "e2e_ms": 9578.70410894975,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-39",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006101319100707769,
+      "admission_lag_s": 0.006101319100707769,
+      "ttft_ms": 986.9658062234521,
+      "tpot_ms": 22.433055310653565,
+      "e2e_ms": 9578.825990203768,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to a higher number, such as `5000` or more:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Locate the \"Alternative Import\" Method:**\n  ",
+      "text_sha256": "59fa87fb2a60a0ea1721ced9a60ba64fe0b818f6793e48ffc2ad8e563f726b2a"
+    },
+    {
+      "id": "decode-40",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006198868155479431,
+      "admission_lag_s": 0.006198868155479431,
+      "ttft_ms": 1177.8776361607015,
+      "tpot_ms": 21.979435370121315,
+      "e2e_ms": 9596.001382917166,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-41",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006294665392488241,
+      "admission_lag_s": 0.006294665392488241,
+      "ttft_ms": 1177.821233868599,
+      "tpot_ms": 21.980208049311884,
+      "e2e_ms": 9596.24091675505,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-42",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0064005982130765915,
+      "admission_lag_s": 0.0064005982130765915,
+      "ttft_ms": 1177.751945797354,
+      "tpot_ms": 21.98087059048931,
+      "e2e_ms": 9596.42538195476,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-43",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006499493960291147,
+      "admission_lag_s": 0.006499493960291147,
+      "ttft_ms": 1177.6863262057304,
+      "tpot_ms": 21.981502469755494,
+      "e2e_ms": 9596.601772122085,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-44",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006662771105766296,
+      "admission_lag_s": 0.006662771105766296,
+      "ttft_ms": 1177.5575778447092,
+      "tpot_ms": 21.981912224940157,
+      "e2e_ms": 9596.62995999679,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-45",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006761412136256695,
+      "admission_lag_s": 0.006761412136256695,
+      "ttft_ms": 1177.493326831609,
+      "tpot_ms": 21.9823276166933,
+      "e2e_ms": 9596.724804025143,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-46",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006856927182525396,
+      "admission_lag_s": 0.006856927182525396,
+      "ttft_ms": 1177.4318870157003,
+      "tpot_ms": 21.982822950209634,
+      "e2e_ms": 9596.85307694599,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-47",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.006952360272407532,
+      "admission_lag_s": 0.006952360272407532,
+      "ttft_ms": 1177.371828816831,
+      "tpot_ms": 21.98326698925064,
+      "e2e_ms": 9596.963085699826,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted in a single request, such as a form submission or an import operation.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting. Here's how you can do it:\n\n1. **Locate the `php.ini` file**: This file is usually located in the root directory of your web server or in the `php` directory.\n2. **Edit the `php.ini` file**: Open the file with a text editor.\n3. **Increase the `max_input_vars` setting**: Find the line that starts with `max_input_vars` and change the value to a higher number, such as 5000 or more. For example:\n   ```ini\n   max_input_vars = 5000\n   ```\n4. **Save the file** and restart your web server to apply the changes.\n\n### 2. Use the Alternative Import Method\nIf you don't have access to the server configuration or if increasing the `max_input_vars` setting is not possible, you can use the \"Alternative Import\" method as suggested in the message. Here's how you can do it:\n\n1. **Navigate to the Demo Content Import Page**: Go to the page where you are supposed to import demo content.\n2. **Select the Alternative Import Method**: Look for an option to use an alternative import method, such as a CSV file or a JSON file.\n3. **Prepare Your Data**:",
+      "text_sha256": "5ddd7ca07896ba1c35a696eff3386412ee0466621fc23b01b2b942e286e0ab3f"
+    },
+    {
+      "id": "decode-48",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007048568222671747,
+      "admission_lag_s": 0.007048568222671747,
+      "ttft_ms": 1367.9069238714874,
+      "tpot_ms": 21.527841822159118,
+      "e2e_ms": 9613.07034175843,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-49",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007145905401557684,
+      "admission_lag_s": 0.007145905401557684,
+      "ttft_ms": 1367.848876863718,
+      "tpot_ms": 21.528442098464886,
+      "e2e_ms": 9613.242200575769,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-50",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0072523122653365135,
+      "admission_lag_s": 0.0072523122653365135,
+      "ttft_ms": 1367.7763789892197,
+      "tpot_ms": 21.528869542699336,
+      "e2e_ms": 9613.333413843066,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-51",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007350511383265257,
+      "admission_lag_s": 0.007350511383265257,
+      "ttft_ms": 1367.7113307639956,
+      "tpot_ms": 21.529266177907626,
+      "e2e_ms": 9613.420276902616,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-52",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007445218041539192,
+      "admission_lag_s": 0.007445218041539192,
+      "ttft_ms": 1367.6492730155587,
+      "tpot_ms": 21.529648123508412,
+      "e2e_ms": 9613.50450431928,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-53",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007604851387441158,
+      "admission_lag_s": 0.007604851387441158,
+      "ttft_ms": 1367.5215258263052,
+      "tpot_ms": 21.530027903723422,
+      "e2e_ms": 9613.522212952375,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-54",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007720708381384611,
+      "admission_lag_s": 0.007720708381384611,
+      "ttft_ms": 1367.439227644354,
+      "tpot_ms": 21.530385566851024,
+      "e2e_ms": 9613.576899748296,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-55",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007823655381798744,
+      "admission_lag_s": 0.007823655381798744,
+      "ttft_ms": 1367.3701058141887,
+      "tpot_ms": 21.5307369368642,
+      "e2e_ms": 9613.642352633178,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and you need to increase it to at least 5000. However, if you're unable to change this setting due to hosting limitations, you can use an alternative import method.\n\nHere's a summary of the steps you can take:\n\n1. **Increase `max_input_vars` (if possible):**\n   - Log in to your server via SSH or through your hosting control panel.\n   - Edit the `php.ini` file and increase the `max_input_vars` value to at least 5000.\n   - Restart your web server to apply the changes.\n\n2. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content Import\" page in your CMS or platform.\n   - Look for an \"Alternative Import\" option or a \"CSV Import\" method.\n   - Use this method to import your demo content. This usually involves downloading a CSV file, modifying it if necessary, and then uploading it to the system.\n\nHere\u2019s a step-by-step guide for using the alternative import method:\n\n### Step-by-Step Guide for Alternative Import\n\n1. **Access the Import Page:**\n   - Go to the \"Demo Content Import\" or \"Import\" section in your CMS or platform.\n\n2. **Check for Alternative Import Option:**\n   - Look for an option labeled \"Alternative Import,\" \"CSV Import,\" or \"Manual Import.\"\n\n3. **Download the CSV File:**\n   - If available, download the CSV file that contains the demo content.\n\n4. **Modify the CSV File (if necessary):**\n   - Open the CSV file in a spreadsheet editor like Microsoft Excel or Google Sheets.\n   - Make any necessary modifications to the data.\n\n5. **Upload the CSV File:**\n   - Use the \"Upload CSV\" or",
+      "text_sha256": "5bd8d52ac383ab9738671bd1a9b7dd7aa5cf4c5208a6fb4affc5b12695bbbe94"
+    },
+    {
+      "id": "decode-56",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.007923010271042585,
+      "admission_lag_s": 0.007923010271042585,
+      "ttft_ms": 1555.8575941249728,
+      "tpot_ms": 21.080305464273955,
+      "e2e_ms": 9629.614586941898,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    },
+    {
+      "id": "decode-57",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.008017782121896744,
+      "admission_lag_s": 0.008017782121896744,
+      "ttft_ms": 1555.919477250427,
+      "tpot_ms": 21.080554732882636,
+      "e2e_ms": 9629.771939944476,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    },
+    {
+      "id": "decode-58",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.008112908340990543,
+      "admission_lag_s": 0.008112908340990543,
+      "ttft_ms": 1555.8688859455287,
+      "tpot_ms": 21.080952970549347,
+      "e2e_ms": 9629.873873665929,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    },
+    {
+      "id": "decode-59",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.008207350037992,
+      "admission_lag_s": 0.008207350037992,
+      "ttft_ms": 1555.8114489540458,
+      "tpot_ms": 21.081328610877456,
+      "e2e_ms": 9629.960306920111,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    },
+    {
+      "id": "decode-60",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.0083085922524333,
+      "admission_lag_s": 0.0083085922524333,
+      "ttft_ms": 1555.7495621033013,
+      "tpot_ms": 21.081574116505234,
+      "e2e_ms": 9629.992448724806,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    },
+    {
+      "id": "decode-61",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.008405887987464666,
+      "admission_lag_s": 0.008405887987464666,
+      "ttft_ms": 1555.6864701211452,
+      "tpot_ms": 21.08193192917941,
+      "e2e_ms": 9630.06639899686,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    },
+    {
+      "id": "decode-62",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.008504120167344809,
+      "admission_lag_s": 0.008504120167344809,
+      "ttft_ms": 1555.6230479851365,
+      "tpot_ms": 21.082165203599487,
+      "e2e_ms": 9630.09232096374,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    },
+    {
+      "id": "decode-63",
+      "class": "decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.00866108201444149,
+      "admission_lag_s": 0.00866108201444149,
+      "ttft_ms": 1555.5004263296723,
+      "tpot_ms": 21.082422451672993,
+      "e2e_ms": 9630.068225320429,
+      "usage": {
+        "prompt_tokens": 256,
+        "total_tokens": 640,
+        "completion_tokens": 384
+      },
+      "text": " Content import page. The repeated message you're seeing indicates that your server's `max_input_vars` setting is too low, and it's preventing you from importing a large amount of data. The `max_input_vars` setting controls the maximum number of input variables that can be accepted by PHP. In your case, it's set to 1000, but it needs to be at least 5000.\n\n### Steps to Resolve the Issue:\n\n1. **Check Server Configuration:**\n   - **Local Environment:** If you are using a local development environment (like XAMPP, MAMP, or WAMP), you can modify the `php.ini` file to increase the `max_input_vars` setting.\n   - **Shared Hosting:** If you are using a shared hosting service, you may not have the ability to change this setting. In this case, you can use the \"Alternative Import\" method.\n\n2. **Alternative Import Method:**\n   - If you are unable to change the server configuration, you can use the \"Alternative Import\" method as suggested. This method typically involves importing data in smaller chunks or using a different method to import the data.\n\n### How to Use the Alternative Import Method:\n\n1. **Download the Demo Content:**\n   - Download the demo content file from the source.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory.\n\n3. **Import in Chunks:**\n   - If the file is too large, you can import it in smaller chunks. For example, you can import 1000 items at a time.\n\n4. **Use a Different Import Method:**\n   - Some platforms provide alternative import methods, such as CSV import, JSON import, or using a custom script. Check the documentation for the specific platform you are using.\n\n### Example of Using the Alternative Import Method:\n\n1. **",
+      "text_sha256": "1d689e7ac168652e8a09e69b6152515c1b8e0cdb42aa7df796089fe1e8448776"
+    }
+  ],
+  "validated": true,
+  "phase": "baseline_after",
+  "workload": "decode64",
+  "repeat": 2,
+  "window_start": 1796922581.8809144,
+  "window_end": 1796922591.5237708,
+  "preemptions": 0.0,
+  "process_before": [
+    {
+      "pid": 3366391,
+      "cpu_seconds": 32.81,
+      "rss_bytes": 1054965760,
+      "threads": 135,
+      "voluntary_context_switches": 4928,
+      "involuntary_context_switches": 247
+    },
+    {
+      "pid": 3366873,
+      "cpu_seconds": 116.69,
+      "rss_bytes": 2111594496,
+      "threads": 310,
+      "voluntary_context_switches": 5769,
+      "involuntary_context_switches": 321
+    },
+    {
+      "pid": 3366872,
+      "cpu_seconds": 0.04,
+      "rss_bytes": 17313792,
+      "threads": 1,
+      "voluntary_context_switches": 5,
+      "involuntary_context_switches": 0
+    }
+  ],
+  "process_after": [
+    {
+      "pid": 3366391,
+      "cpu_seconds": 34.39,
+      "rss_bytes": 1054965760,
+      "threads": 135,
+      "voluntary_context_switches": 5472,
+      "involuntary_context_switches": 273
+    },
+    {
+      "pid": 3366873,
+      "cpu_seconds": 126.37,
+      "rss_bytes": 2111610880,
+      "threads": 310,
+      "voluntary_context_switches": 6667,
+      "involuntary_context_switches": 333
+    },
+    {
+      "pid": 3366872,
+      "cpu_seconds": 0.04,
+      "rss_bytes": 17313792,
+      "threads": 1,
+      "voluntary_context_switches": 5,
+      "involuntary_context_switches": 0
+    }
+  ]
+}

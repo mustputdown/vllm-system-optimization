@@ -1,0 +1,126 @@
+{
+  "source_kernel_sha256": "b51ab6e68a67dfb5f57bd36688b868a21b592830e5eadb958e61f9af4b19e6b5",
+  "seed": 20261214,
+  "rows": [
+    {
+      "m": 32,
+      "config": [
+        16,
+        64,
+        64,
+        4,
+        3
+      ],
+      "paired_ms": {
+        "unfused": [
+          0.3027626673380534,
+          0.3027626673380534,
+          0.3020799954732259,
+          0.3027626673380534,
+          0.3027626673380534
+        ],
+        "fused": [
+          0.29730133215586346,
+          0.29730133215586346,
+          0.29730133215586346,
+          0.29730133215586346,
+          0.2969599962234497
+        ],
+        "activation_only": [
+          0.003530666542549928,
+          0.003701333266993364,
+          0.003658666585882505,
+          0.0037546666959921518,
+          0.0037226667627692223
+        ]
+      },
+      "same_dot_output_nrmse": 0.0,
+      "bit_equal": true,
+      "native_cuda_activation_nrmse_vs_compiled_same_projection": 0.0028666590806096792,
+      "native_cuda_equal_fraction_vs_eager_bf16_silu_multiply": 1.0,
+      "fusion_speedup": 1.0183696963030315,
+      "intermediate_write_read_bytes_eliminated_per_layer": 4849664,
+      "note": "Ablation isolates a code transformation, but compiler resource allocation may change; not a DRAM traffic counter."
+    },
+    {
+      "m": 64,
+      "config": [
+        16,
+        64,
+        64,
+        4,
+        3
+      ],
+      "paired_ms": {
+        "unfused": [
+          0.3089066743850708,
+          0.3089066743850708,
+          0.3089066743850708,
+          0.30856533845265705,
+          0.3089066743850708
+        ],
+        "fused": [
+          0.2993493278821309,
+          0.2996906638145447,
+          0.2996906638145447,
+          0.2996906638145447,
+          0.2996906638145447
+        ],
+        "activation_only": [
+          0.004031999967992306,
+          0.004053333463768165,
+          0.004053333463768165,
+          0.004042666715880235,
+          0.0040960001448790235
+        ]
+      },
+      "same_dot_output_nrmse": 0.0,
+      "bit_equal": true,
+      "native_cuda_activation_nrmse_vs_compiled_same_projection": 0.002867800183594227,
+      "native_cuda_equal_fraction_vs_eager_bf16_silu_multiply": 1.0,
+      "fusion_speedup": 1.0307517439923628,
+      "intermediate_write_read_bytes_eliminated_per_layer": 9699328,
+      "note": "Ablation isolates a code transformation, but compiler resource allocation may change; not a DRAM traffic counter."
+    },
+    {
+      "m": 128,
+      "config": [
+        32,
+        64,
+        64,
+        4,
+        3
+      ],
+      "paired_ms": {
+        "unfused": [
+          0.34508800506591797,
+          0.3454293409983317,
+          0.34508800506591797,
+          0.3447466691335042,
+          0.3447466691335042
+        ],
+        "fused": [
+          0.33177600304285687,
+          0.33109333117802936,
+          0.33075199524561566,
+          0.33075199524561566,
+          0.33075199524561566
+        ],
+        "activation_only": [
+          0.005461333319544792,
+          0.005461333319544792,
+          0.005461333319544792,
+          0.005461333319544792,
+          0.005461333319544792
+        ]
+      },
+      "same_dot_output_nrmse": 0.0,
+      "bit_equal": true,
+      "native_cuda_activation_nrmse_vs_compiled_same_projection": 0.002871463540941477,
+      "native_cuda_equal_fraction_vs_eager_bf16_silu_multiply": 1.0,
+      "fusion_speedup": 1.0423116839476543,
+      "intermediate_write_read_bytes_eliminated_per_layer": 19398656,
+      "note": "Ablation isolates a code transformation, but compiler resource allocation may change; not a DRAM traffic counter."
+    }
+  ]
+}

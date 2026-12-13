@@ -1,0 +1,5 @@
+{
+  "path": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/bf16_fusion_dynamic/runs/20261211T030440Z",
+  "historical_reference": true,
+  "change": "activation TOTAL runtime, do_not_specialize; unchanged fused matrix kernel"
+}

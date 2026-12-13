@@ -1,0 +1,9 @@
+{
+  "failed_run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/pairdot_holdout/runs/20261211T072903Z",
+  "reason": "Foreign GPU2 PID3841213 observed during candidate startup; own service cleaned up automatically",
+  "excluded_from_final_comparison": true,
+  "retry_gpu": "3",
+  "same_architecture": "RTX4090",
+  "full_baseline_candidate_restore_on_retry_gpu": true,
+  "no_retuning": true
+}

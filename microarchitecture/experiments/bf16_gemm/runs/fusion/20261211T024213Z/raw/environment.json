@@ -1,0 +1,16 @@
+{
+  "gpu": "2",
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.1+cu128",
+  "weight_layers": [
+    9,
+    13,
+    19
+  ],
+  "seed": 20261212,
+  "rotating_weight_bytes": 814743552,
+  "tuning_sha256": "43825ff3b631601ab3f22d33febf4520d81a6ff84e0d28a15c7d542f1c62e6fc",
+  "timing": "CUDA graph, rotating 3 layers, 5 alternating pairs of 15 repetitions",
+  "accuracy_gate": "NRMSE vs FP32 GEMM rounded BF16 then native activation <= 0.0035; finite",
+  "scope": "development microbenchmark; no end-to-end or task-accuracy claim"
+}

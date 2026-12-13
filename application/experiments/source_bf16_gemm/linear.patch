@@ -1,0 +1,24 @@
+--- vllm/model_executor/layers/linear.py
++++ vllm/model_executor/layers/linear.py
+@@ -30,6 +30,8 @@
+ # yapf: enable
+ from vllm.model_executor.utils import set_weight_attrs
+ from vllm.platforms import current_platform
++
++from system_software.experiments.bf16_cublaslt.runtime import tuned_linear
+ 
+ logger = init_logger(__name__)
+ 
+@@ -224,6 +226,12 @@
+               x: torch.Tensor,
+               bias: Optional[torch.Tensor] = None) -> torch.Tensor:
+ 
++        # Native BF16 weights/output; only the frozen, validated matrix
++        # shapes use the explicit FP32-reduction cuBLASLt algorithm path.
++        if (x.is_cuda and x.dtype == torch.bfloat16 and bias is None
++                and layer.weight.dtype == torch.bfloat16
++                and tuple(layer.weight.shape) in ((3584, 3584), (37888, 3584))):
++            return tuned_linear(x, layer.weight)
+         return dispatch_unquantized_gemm()(layer, x, layer.weight, bias)
+ 
+ 

@@ -1,0 +1,48 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt512",
+    "decode1",
+    "decode32",
+    "decode64"
+  ],
+  "acceptance": {
+    "primary": "sharegpt512",
+    "minimum_throughput_gain": 0.03,
+    "max_secondary_regression": 0.02,
+    "precision": "BF16 projection rounding retained, FP32 accumulation and activation; no quantization",
+    "default_enabled": false
+  },
+  "phases": [
+    {
+      "name": "baseline_before",
+      "budget": 2048,
+      "quality": true
+    },
+    {
+      "name": "lt_only",
+      "budget": 2048,
+      "bf16_tuned": true
+    },
+    {
+      "name": "pairdot_only",
+      "budget": 2048,
+      "pairdot": true
+    },
+    {
+      "name": "combined",
+      "budget": 2048,
+      "pairdot": true,
+      "bf16_tuned": true,
+      "repeats": 3,
+      "quality": true
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048,
+      "quality": true
+    }
+  ],
+  "design": "Four-way ablation, all math/data BF16 with FP32 paired projection accumulation, unmodified requests. All shape configs warmed before graph capture."
+}

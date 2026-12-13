@@ -1,0 +1,9 @@
+{
+  "seed": 20261209,
+  "requests_per_run": 512,
+  "phases": [
+    {"name": "A_before", "gpu_memory_utilization": 0.8, "rates": [14, 15, 16], "repeats": 2},
+    {"name": "B_more_kv", "gpu_memory_utilization": 0.9, "rates": [16], "repeats": 3},
+    {"name": "A_after", "gpu_memory_utilization": 0.8, "rates": [16], "repeats": 2}
+  ]
+}

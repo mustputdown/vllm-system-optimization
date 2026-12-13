@@ -1,0 +1,6 @@
+{
+  "installed_source_unchanged": true,
+  "cpu_cases_pass": true,
+  "diagnostic_workload": true,
+  "flamegraph_present": true
+}

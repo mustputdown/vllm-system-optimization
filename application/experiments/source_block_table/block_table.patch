@@ -1,0 +1,68 @@
+--- vllm/v1/worker/block_table.py
++++ vllm/v1/worker/block_table.py
+@@ -27,6 +27,8 @@
+         self.max_num_batched_tokens = max_num_batched_tokens
+         self.pin_memory = pin_memory
+         self.device = device
++        self._dirty_lo = max_num_reqs
++        self._dirty_hi = 0
+ 
+         self.block_table = torch.zeros(
+             (max_num_reqs, max_num_blocks_per_req),
+@@ -62,6 +64,7 @@
+         start = self.num_blocks_per_row[row_idx]
+         self.num_blocks_per_row[row_idx] += num_blocks
+         self.block_table_np[row_idx, start:start + num_blocks] = block_ids
++        self._mark_dirty(row_idx, row_idx + 1)
+ 
+     def add_row(self, block_ids: list[int], row_idx: int) -> None:
+         self.num_blocks_per_row[row_idx] = 0
+@@ -72,6 +75,7 @@
+         self.block_table_np[tgt, :num_blocks] = self.block_table_np[
+             src, :num_blocks]
+         self.num_blocks_per_row[tgt] = num_blocks
++        self._mark_dirty(tgt, tgt + 1)
+ 
+     def swap_row(self, src: int, tgt: int) -> None:
+         num_blocks_src = self.num_blocks_per_row[src]
+@@ -80,6 +84,7 @@
+         self.num_blocks_per_row[tgt] = num_blocks_src
+ 
+         self.block_table_np[[src, tgt]] = self.block_table_np[[tgt, src]]
++        self._mark_dirty(min(src, tgt), max(src, tgt) + 1)
+ 
+     def compute_slot_mapping(self, req_indices: np.ndarray,
+                              positions: np.ndarray) -> None:
+@@ -97,9 +102,22 @@
+                block_offsets,
+                out=self.slot_mapping_np[:req_indices.shape[0]])
+ 
++    def _mark_dirty(self, lo: int, hi: int) -> None:
++        self._dirty_lo = min(self._dirty_lo, lo)
++        self._dirty_hi = max(self._dirty_hi, hi)
++
+     def commit_block_table(self, num_reqs: int) -> None:
+-        self.block_table[:num_reqs].copy_(self.block_table_cpu[:num_reqs],
+-                                          non_blocking=True)
++        # Preserve tensor identity (CUDA graph pointers), copy only dirty rows.
++        # A contiguous hull keeps the number of copy launches at most one.
++        lo, hi = self._dirty_lo, min(self._dirty_hi, num_reqs)
++        if lo < hi:
++            self.block_table[lo:hi].copy_(self.block_table_cpu[lo:hi],
++                                         non_blocking=True)
++        # Retain pending modifications outside the currently active prefix.
++        if self._dirty_hi <= num_reqs:
++            self._dirty_lo, self._dirty_hi = self.max_num_reqs, 0
++        else:
++            self._dirty_lo = max(self._dirty_lo, num_reqs)
+ 
+     def commit_slot_mapping(self, num_tokens: int) -> None:
+         self.slot_mapping[:num_tokens].copy_(
+@@ -108,6 +126,7 @@
+     def clear(self) -> None:
+         self.block_table.fill_(0)
+         self.block_table_cpu.fill_(0)
++        self._dirty_lo, self._dirty_hi = self.max_num_reqs, 0
+ 
+     def get_device_tensor(self) -> torch.Tensor:
+         """Ruturns the device tensor of the block table."""

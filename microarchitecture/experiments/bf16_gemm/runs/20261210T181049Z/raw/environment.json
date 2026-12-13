@@ -1,0 +1,10 @@
+{
+  "gpu": "2",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 4090",
+  "bf16_reduced_precision_reduction": true,
+  "seed": 20261211,
+  "dtype": "bfloat16",
+  "note": "Rotating real weights; transpose is bit preserving; library may choose a different accumulation order."
+}

@@ -1,0 +1,233 @@
+[
+  {
+    "label": "unbound",
+    "bytes": 4096,
+    "rounds": 2,
+    "gpu_event_us": 4.102080017328262,
+    "wall_us": 4.221205599606037,
+    "placement": [
+      "7f6340c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7fa64ec00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "unbound",
+    "bytes": 16384,
+    "rounds": 2,
+    "gpu_event_us": 4.120000004768372,
+    "wall_us": 4.232190549373627,
+    "placement": [
+      "7f6340c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7fa64ec00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "unbound",
+    "bytes": 65536,
+    "rounds": 2,
+    "gpu_event_us": 4.269440025091171,
+    "wall_us": 4.381230100989342,
+    "placement": [
+      "7f6340c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7fa64ec00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "unbound",
+    "bytes": 262144,
+    "rounds": 2,
+    "gpu_event_us": 12.011839747428894,
+    "wall_us": 12.128041125833988,
+    "placement": [
+      "7f6340c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7fa64ec00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "unbound",
+    "bytes": 1048576,
+    "rounds": 2,
+    "gpu_event_us": 43.26320171356201,
+    "wall_us": 43.402244336903095,
+    "placement": [
+      "7f6340c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7fa64ec00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "unbound",
+    "bytes": 8388608,
+    "rounds": 2,
+    "gpu_event_us": 335.3640079498291,
+    "wall_us": 336.1395443789661,
+    "placement": [
+      "7f6341000000 default file=/dev/zero\\040(deleted) dirty=2048 active=0 N1=2048 kernelpagesize_kB=4",
+      "7fa64f000000 default file=/dev/zero\\040(deleted) dirty=2048 active=0 N0=2048 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "unbound",
+    "bytes": 67108864,
+    "rounds": 2,
+    "gpu_event_us": 2672.700023651123,
+    "wall_us": 2674.892544746399,
+    "placement": [
+      "7f6328000000 default file=/dev/zero\\040(deleted) dirty=16384 active=0 N1=16384 kernelpagesize_kB=4",
+      "7fa636000000 default file=/dev/zero\\040(deleted) dirty=16384 active=0 N0=16384 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "remote",
+    "bytes": 4096,
+    "rounds": 2,
+    "gpu_event_us": 4.663359969854355,
+    "wall_us": 4.780392628163099,
+    "placement": [
+      "7f9b34c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7f8864c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "remote",
+    "bytes": 16384,
+    "rounds": 2,
+    "gpu_event_us": 4.689119905233383,
+    "wall_us": 4.8119062557816505,
+    "placement": [
+      "7f9b34c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7f8864c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "remote",
+    "bytes": 65536,
+    "rounds": 2,
+    "gpu_event_us": 4.711360037326813,
+    "wall_us": 4.8235640861094,
+    "placement": [
+      "7f9b34c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7f8864c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "remote",
+    "bytes": 262144,
+    "rounds": 2,
+    "gpu_event_us": 12.016639709472656,
+    "wall_us": 12.16832548379898,
+    "placement": [
+      "7f9b34c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7f8864c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "remote",
+    "bytes": 1048576,
+    "rounds": 2,
+    "gpu_event_us": 43.35632085800171,
+    "wall_us": 43.59801532700658,
+    "placement": [
+      "7f9b34c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4",
+      "7f8864c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N1=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "remote",
+    "bytes": 8388608,
+    "rounds": 2,
+    "gpu_event_us": 335.6775999069214,
+    "wall_us": 336.4375210367143,
+    "placement": [
+      "7f9b35000000 default file=/dev/zero\\040(deleted) dirty=2048 active=0 N1=2048 kernelpagesize_kB=4",
+      "7f8865000000 default file=/dev/zero\\040(deleted) dirty=2048 active=0 N0=1932 N1=116 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "remote",
+    "bytes": 67108864,
+    "rounds": 2,
+    "gpu_event_us": 2674.861526489258,
+    "wall_us": 2678.986720275134,
+    "placement": [
+      "7f9b1c000000 default file=/dev/zero\\040(deleted) dirty=16384 active=0 N1=16384 kernelpagesize_kB=4",
+      "7f884c000000 default file=/dev/zero\\040(deleted) dirty=16384 active=0 N0=10093 N1=6291 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "local",
+    "bytes": 4096,
+    "rounds": 2,
+    "gpu_event_us": 3.9243200421333313,
+    "wall_us": 4.0368689224123955,
+    "placement": [
+      "7f1760c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4",
+      "7fe414c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "local",
+    "bytes": 16384,
+    "rounds": 2,
+    "gpu_event_us": 3.9182399213314056,
+    "wall_us": 4.032140132039785,
+    "placement": [
+      "7f1760c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4",
+      "7fe414c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "local",
+    "bytes": 65536,
+    "rounds": 2,
+    "gpu_event_us": 4.239999949932098,
+    "wall_us": 4.3490249663591385,
+    "placement": [
+      "7f1760c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4",
+      "7fe414c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "local",
+    "bytes": 262144,
+    "rounds": 2,
+    "gpu_event_us": 12.06928014755249,
+    "wall_us": 12.184178922325373,
+    "placement": [
+      "7f1760c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4",
+      "7fe414c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "local",
+    "bytes": 1048576,
+    "rounds": 2,
+    "gpu_event_us": 43.284640312194824,
+    "wall_us": 43.402593582868576,
+    "placement": [
+      "7f1760c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4",
+      "7fe414c00000 default file=/dev/zero\\040(deleted) dirty=512 active=0 N0=512 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "local",
+    "bytes": 8388608,
+    "rounds": 2,
+    "gpu_event_us": 336.4032030105591,
+    "wall_us": 336.9908547028899,
+    "placement": [
+      "7f1761000000 default file=/dev/zero\\040(deleted) dirty=2048 active=0 N0=2048 kernelpagesize_kB=4",
+      "7fe415000000 default file=/dev/zero\\040(deleted) dirty=2048 active=0 N0=2048 kernelpagesize_kB=4"
+    ]
+  },
+  {
+    "label": "local",
+    "bytes": 67108864,
+    "rounds": 2,
+    "gpu_event_us": 2679.7008514404297,
+    "wall_us": 2680.62831601128,
+    "placement": [
+      "7f1748000000 default file=/dev/zero\\040(deleted) dirty=16384 active=0 N0=16384 kernelpagesize_kB=4",
+      "7fe3fc000000 default file=/dev/zero\\040(deleted) dirty=16384 active=0 N0=16384 kernelpagesize_kB=4"
+    ]
+  }
+]

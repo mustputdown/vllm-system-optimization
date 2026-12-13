@@ -1,0 +1,90 @@
+[
+  {
+    "rate": 4.0,
+    "repeats": 1,
+    "mean": {
+      "request_throughput": 3.764769696445738,
+      "output_throughput": 870.8309373432913,
+      "p50_ttft_ms": 46.940522035583854,
+      "p95_ttft_ms": 117.02132811769843,
+      "p50_tpot_ms": 19.256051040201676,
+      "p95_tpot_ms": 20.998456211796412,
+      "p95_e2el_ms": 8946.273483266123
+    },
+    "sample_std": {
+      "request_throughput": null,
+      "output_throughput": null,
+      "p50_ttft_ms": null,
+      "p95_ttft_ms": null,
+      "p50_tpot_ms": null,
+      "p95_tpot_ms": null,
+      "p95_e2el_ms": null
+    }
+  },
+  {
+    "rate": 8.0,
+    "repeats": 3,
+    "mean": {
+      "request_throughput": 7.068290690650976,
+      "output_throughput": 1634.9701851259485,
+      "p50_ttft_ms": 55.84011288980643,
+      "p95_ttft_ms": 133.66252083020905,
+      "p50_tpot_ms": 22.87804095836744,
+      "p95_tpot_ms": 25.137493334646017,
+      "p95_e2el_ms": 10539.681966882197
+    },
+    "sample_std": {
+      "request_throughput": 0.00035533629703285517,
+      "output_throughput": 0.08219303319111751,
+      "p50_ttft_ms": 0.6662798217461889,
+      "p95_ttft_ms": 0.7773369704396986,
+      "p50_tpot_ms": 0.01408228159306257,
+      "p95_tpot_ms": 0.03297872183761496,
+      "p95_e2el_ms": 4.357010529619562
+    }
+  },
+  {
+    "rate": 12.0,
+    "repeats": 3,
+    "mean": {
+      "request_throughput": 9.903625127310802,
+      "output_throughput": 2290.812944243253,
+      "p50_ttft_ms": 71.29582397950192,
+      "p95_ttft_ms": 159.44693959318099,
+      "p50_tpot_ms": 28.37318760621233,
+      "p95_tpot_ms": 32.018719986215956,
+      "p95_e2el_ms": 13362.416859692892
+    },
+    "sample_std": {
+      "request_throughput": 0.004537174111279333,
+      "output_throughput": 1.049496224947053,
+      "p50_ttft_ms": 0.6715637172431198,
+      "p95_ttft_ms": 4.19745690919113,
+      "p50_tpot_ms": 0.10135727971795948,
+      "p95_tpot_ms": 0.150367287130729,
+      "p95_e2el_ms": 50.4930643759193
+    }
+  },
+  {
+    "rate": 16.0,
+    "repeats": 3,
+    "mean": {
+      "request_throughput": 11.729677963567589,
+      "output_throughput": 2713.198224420455,
+      "p50_ttft_ms": 123.68558758559327,
+      "p95_ttft_ms": 1384.5526171537733,
+      "p50_tpot_ms": 39.30421847694329,
+      "p95_tpot_ms": 51.21471104438562,
+      "p95_e2el_ms": 18625.709041052807
+    },
+    "sample_std": {
+      "request_throughput": 0.06954956740099685,
+      "output_throughput": 16.087548470444112,
+      "p50_ttft_ms": 3.836384787160262,
+      "p95_ttft_ms": 223.75170592692112,
+      "p50_tpot_ms": 0.42446615678786404,
+      "p95_tpot_ms": 0.895246934775429,
+      "p95_e2el_ms": 226.11874270591898
+    }
+  }
+]

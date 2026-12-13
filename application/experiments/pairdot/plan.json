@@ -1,0 +1,162 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt512",
+    "decode1",
+    "decode32",
+    "decode64"
+  ],
+  "acceptance": {
+    "primary": "sharegpt512",
+    "minimum_throughput_gain": 0.03,
+    "max_secondary_regression": 0.02,
+    "precision": "BF16 projection rounding retained, FP32 accumulation and activation; no quantization",
+    "default_enabled": false
+  },
+  "phases": [
+    {
+      "name": "baseline_before",
+      "budget": 2048,
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    },
+    {
+      "name": "lt_only",
+      "budget": 2048,
+      "bf16_tuned": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_bf16_gemm/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "1",
+          "VLLM_LOCAL_BF16_FUSION": "0",
+          "VLLM_BF16_GEMM_TABLE": "{raw}/bf16_cublaslt/tuning.json"
+        },
+        "startup_markers": [
+          "BF16_TUNED_GEMM"
+        ]
+      }
+    },
+    {
+      "name": "pairdot_only",
+      "budget": 2048,
+      "pairdot": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_bf16_pairdot/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "1",
+          "VLLM_PAIRDOT_TABLE": "{raw}/source_bf16_pairdot/routing.json"
+        },
+        "startup_markers": [
+          "PAIRDOT_FROZEN",
+          "source_bf16_pairdot/overlay/qwen2.py"
+        ]
+      }
+    },
+    {
+      "name": "combined",
+      "budget": 2048,
+      "pairdot": true,
+      "bf16_tuned": true,
+      "repeats": 3,
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_bf16_pairdot/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "1",
+          "VLLM_LOCAL_BF16_FUSION": "1",
+          "VLLM_BF16_GEMM_TABLE": "{raw}/bf16_cublaslt/tuning.json",
+          "VLLM_PAIRDOT_TABLE": "{raw}/source_bf16_pairdot/routing.json"
+        },
+        "startup_markers": [
+          "BF16_TUNED_GEMM",
+          "PAIRDOT_FROZEN",
+          "source_bf16_pairdot/overlay/qwen2.py"
+        ]
+      }
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048,
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    }
+  ],
+  "design": "Four-way ablation, all math/data BF16 with FP32 paired projection accumulation, unmodified requests. All shape configs warmed before graph capture.",
+  "capture_files": [
+    {
+      "source": "data/calibration/bf16_cublaslt/tuning.json",
+      "destination": "bf16_cublaslt/tuning.json"
+    },
+    {
+      "source": "application/experiments/source_bf16_gemm/source-manifest.json",
+      "destination": "source_bf16_gemm/source-manifest.json"
+    },
+    {
+      "source": "application/experiments/data/pairdot/routing.json",
+      "destination": "source_bf16_pairdot/routing.json"
+    },
+    {
+      "source": "application/experiments/source_bf16_pairdot/source-manifest.json",
+      "destination": "source_bf16_pairdot/source-manifest.json"
+    }
+  ],
+  "quality_protocol": {
+    "script": "common/quality.py",
+    "dataset": "data/raw/gsm8k_test.jsonl",
+    "questions": 1319
+  },
+  "source_files": [
+    "application/experiments/source_bf16_fusion/dynamic_activation.py",
+    "application/experiments/source_bf16_gemm/build.py",
+    "application/experiments/source_bf16_gemm/fused_swiglu.py",
+    "application/experiments/source_bf16_gemm/validate.py",
+    "application/experiments/source_bf16_pairdot/build.py",
+    "application/experiments/source_bf16_pairdot/kernel.py",
+    "application/experiments/source_bf16_pairdot/prepare_analysis.py",
+    "application/experiments/source_bf16_pairdot/runtime.py",
+    "application/experiments/source_bf16_pairdot/validate.py",
+    "application/experiments/source_block_table/build.py",
+    "application/experiments/source_block_table/validate.py"
+  ]
+}

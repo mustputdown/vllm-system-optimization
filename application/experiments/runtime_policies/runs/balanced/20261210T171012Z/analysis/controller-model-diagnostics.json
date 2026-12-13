@@ -1,0 +1,74 @@
+[
+  {
+    "phase": "adaptive_balanced",
+    "workload": "decode64",
+    "repeat": 1,
+    "mixed_or_prefill_steps": 5,
+    "mae_ms": 16.01988590540882,
+    "p95_abs_error_ms": 30.999018713687246,
+    "bias_ms_pred_minus_observed": 15.674725124048612,
+    "actual_p95_step_ms": 362.01240131631494,
+    "pressure_steps": 0,
+    "notes": "CPU elapsed schedule+model+update, not isolated GPU kernel time. Last buffered tail may be missing after process termination."
+  },
+  {
+    "phase": "adaptive_balanced",
+    "workload": "decode64",
+    "repeat": 2,
+    "mixed_or_prefill_steps": 5,
+    "mae_ms": 18.47499678170547,
+    "p95_abs_error_ms": 36.67188907372427,
+    "bias_ms_pred_minus_observed": 18.47499678170547,
+    "actual_p95_step_ms": 364.6753942593932,
+    "pressure_steps": 0,
+    "notes": "CPU elapsed schedule+model+update, not isolated GPU kernel time. Last buffered tail may be missing after process termination."
+  },
+  {
+    "phase": "adaptive_balanced",
+    "workload": "phase_shift96",
+    "repeat": 1,
+    "mixed_or_prefill_steps": 100,
+    "mae_ms": 2.405520159346532,
+    "p95_abs_error_ms": 7.759631926707508,
+    "bias_ms_pred_minus_observed": -1.0048882557933299,
+    "actual_p95_step_ms": 100.00558090396225,
+    "pressure_steps": 73,
+    "notes": "CPU elapsed schedule+model+update, not isolated GPU kernel time. Last buffered tail may be missing after process termination."
+  },
+  {
+    "phase": "adaptive_balanced",
+    "workload": "phase_shift96",
+    "repeat": 2,
+    "mixed_or_prefill_steps": 99,
+    "mae_ms": 2.517574566749833,
+    "p95_abs_error_ms": 7.8994567910748525,
+    "bias_ms_pred_minus_observed": -1.0209165074004414,
+    "actual_p95_step_ms": 100.46401717700064,
+    "pressure_steps": 73,
+    "notes": "CPU elapsed schedule+model+update, not isolated GPU kernel time. Last buffered tail may be missing after process termination."
+  },
+  {
+    "phase": "adaptive_balanced",
+    "workload": "sharegpt128",
+    "repeat": 1,
+    "mixed_or_prefill_steps": 109,
+    "mae_ms": 2.4981067853979293,
+    "p95_abs_error_ms": 9.789330921077363,
+    "bias_ms_pred_minus_observed": -1.2056204405585007,
+    "actual_p95_step_ms": 78.7484949454665,
+    "pressure_steps": 20,
+    "notes": "CPU elapsed schedule+model+update, not isolated GPU kernel time. Last buffered tail may be missing after process termination."
+  },
+  {
+    "phase": "adaptive_balanced",
+    "workload": "sharegpt128",
+    "repeat": 2,
+    "mixed_or_prefill_steps": 108,
+    "mae_ms": 2.6684650446040274,
+    "p95_abs_error_ms": 8.545997747973994,
+    "bias_ms_pred_minus_observed": -0.9609578698354293,
+    "actual_p95_step_ms": 87.01619727071366,
+    "pressure_steps": 19,
+    "notes": "CPU elapsed schedule+model+update, not isolated GPU kernel time. Last buffered tail may be missing after process termination."
+  }
+]

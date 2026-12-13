@@ -1,0 +1,10 @@
+{
+  "seed": 20261209,
+  "requests_per_run": 512,
+  "phases": [
+    {"name": "baseline_before", "gpu_memory_utilization": 0.9, "max_num_batched_tokens": 2048, "rates": [16], "repeats": 2},
+    {"name": "tokens_1024", "gpu_memory_utilization": 0.9, "max_num_batched_tokens": 1024, "rates": [16], "repeats": 2},
+    {"name": "tokens_4096", "gpu_memory_utilization": 0.9, "max_num_batched_tokens": 4096, "rates": [16], "repeats": 2},
+    {"name": "baseline_after", "gpu_memory_utilization": 0.9, "max_num_batched_tokens": 2048, "rates": [16], "repeats": 2}
+  ]
+}

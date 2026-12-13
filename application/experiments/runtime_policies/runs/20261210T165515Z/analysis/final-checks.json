@@ -1,0 +1,46 @@
+{
+  "formal_performance_windows": 78,
+  "new_performance_requests": 7488,
+  "new_quality_question_evaluations": 7914,
+  "source_unchanged": {
+    "application/experiments/source_block_table": true,
+    "system_software/experiments/source_channel_fp8": true
+  },
+  "audits": {
+    "application/experiments/runtime_policies/runs/20261210T165515Z": {
+      "fixed_work": true,
+      "no_observed_foreign_gpu_pids": true,
+      "zero_preemptions": true
+    },
+    "application/experiments/runtime_policies/runs/balanced/20261210T171012Z": {
+      "fixed_work": true,
+      "no_observed_foreign_gpu_pids": true,
+      "zero_preemptions": true
+    },
+    "system_software/experiments/numa_vllm/runs/20261210T171520Z": {
+      "fixed_work": true,
+      "no_observed_foreign_gpu_pids": true,
+      "zero_preemptions": true
+    },
+    "system_software/experiments/source_channel_fp8/runs/20261210T172822Z": {
+      "fixed_work": true,
+      "no_observed_foreign_gpu_pids": true,
+      "zero_preemptions": true
+    }
+  },
+  "excluded_pilot": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/runtime_policies/runs/20261210T165211Z",
+  "hardware_pmu_available": false,
+  "kernel_schedstat_wait_enabled": false,
+  "note": "Formalized invariants in report; these are experimental checks, not a machine-checked whole-system proof.",
+  "compiled_python_files": 35,
+  "gpu_release_check": {
+    "physical_gpu": 2,
+    "memory_mib": 1,
+    "utilization_percent": 0,
+    "compute_processes": []
+  },
+  "global_flags_after": {
+    "sched_schedstats": 0,
+    "RmProfilingAdminOnly": 1
+  }
+}

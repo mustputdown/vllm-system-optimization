@@ -1,0 +1,4 @@
+py-spy> Sampling process 49 times a second for 20 seconds. Press Control-C to exit.
+
+py-spy> Wrote raw flamegraph data to '/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/call_stacks/runs/20261210T163202Z/stacks.folded'. Samples: 1104 Errors: 103
+py-spy> You can use the flamegraph.pl script from https://github.com/brendangregg/flamegraph to generate a SVG

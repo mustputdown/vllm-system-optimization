@@ -1,0 +1,18 @@
+==WARNING== Could not deploy stock section files to "/HDD/users/fengangran/Documents/NVIDIA Nsight Compute/2021.3.1/Sections".
+Set the HOME environment variable to a writable directory.
+==WARNING== Using "/usr/lib/x86_64-linux-gnu/nsight-compute/target/linux-desktop-glibc_2_11_3-x64/../../sections" instead.
+==WARNING== See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#faq.
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 3261758 (/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/python3.12)
+Traceback (most recent call last):
+  File "/HDD/users/fengangran/hw/system_optimizer/microarchitecture/experiments/decode_profile/counter-probes/20261210T152347Z/gemm.py", line 2, in <module>
+    x=torch.ones((1024,1024),device="cuda",dtype=torch.bfloat16)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/__init__.py", line 372, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 36: API call is not supported in the installed CUDA driver
+==PROF== Disconnected from process 3261758
+==ERROR== The application returned an error code (1).
+==WARNING== No kernels were profiled.
+==WARNING== Profiling kernels launched by child processes requires the --target-processes all option.

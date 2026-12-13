@@ -1,0 +1,7 @@
+{
+  "gpu": "2",
+  "port": 18885,
+  "pid": 3369003,
+  "workloads_sha256": "53151f7cdd44bae362158d238abf8f0bfbea541f8b293a99860d5c7dfffd9960",
+  "performance_profiler": false
+}

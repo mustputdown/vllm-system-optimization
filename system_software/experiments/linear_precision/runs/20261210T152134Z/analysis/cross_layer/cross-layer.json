@@ -1,0 +1,207 @@
+{
+  "groups": [
+    {
+      "implementation": "BF16",
+      "perf_repeats": 4,
+      "model_loading_GiB": 14.2488,
+      "output_throughput": 2790.971648966525,
+      "p95_ttft_ms": 213.8812403951306,
+      "p95_tpot_ms": 49.62897826817337,
+      "p95_e2el_ms": 18028.505505848443,
+      "gsm8k_correct": 1195,
+      "gsm8k_n": 1319,
+      "gsm8k_accuracy": 0.9059893858984079,
+      "gsm8k_output_tokens_s": 2697.552400308867,
+      "gsm8k_duration_s": 108.02978283818811,
+      "raw_directory": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/linear_precision/runs/20261210T152134Z/raw/baseline_before",
+      "profile_kernel_busy_fraction": 0.9127607953319395,
+      "profile_categories": {
+        "Elementwise/norm/activation": 0.012655701068832985,
+        "Other": 0.013128434852062443,
+        "GEMM/GEMV": 0.9158406004903793,
+        "KV cache management": 0.0033051674300633195,
+        "Attention": 0.05507009615866193
+      }
+    },
+    {
+      "implementation": "W8A8 FP8",
+      "perf_repeats": 2,
+      "model_loading_GiB": 8.1377,
+      "output_throughput": 3103.7047992690527,
+      "p95_ttft_ms": 117.77235873742029,
+      "p95_tpot_ms": 23.722691558879106,
+      "p95_e2el_ms": 9954.030711611267,
+      "gsm8k_correct": 1172,
+      "gsm8k_n": 1319,
+      "gsm8k_accuracy": 0.88855193328279,
+      "gsm8k_output_tokens_s": 3694.1543871234353,
+      "gsm8k_duration_s": 79.74003496626392,
+      "raw_directory": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/linear_precision/runs/20261210T152134Z/raw/fp8_candidate",
+      "profile_kernel_busy_fraction": 0.8841127477719671,
+      "profile_categories": {
+        "Elementwise/norm/activation": 0.03462613199708897,
+        "Other": 0.0304566500906047,
+        "GEMM/GEMV": 0.8325989336694849,
+        "KV cache management": 0.005567649372167246,
+        "Attention": 0.09675063487065426
+      }
+    },
+    {
+      "implementation": "W8A16 Marlin",
+      "perf_repeats": 2,
+      "model_loading_GiB": 8.1396,
+      "output_throughput": 2868.9677504165907,
+      "p95_ttft_ms": 233.56570756295693,
+      "p95_tpot_ms": 55.477014343201745,
+      "p95_e2el_ms": 19343.15420804778,
+      "gsm8k_correct": 1198,
+      "gsm8k_n": 1319,
+      "gsm8k_accuracy": 0.9082638362395754,
+      "gsm8k_output_tokens_s": 3287.407888270395,
+      "gsm8k_duration_s": 89.31474583595991,
+      "raw_directory": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/linear_precision/runs/20261210T153850Z/raw/weight_only",
+      "profile_kernel_busy_fraction": 0.8820873437432433,
+      "profile_categories": {
+        "Elementwise/norm/activation": 0.01983804043737077,
+        "Other": 0.020474567097028544,
+        "GEMM/GEMV": 0.8609678122961775,
+        "KV cache management": 0.005434325961546489,
+        "Attention": 0.09328525420787676
+      }
+    }
+  ],
+  "own_process_metrics": [
+    {
+      "run": "20261210T152134Z",
+      "phase": "fp8_candidate",
+      "file": "rate-16_rep-2.metrics.jsonl",
+      "elapsed_s": 50.45395216438919,
+      "cpu_seconds_delta": 48.37000000000001,
+      "voluntary_context_switches_delta": 9255,
+      "involuntary_context_switches_delta": 337,
+      "average_cpu_cores": 0.9586959578984171,
+      "sum_process_rss_peak_bytes": 3494817792
+    },
+    {
+      "run": "20261210T152134Z",
+      "phase": "fp8_candidate",
+      "file": "rate-16_rep-1.metrics.jsonl",
+      "elapsed_s": 50.55250899400562,
+      "cpu_seconds_delta": 48.590000000000025,
+      "voluntary_context_switches_delta": 9072,
+      "involuntary_context_switches_delta": 320,
+      "average_cpu_cores": 0.9611788013481526,
+      "sum_process_rss_peak_bytes": 3493183488
+    },
+    {
+      "run": "20261210T152134Z",
+      "phase": "baseline_before",
+      "file": "rate-16_rep-2.metrics.jsonl",
+      "elapsed_s": 55.489720662124455,
+      "cpu_seconds_delta": 53.37,
+      "voluntary_context_switches_delta": 7185,
+      "involuntary_context_switches_delta": 112,
+      "average_cpu_cores": 0.9617997597243031,
+      "sum_process_rss_peak_bytes": 3194380288
+    },
+    {
+      "run": "20261210T152134Z",
+      "phase": "baseline_before",
+      "file": "rate-16_rep-1.metrics.jsonl",
+      "elapsed_s": 55.48790525319055,
+      "cpu_seconds_delta": 53.11,
+      "voluntary_context_switches_delta": 7319,
+      "involuntary_context_switches_delta": 143,
+      "average_cpu_cores": 0.9571455213106316,
+      "sum_process_rss_peak_bytes": 3192569856
+    },
+    {
+      "run": "20261210T152134Z",
+      "phase": "baseline_after",
+      "file": "rate-16_rep-2.metrics.jsonl",
+      "elapsed_s": 55.52538597211242,
+      "cpu_seconds_delta": 53.160000000000004,
+      "voluntary_context_switches_delta": 7413,
+      "involuntary_context_switches_delta": 128,
+      "average_cpu_cores": 0.9573999184210907,
+      "sum_process_rss_peak_bytes": 3193794560
+    },
+    {
+      "run": "20261210T152134Z",
+      "phase": "baseline_after",
+      "file": "rate-16_rep-1.metrics.jsonl",
+      "elapsed_s": 55.52038113307208,
+      "cpu_seconds_delta": 53.16,
+      "voluntary_context_switches_delta": 7416,
+      "involuntary_context_switches_delta": 141,
+      "average_cpu_cores": 0.9574862224483891,
+      "sum_process_rss_peak_bytes": 3192438784
+    },
+    {
+      "run": "20261210T153850Z",
+      "phase": "weight_only",
+      "file": "rate-16_rep-2.metrics.jsonl",
+      "elapsed_s": 50.47319646785036,
+      "cpu_seconds_delta": 51.19999999999998,
+      "user_cpu_seconds_delta": 49.910000000000004,
+      "system_cpu_seconds_delta": 1.290000000000001,
+      "minor_faults_delta": 110983,
+      "major_faults_delta": 0,
+      "voluntary_context_switches_delta": 7203,
+      "involuntary_context_switches_delta": 109,
+      "average_cpu_cores": 1.0143997920284793,
+      "sum_process_rss_peak_bytes": 3310039040
+    },
+    {
+      "run": "20261210T153850Z",
+      "phase": "weight_only",
+      "file": "rate-16_rep-1.metrics.jsonl",
+      "elapsed_s": 50.492415859829634,
+      "cpu_seconds_delta": 51.069999999999986,
+      "user_cpu_seconds_delta": 49.76,
+      "system_cpu_seconds_delta": 1.3100000000000005,
+      "minor_faults_delta": 99203,
+      "major_faults_delta": 0,
+      "voluntary_context_switches_delta": 7251,
+      "involuntary_context_switches_delta": 130,
+      "average_cpu_cores": 1.0114390276308776,
+      "sum_process_rss_peak_bytes": 3308515328
+    },
+    {
+      "run": "20261210T153850Z",
+      "phase": "baseline_after",
+      "file": "rate-16_rep-2.metrics.jsonl",
+      "elapsed_s": 55.54596418328583,
+      "cpu_seconds_delta": 53.24000000000001,
+      "user_cpu_seconds_delta": 51.870000000000005,
+      "system_cpu_seconds_delta": 1.3699999999999994,
+      "minor_faults_delta": 125021,
+      "major_faults_delta": 0,
+      "voluntary_context_switches_delta": 7159,
+      "involuntary_context_switches_delta": 106,
+      "average_cpu_cores": 0.9584854774385264,
+      "sum_process_rss_peak_bytes": 3193225216
+    },
+    {
+      "run": "20261210T153850Z",
+      "phase": "baseline_after",
+      "file": "rate-16_rep-1.metrics.jsonl",
+      "elapsed_s": 55.57051676418632,
+      "cpu_seconds_delta": 53.489999999999995,
+      "user_cpu_seconds_delta": 52.230000000000004,
+      "system_cpu_seconds_delta": 1.2599999999999998,
+      "minor_faults_delta": 161572,
+      "major_faults_delta": 0,
+      "voluntary_context_switches_delta": 7188,
+      "involuntary_context_switches_delta": 191,
+      "average_cpu_cores": 0.9625607806921248,
+      "sum_process_rss_peak_bytes": 3192340480
+    }
+  ],
+  "notes": [
+    "BF16 comparison mean uses first study before/after 4 runs; follow-up also has adjacent restored baseline.",
+    "GSM8K EOS output lengths differ; its token throughput is not identical-work speedup.",
+    "RSS sums may double-count shared pages; context switches from /proc/PID/status are leader-thread counters.",
+    "Kernel busy interval is not SM utilization; no successful GPU hardware counters were collected."
+  ]
+}

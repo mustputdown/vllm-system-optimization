@@ -1,0 +1,32 @@
+[
+  {
+    "phase": "baseline_before",
+    "token_budget": 2048,
+    "repeats": 2,
+    "output_throughput": 2756.0344544618024,
+    "output_throughput_std": 4.796526807165374,
+    "p95_ttft_ms": 492.27807143470267,
+    "p95_ttft_ms_std": 357.2282888522922,
+    "p95_tpot_ms": 55.16084181462004,
+    "p95_tpot_ms_std": 0.08861626571351956,
+    "p95_e2el_ms": 19518.505491840187,
+    "p95_e2el_ms_std": 85.21265971212085,
+    "preemptions": 0.0,
+    "preemptions_std": 0.0
+  },
+  {
+    "phase": "tokens_1024",
+    "token_budget": 1024,
+    "repeats": 2,
+    "output_throughput": 2736.668321212145,
+    "output_throughput_std": 32.36580325108927,
+    "p95_ttft_ms": 699.2581338738089,
+    "p95_ttft_ms_std": 295.1604497783486,
+    "p95_tpot_ms": 54.431382809350715,
+    "p95_tpot_ms_std": 0.3708789064335382,
+    "p95_e2el_ms": 19617.44469931582,
+    "p95_e2el_ms_std": 564.0372693265941,
+    "preemptions": 0.0,
+    "preemptions_std": 0.0
+  }
+]

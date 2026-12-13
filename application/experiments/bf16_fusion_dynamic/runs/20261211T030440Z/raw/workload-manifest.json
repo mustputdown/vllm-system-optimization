@@ -1,0 +1,27 @@
+{
+  "source_workloads": "application/experiments/bf16_matrix/workloads.json",
+  "source_sha256": "8621086dc791107ba55cb5d2c15f062214a731d81a596142adc573aa70f19520",
+  "seed": 20261209,
+  "workloads": {
+    "sharegpt512": {
+      "requests": 512,
+      "input_tokens": 106457,
+      "output_tokens": 118431
+    },
+    "decode1": {
+      "requests": 1,
+      "input_tokens": 256,
+      "output_tokens": 384
+    },
+    "decode32": {
+      "requests": 32,
+      "input_tokens": 8192,
+      "output_tokens": 12288
+    },
+    "decode64": {
+      "requests": 64,
+      "input_tokens": 16384,
+      "output_tokens": 24576
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "gpu_index": "4",
+  "model": "/HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-Instruct",
+  "dataset": "/HDD/users/fengangran/hw/system_optimizer/application/benchmark/prepared/sharegpt_baseline.json",
+  "seed": 20261209,
+  "dataset_sha256": "d7e2c8b31b181b60575b65f3de521010697fea24b4db60aeaf513b863554bfcf",
+  "port": 18880,
+  "requests_per_run": 512
+}

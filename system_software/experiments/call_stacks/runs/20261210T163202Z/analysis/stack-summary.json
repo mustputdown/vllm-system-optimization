@@ -1,0 +1,288 @@
+{
+  "observations": 1104,
+  "unique_stacks": 111,
+  "top_leaf_frames": [
+    [
+      "execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1733)",
+      837
+    ],
+    [
+      "run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/asyncio/runners.py:118)",
+      120
+    ],
+    [
+      "_worker (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/concurrent/futures/thread.py:90)",
+      10
+    ],
+    [
+      "__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_ops.py:1158)",
+      10
+    ],
+    [
+      "replay (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/cuda/graphs.py:88)",
+      6
+    ],
+    [
+      "send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py:542)",
+      5
+    ],
+    [
+      "model_dump_json (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/pydantic/main.py:604)",
+      4
+    ],
+    [
+      "commit_block_table (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/block_table.py:101)",
+      4
+    ],
+    [
+      "model_dump_json (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/pydantic/main.py:587)",
+      4
+    ],
+    [
+      "merge_async_iterators (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/utils/__init__.py:773)",
+      4
+    ],
+    [
+      "__init__ (<string>:3)",
+      3
+    ],
+    [
+      "_batch_encode_plus (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/transformers/tokenization_utils_fast.py:553)",
+      3
+    ],
+    [
+      "_send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/starlette/middleware/errors.py:161)",
+      3
+    ],
+    [
+      "send (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py:559)",
+      3
+    ],
+    [
+      "allocate_new_blocks (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_coordinator.py:96)",
+      3
+    ],
+    [
+      "_wrapfunc (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:57)",
+      3
+    ],
+    [
+      "allocate_slots (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_manager.py:233)",
+      3
+    ],
+    [
+      "__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/cuda_graph.py:192)",
+      2
+    ],
+    [
+      "call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830)",
+      2
+    ],
+    [
+      "make_stats (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:1060)",
+      2
+    ],
+    [
+      "check_stop (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/utils.py:35)",
+      2
+    ],
+    [
+      "_update_states (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:593)",
+      2
+    ],
+    [
+      "schedule (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:247)",
+      2
+    ],
+    [
+      "forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/models/qwen2.py:338)",
+      2
+    ],
+    [
+      "_update_request_with_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:941)",
+      2
+    ],
+    [
+      "update_from_output (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.py:816)",
+      2
+    ],
+    [
+      "send_wrapper (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/prometheus_fastapi_instrumentator/middleware.py:175)",
+      2
+    ],
+    [
+      "execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1646)",
+      2
+    ],
+    [
+      "_prepare_inputs (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:779)",
+      1
+    ],
+    [
+      "create_completion (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py:724)",
+      1
+    ]
+  ],
+  "top_inclusive_frames": [
+    [
+      "process 3330038:\"/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/python /HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/vllm serve /HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-Instruct --served-model-name qwen-baseline --host 127.0.0.1 --port 18880 --dtype bfloat16 --max-model-len 4096 --gpu-memory-utilization 0.9 --no-enable-prefix-caching --generation-config vllm --max-num-batched-tokens 2048\"",
+      1104
+    ],
+    [
+      "process 3330841:\"VLLM::EngineCore\"",
+      924
+    ],
+    [
+      "thread (3330841): MainThread",
+      922
+    ],
+    [
+      "<module> (<string>:1)",
+      919
+    ],
+    [
+      "_main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/spawn.py:135)",
+      919
+    ],
+    [
+      "_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/process.py:314)",
+      919
+    ],
+    [
+      "_process_engine_step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:745)",
+      919
+    ],
+    [
+      "run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/process.py:108)",
+      919
+    ],
+    [
+      "spawn_main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/multiprocessing/spawn.py:122)",
+      919
+    ],
+    [
+      "run_engine_core (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:693)",
+      919
+    ],
+    [
+      "run_busy_loop (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:720)",
+      919
+    ],
+    [
+      "step (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:288)",
+      895
+    ],
+    [
+      "execute_model_with_error_logging (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/engine/core.py:265)",
+      893
+    ],
+    [
+      "execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/executor/abstract.py:87)",
+      893
+    ],
+    [
+      "run_method (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/utils/__init__.py:3007)",
+      893
+    ],
+    [
+      "execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py:362)",
+      893
+    ],
+    [
+      "decorate_context (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/utils/_contextlib.py:116)",
+      893
+    ],
+    [
+      "collective_rpc (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/executor/uniproc_executor.py:58)",
+      893
+    ],
+    [
+      "execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1733)",
+      837
+    ],
+    [
+      "thread (3330038): MainThread",
+      163
+    ],
+    [
+      "run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/asyncio/runners.py:195)",
+      127
+    ],
+    [
+      "<module> (/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/vllm:10)",
+      127
+    ],
+    [
+      "cmd (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/cli/serve.py:50)",
+      127
+    ],
+    [
+      "run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/uvloop/__init__.py:96)",
+      127
+    ],
+    [
+      "run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/asyncio/runners.py:118)",
+      127
+    ],
+    [
+      "main (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/entrypoints/cli/main.py:54)",
+      127
+    ],
+    [
+      "_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1762)",
+      30
+    ],
+    [
+      "forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/models/qwen2.py:496)",
+      30
+    ],
+    [
+      "__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/compilation/decorators.py:279)",
+      30
+    ],
+    [
+      "execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1611)",
+      30
+    ],
+    [
+      "forward (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/model_executor/models/qwen2.py:338)",
+      30
+    ],
+    [
+      "_wrapped_call_impl (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/nn/modules/module.py:1751)",
+      30
+    ],
+    [
+      "_fn (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:838)",
+      28
+    ],
+    [
+      "call_wrapped (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:830)",
+      28
+    ],
+    [
+      "__call__ (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/torch/fx/graph_module.py:393)",
+      28
+    ],
+    [
+      "_bootstrap (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1032)",
+      19
+    ],
+    [
+      "_bootstrap_inner (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1075)",
+      19
+    ],
+    [
+      "execute_model (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py:1522)",
+      16
+    ],
+    [
+      "run (/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/threading.py:1012)",
+      15
+    ],
+    [
+      "thread (3331833): ThreadPoolExecutor-5_0",
+      13
+    ]
+  ]
+}

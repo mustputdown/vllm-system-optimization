@@ -1,0 +1,33 @@
+{
+  "seed": 20261210,
+  "source_sha256": "d7e2c8b31b181b60575b65f3de521010697fea24b4db60aeaf513b863554bfcf",
+  "derived": true,
+  "notes": "ShareGPT fixed seeded subset; other workloads synthetic token-length stress, repeated source IDs; not natural long-context quality data.",
+  "workloads": {
+    "sharegpt128": {
+      "count": 128,
+      "input_tokens": 24345,
+      "output_tokens": 28853,
+      "classes": [
+        "sharegpt"
+      ]
+    },
+    "decode64": {
+      "count": 64,
+      "input_tokens": 16384,
+      "output_tokens": 24576,
+      "classes": [
+        "decode"
+      ]
+    },
+    "phase_shift96": {
+      "count": 96,
+      "input_tokens": 54272,
+      "output_tokens": 31744,
+      "classes": [
+        "long_prefill",
+        "short_decode"
+      ]
+    }
+  }
+}

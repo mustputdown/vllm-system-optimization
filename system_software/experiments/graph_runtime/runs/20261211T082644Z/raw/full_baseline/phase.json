@@ -1,0 +1,5 @@
+{
+  "pairdot": false,
+  "bf16_tuned": false,
+  "full_graph_requested": true
+}

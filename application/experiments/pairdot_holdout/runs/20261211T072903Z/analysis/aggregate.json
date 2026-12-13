@@ -1,0 +1,32 @@
+[
+  {
+    "phase": "baseline_before",
+    "workload": "sharegpt_holdout128",
+    "repeats": 2,
+    "output_token_throughput": 1555.2563327966993,
+    "output_token_throughput_std": 0.2583906488350464,
+    "p95_ttft_ms": 121.84656807221467,
+    "p95_ttft_ms_std": 0.06612498088215123,
+    "p95_tpot_ms": 25.865533289598876,
+    "p95_tpot_ms_std": 0.09908305264861554,
+    "p95_e2e_ms": 9936.235647695135,
+    "p95_e2e_ms_std": 10.558087132436386,
+    "preemptions": 0.0,
+    "preemptions_std": 0.0
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "burst_holdout96",
+    "repeats": 2,
+    "output_token_throughput": 3197.226538802401,
+    "output_token_throughput_std": 2.6994253434041444,
+    "p95_ttft_ms": 1757.9288180568255,
+    "p95_ttft_ms_std": 30.695887356862528,
+    "p95_tpot_ms": 28.278411245749645,
+    "p95_tpot_ms_std": 0.04159992245477639,
+    "p95_e2e_ms": 7648.610724136233,
+    "p95_e2e_ms_std": 17.284900512994312,
+    "preemptions": 0.0,
+    "preemptions_std": 0.0
+  }
+]

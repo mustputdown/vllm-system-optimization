@@ -1,0 +1,45 @@
+132:             self.time_per_output_tokens_iter.append(tpot)
+133: 
+134:         req_stats.last_token_ts = engine_core_timestamp
+135: 
+136:     def update_from_events(self, req_id: str, events: list["EngineCoreEvent"],
+137:                            is_prefilling: bool, req_stats: RequestStateStats,
+138:                            lora_stats: Optional[LoRAStats]):
+139:         # Avoid circular dependency
+140:         from vllm.v1.engine import EngineCoreEventType
+141:         for event in events:
+142:             if event.type == EngineCoreEventType.QUEUED:
+143:                 req_stats.queued_ts = event.timestamp
+144:                 if lora_stats is not None:
+145:                     lora_stats.waiting_requests.add(req_id)
+146:             elif event.type == EngineCoreEventType.SCHEDULED:
+147:                 if req_stats.scheduled_ts == 0.0:  # ignore preemptions
+148:                     req_stats.scheduled_ts = event.timestamp
+149:                 LoRARequestStates.scheduled_request(lora_stats, req_id)
+150:             elif event.type == EngineCoreEventType.PREEMPTED:
+151:                 self.num_preempted_reqs += 1
+152:                 LoRARequestStates.preempted_request(lora_stats, req_id)
+153: 
+154:     def update_from_finished_request(self, finish_reason: "FinishReason",
+155:                                      num_prompt_tokens: int,
+156:                                      max_tokens_param: Optional[int],
+157:                                      req_stats: RequestStateStats):
+158:         e2e_latency = self._time_since(req_stats.arrival_time)
+159: 
+160:         # Queued interval is from first QUEUED event to first SCHEDULED
+161:         queued_time = req_stats.scheduled_ts - req_stats.queued_ts
+162: 
+163:         # Prefill interval is from first SCHEDULED to first NEW_TOKEN
+164:         # Any preemptions during prefill is included in the interval
+165:         prefill_time = req_stats.first_token_ts - req_stats.scheduled_ts
+166: 
+167:         # Decode interval is from first NEW_TOKEN to last NEW_TOKEN
+168:         # Any preemptions during decode are included
+169:         decode_time = req_stats.last_token_ts - req_stats.first_token_ts
+170: 
+171:         # Inference interval is from first SCHEDULED to last NEW_TOKEN
+172:         # Any preemptions during prefill or decode are included
+173:         inference_time = req_stats.last_token_ts - req_stats.scheduled_ts
+174: 
+175:         finished_req = \
+176:             FinishedRequestStats(finish_reason=finish_reason,

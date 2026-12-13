@@ -1,0 +1,63 @@
+{
+  "checks": 324,
+  "all_passed": true,
+  "bf16_vocab152064_sampler_timings": [
+    {
+      "batch": 1,
+      "baseline": 0.03078144073486328,
+      "patched": 0.023019518852233887,
+      "local_speedup": 1.3371887106961036
+    },
+    {
+      "batch": 32,
+      "baseline": 0.03121023893356323,
+      "patched": 0.023098878860473633,
+      "local_speedup": 1.351158171878619
+    },
+    {
+      "batch": 128,
+      "baseline": 0.1599078369140625,
+      "patched": 0.025924479961395262,
+      "local_speedup": 6.168217729041621
+    }
+  ],
+  "text_agreement": [
+    {
+      "phase": "baseline_before",
+      "repeat": 1,
+      "n": 512,
+      "exact_matches": 512
+    },
+    {
+      "phase": "baseline_before",
+      "repeat": 2,
+      "n": 512,
+      "exact_matches": 184
+    },
+    {
+      "phase": "source_fastpath",
+      "repeat": 1,
+      "n": 512,
+      "exact_matches": 175
+    },
+    {
+      "phase": "source_fastpath",
+      "repeat": 2,
+      "n": 512,
+      "exact_matches": 171
+    },
+    {
+      "phase": "baseline_after",
+      "repeat": 1,
+      "n": 512,
+      "exact_matches": 170
+    },
+    {
+      "phase": "baseline_after",
+      "repeat": 2,
+      "n": 512,
+      "exact_matches": 156
+    }
+  ],
+  "interpretation": "Same-logits GPU differential tests establish local equivalence. Dynamic-batch full texts differ even among unchanged baselines, so do not claim full-run bitwise reproducibility or blame every text change on this patch."
+}

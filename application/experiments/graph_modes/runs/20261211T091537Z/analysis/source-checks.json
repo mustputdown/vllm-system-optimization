@@ -1,0 +1,7 @@
+{
+  "origin": "recorded verification from the original analysis",
+  "original_summary_sha256": "a4bd875de86062be8ab3c5e6558270642fd0dc8fa311454de9c3d0f04d8345cb",
+  "checks": {
+    "installed_worker_runner_graph_source_unchanged": true
+  }
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "phase": "baseline_before",
+    "file": "sharegpt512-rep1.json",
+    "exact_text_matches": 512,
+    "requests": 512
+  },
+  {
+    "phase": "baseline_before",
+    "file": "sharegpt512-rep2.json",
+    "exact_text_matches": 177,
+    "requests": 512
+  },
+  {
+    "phase": "lt_only",
+    "file": "sharegpt512-rep1.json",
+    "exact_text_matches": 167,
+    "requests": 512
+  },
+  {
+    "phase": "lt_only",
+    "file": "sharegpt512-rep2.json",
+    "exact_text_matches": 153,
+    "requests": 512
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "sharegpt512-rep1.json",
+    "exact_text_matches": 165,
+    "requests": 512
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "sharegpt512-rep2.json",
+    "exact_text_matches": 157,
+    "requests": 512
+  },
+  {
+    "phase": "combined",
+    "file": "sharegpt512-rep1.json",
+    "exact_text_matches": 167,
+    "requests": 512
+  },
+  {
+    "phase": "combined",
+    "file": "sharegpt512-rep2.json",
+    "exact_text_matches": 167,
+    "requests": 512
+  },
+  {
+    "phase": "combined",
+    "file": "sharegpt512-rep3.json",
+    "exact_text_matches": 148,
+    "requests": 512
+  },
+  {
+    "phase": "baseline_after",
+    "file": "sharegpt512-rep1.json",
+    "exact_text_matches": 187,
+    "requests": 512
+  },
+  {
+    "phase": "baseline_after",
+    "file": "sharegpt512-rep2.json",
+    "exact_text_matches": 182,
+    "requests": 512
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode1-rep1.json",
+    "exact_text_matches": 1,
+    "requests": 1
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode1-rep2.json",
+    "exact_text_matches": 1,
+    "requests": 1
+  },
+  {
+    "phase": "lt_only",
+    "file": "decode1-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 1
+  },
+  {
+    "phase": "lt_only",
+    "file": "decode1-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 1
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "decode1-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 1
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "decode1-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 1
+  },
+  {
+    "phase": "combined",
+    "file": "decode1-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 1
+  },
+  {
+    "phase": "combined",
+    "file": "decode1-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 1
+  },
+  {
+    "phase": "combined",
+    "file": "decode1-rep3.json",
+    "exact_text_matches": 0,
+    "requests": 1
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode1-rep1.json",
+    "exact_text_matches": 1,
+    "requests": 1
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode1-rep2.json",
+    "exact_text_matches": 1,
+    "requests": 1
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode32-rep1.json",
+    "exact_text_matches": 32,
+    "requests": 32
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode32-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "lt_only",
+    "file": "decode32-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "lt_only",
+    "file": "decode32-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "decode32-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "decode32-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "combined",
+    "file": "decode32-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "combined",
+    "file": "decode32-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "combined",
+    "file": "decode32-rep3.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode32-rep1.json",
+    "exact_text_matches": 32,
+    "requests": 32
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode32-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 32
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 64,
+    "requests": 64
+  },
+  {
+    "phase": "baseline_before",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "lt_only",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "lt_only",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "pairdot_only",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "combined",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "combined",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "combined",
+    "file": "decode64-rep3.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode64-rep1.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  },
+  {
+    "phase": "baseline_after",
+    "file": "decode64-rep2.json",
+    "exact_text_matches": 0,
+    "requests": 64
+  }
+]

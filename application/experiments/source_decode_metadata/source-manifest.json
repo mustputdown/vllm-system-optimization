@@ -1,0 +1,6 @@
+{
+  "version": "0.10.1",
+  "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py",
+  "baseline_sha256": "04a0d9e185080b88ecff24e716110bb7e01c3ddfc4567ec77ca8270614df82fa",
+  "patched_sha256": "6aa77deb9fc88530917eb58c2f989b2de62f468716c09acb3ce73bf0cb4be5ee"
+}

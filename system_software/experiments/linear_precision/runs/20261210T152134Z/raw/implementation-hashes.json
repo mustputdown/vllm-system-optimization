@@ -1,0 +1,4 @@
+{
+  "model_executor/layers/quantization/fp8.py": "09bf2b937e5b23454149eb38732050203c99225a22b313b8123000c2242280ef",
+  "model_executor/layers/quantization/utils/w8a8_utils.py": "ea26a80d22b17bf98deea4b0f7e3adbb46a5a97179952e859ccc8a0d2532f416"
+}

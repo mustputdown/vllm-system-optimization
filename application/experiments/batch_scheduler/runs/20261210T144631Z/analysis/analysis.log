@@ -1,0 +1,20 @@
+# 批处理调度对照结果
+
+各列为每轮对应统计量均值，p95不是合并请求后的p95。
+
+| 阶段 | Token预算 | 轮数 | 输出 token/s | TTFT p95 ms | TPOT p95 ms | E2EL p95 ms | 抢占/轮 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| baseline_before | 2048 | 2 | 2778.9 | 221.0 | 52.20 | 18595 | 0.0 |
+| tokens_1024 | 1024 | 2 | 2771.6 | 250.1 | 52.88 | 18759 | 0.0 |
+| tokens_4096 | 4096 | 2 | 2770.0 | 228.2 | 53.71 | 19066 | 0.0 |
+| baseline_after | 2048 | 2 | 2771.7 | 228.6 | 53.54 | 18927 | 0.0 |
+
+相对前后基线合并均值的变化：
+
+1024: output_throughput -0.1%, p95_ttft_ms +11.3%, p95_tpot_ms +0.0%, p95_e2el_ms -0.0%
+
+4096: output_throughput -0.2%, p95_ttft_ms +1.5%, p95_tpot_ms +1.6%, p95_e2el_ms +1.6%
+
+校验：`{"runs": 8, "completed_requests": 4096, "all_length_checks_passed": true, "all_stage_counts_valid": true, "preemptions": 0.0, "sampling_errors": 0}`
+
+无业务SLO时保留多指标权衡；小幅差异需结合前后基线漂移和重复间标准差解释。Profiler未启用，结果只适用于此固定负载与配置。

@@ -1,0 +1,149 @@
+[
+  {
+    "batch": 1,
+    "input_tokens": 256,
+    "output_tokens_per_request": 384,
+    "profile": false,
+    "duration_s": 6.2185773542150855,
+    "output_token_throughput": 61.75045804322375,
+    "capture_window": {},
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "performance-batch-1_rep-1",
+    "validated": true
+  },
+  {
+    "batch": 1,
+    "input_tokens": 256,
+    "output_tokens_per_request": 384,
+    "profile": false,
+    "duration_s": 6.22617906704545,
+    "output_token_throughput": 61.67506521495246,
+    "capture_window": {},
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "performance-batch-1_rep-2",
+    "validated": true
+  },
+  {
+    "batch": 32,
+    "input_tokens": 256,
+    "output_tokens_per_request": 384,
+    "profile": false,
+    "duration_s": 8.203606217168272,
+    "output_token_throughput": 1497.8778447805096,
+    "capture_window": {},
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "performance-batch-32_rep-1",
+    "validated": true
+  },
+  {
+    "batch": 32,
+    "input_tokens": 256,
+    "output_tokens_per_request": 384,
+    "profile": false,
+    "duration_s": 8.199561626650393,
+    "output_token_throughput": 1498.616701661376,
+    "capture_window": {},
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "performance-batch-32_rep-2",
+    "validated": true
+  },
+  {
+    "batch": 128,
+    "input_tokens": 256,
+    "output_tokens_per_request": 384,
+    "profile": false,
+    "duration_s": 12.780368034727871,
+    "output_token_throughput": 3845.8986365995193,
+    "capture_window": {},
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "performance-batch-128_rep-1",
+    "validated": true
+  },
+  {
+    "batch": 128,
+    "input_tokens": 256,
+    "output_tokens_per_request": 384,
+    "profile": false,
+    "duration_s": 12.77206550212577,
+    "output_token_throughput": 3848.398678492464,
+    "capture_window": {},
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "performance-batch-128_rep-2",
+    "validated": true
+  },
+  {
+    "batch": 1,
+    "input_tokens": 256,
+    "output_tokens_per_request": 1024,
+    "profile": true,
+    "duration_s": 46.8722216039896,
+    "output_token_throughput": 21.846628236474302,
+    "capture_window": {
+      "completed_before_start": 0,
+      "start_request_wall_s": 1796836738.7723591,
+      "start_ack_wall_s": 1796836738.8347476,
+      "stop_request_wall_s": 1796836741.8357158,
+      "completed_before_stop": 0,
+      "stop_ack_wall_s": 1796836771.983365
+    },
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "profile-batch-1_rep-1",
+    "validated": true,
+    "trace_files": [
+      "traces/batch-1/4090_2269646.1796836743257942963.pt.trace.json.gz"
+    ]
+  },
+  {
+    "batch": 32,
+    "input_tokens": 256,
+    "output_tokens_per_request": 1024,
+    "profile": true,
+    "duration_s": 53.596600075252354,
+    "output_token_throughput": 611.3820644218488,
+    "capture_window": {
+      "completed_before_start": 0,
+      "start_request_wall_s": 1796836790.451424,
+      "start_ack_wall_s": 1796836791.0284462,
+      "stop_request_wall_s": 1796836794.0286403,
+      "completed_before_stop": 0,
+      "stop_ack_wall_s": 1796836825.7149074
+    },
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "profile-batch-32_rep-1",
+    "validated": true,
+    "trace_files": [
+      "traces/batch-32/4090_2269646.1796836795441519896.pt.trace.json.gz"
+    ]
+  },
+  {
+    "batch": 128,
+    "input_tokens": 256,
+    "output_tokens_per_request": 384,
+    "profile": true,
+    "duration_s": 37.75281684938818,
+    "output_token_throughput": 1301.9425860615365,
+    "capture_window": {
+      "completed_before_start": 0,
+      "start_request_wall_s": 1796836850.609776,
+      "start_ack_wall_s": 1796836851.1796706,
+      "stop_request_wall_s": 1796836854.1800992,
+      "completed_before_stop": 0,
+      "stop_ack_wall_s": 1796836878.5359273
+    },
+    "pure_decode_capture": true,
+    "preemptions": 0.0,
+    "label": "profile-batch-128_rep-1",
+    "validated": true,
+    "trace_files": [
+      "traces/batch-128/4090_2269646.1796836855303448591.pt.trace.json.gz"
+    ]
+  }
+]

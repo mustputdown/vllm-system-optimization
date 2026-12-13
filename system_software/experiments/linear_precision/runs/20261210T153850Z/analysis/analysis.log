@@ -1,0 +1,21 @@
+# 系统软件线性精度对照结果
+
+各列为每轮对应统计量均值，p95不是合并请求后的p95；baseline_reference_before若存在来自显式记录的前次同卡恢复基线，未伪装成新测量。
+
+| 阶段 | Token预算 | 轮数 | 输出 token/s | TTFT p95 ms | TPOT p95 ms | E2EL p95 ms | 抢占/轮 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| baseline_reference_before | 2048 | 2 | 2791.6 | 215.5 | 49.67 | 18044 | 0.0 |
+| weight_only | 2048 | 2 | 2869.0 | 233.6 | 55.48 | 19343 | 0.0 |
+| baseline_after | 2048 | 2 | 2790.1 | 210.4 | 49.68 | 18041 | 0.0 |
+
+相对前后基线合并均值的变化：
+
+2048: output_throughput +2.8%, p95_ttft_ms +9.7%, p95_tpot_ms +11.7%, p95_e2el_ms +7.2%
+
+校验：`{"runs": 4, "new_completed_requests": 2048, "reference_rows": 2, "completed_requests_in_comparison": 3072, "all_length_checks_passed": true, "all_stage_counts_valid": true, "preemptions": 0.0, "sampling_errors": 0}`
+
+无业务SLO时保留多指标权衡；小幅差异需结合前后基线漂移和重复间标准差解释。Profiler未启用，结果只适用于此固定负载与配置。
+
+完整GSM8K配对质量结果：`{"baseline_accuracy": 0.9059893858984079, "fp8_accuracy": 0.9082638362395754, "paired_delta": 0.002274450341167551, "paired_bootstrap_95": [-0.0075815011372251705, 0.012130401819560273], "baseline_format_failures": 16, "fp8_format_failures": 14, "baseline_length_finishes": 11, "fp8_length_finishes": 5, "gsm8k_baseline_token_throughput": 2697.552400308867, "gsm8k_fp8_token_throughput": 3287.407888270395}`
+
+精度容忍度未由用户定义，不自动采用FP8作为默认精度；区间仅反映本测试集题目重采样。

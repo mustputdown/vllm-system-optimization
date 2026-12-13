@@ -1,0 +1,31 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt128",
+    "decode64",
+    "phase_shift96"
+  ],
+  "reference_run": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/numa_vllm/runs/20261210T171520Z",
+  "reference_phase": "numa_restore",
+  "phases": [
+    {
+      "name": "fp8_tensor",
+      "budget": 2048,
+      "quantization": "fp8",
+      "quality": true
+    },
+    {
+      "name": "fp8_channel",
+      "budget": 2048,
+      "quantization": "fp8",
+      "channel_fp8": true,
+      "quality": true
+    },
+    {
+      "name": "bf16_restore",
+      "budget": 2048,
+      "quality": true
+    }
+  ]
+}

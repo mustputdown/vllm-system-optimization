@@ -1,0 +1,378 @@
+{
+  "application/adaptive_scheduler": {
+    "path": "application/experiments/adaptive_scheduler",
+    "purpose": "两版动态预算调度",
+    "steps": [
+      "validate.py",
+      "validate_balanced.py"
+    ],
+    "instructions": "application/experiments/adaptive_scheduler/README.md",
+    "kind": "experiment"
+  },
+  "application/baseline": {
+    "path": "application/experiments/baseline",
+    "purpose": "基础基准",
+    "steps": [
+      "run.sh",
+      "summarize.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/baseline/README.md",
+    "kind": "experiment"
+  },
+  "application/batch_scheduler": {
+    "path": "application/experiments/batch_scheduler",
+    "purpose": "固定调度预算对照",
+    "steps": [
+      "analyze.py",
+      "run.py"
+    ],
+    "instructions": "application/experiments/batch_scheduler/README.md",
+    "kind": "experiment"
+  },
+  "application/bf16_fusion": {
+    "path": "application/experiments/bf16_fusion",
+    "purpose": "两版融合的性能与质量",
+    "steps": [
+      "analyze.py",
+      "finalize.py",
+      "plot.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "application/experiments/bf16_fusion/README.md",
+    "kind": "experiment"
+  },
+  "application/bf16_fusion_dynamic": {
+    "path": "application/experiments/bf16_fusion_dynamic",
+    "purpose": "第二版融合对照",
+    "steps": [
+      "analyze.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "application/experiments/bf16_fusion_dynamic/README.md",
+    "kind": "experiment"
+  },
+  "application/bf16_matrix": {
+    "path": "application/experiments/bf16_matrix",
+    "purpose": "BF16库算法专项",
+    "steps": [
+      "analyze.py",
+      "plot.py",
+      "prepare.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "application/experiments/bf16_matrix/README.md",
+    "kind": "experiment"
+  },
+  "application/graph_modes": {
+    "path": "application/experiments/graph_modes",
+    "purpose": "分段/完整图正式对照",
+    "steps": [
+      "analyze.py",
+      "prepare_analysis.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "application/experiments/graph_modes/README.md",
+    "kind": "experiment"
+  },
+  "application/kv_capacity": {
+    "path": "application/experiments/kv_capacity",
+    "purpose": "KV容量因果对照",
+    "steps": [
+      "analyze.py",
+      "run.py"
+    ],
+    "instructions": "application/experiments/kv_capacity/README.md",
+    "kind": "experiment"
+  },
+  "application/load_sweep": {
+    "path": "application/experiments/load_sweep",
+    "purpose": "负载扫描",
+    "steps": [
+      "analyze.py",
+      "run.py"
+    ],
+    "instructions": "application/experiments/load_sweep/README.md",
+    "kind": "experiment"
+  },
+  "application/matrix_census": {
+    "path": "application/experiments/matrix_census",
+    "purpose": "真实M/CPU/GPU标记与overlay",
+    "steps": [
+      "build.py"
+    ],
+    "instructions": "application/experiments/matrix_census/README.md",
+    "kind": "experiment"
+  },
+  "application/pairdot": {
+    "path": "application/experiments/pairdot",
+    "purpose": "四方案消融与质量",
+    "steps": [
+      "analyze.py",
+      "finalize.py",
+      "plot.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "application/experiments/pairdot/README.md",
+    "kind": "experiment"
+  },
+  "application/pairdot_holdout": {
+    "path": "application/experiments/pairdot_holdout",
+    "purpose": "独立请求验证",
+    "steps": [
+      "analyze.py",
+      "prepare.py",
+      "run.py"
+    ],
+    "instructions": "application/experiments/pairdot_holdout/README.md",
+    "kind": "experiment"
+  },
+  "application/runtime_policies": {
+    "path": "application/experiments/runtime_policies",
+    "purpose": "静态/动态预算及页表服务对照",
+    "steps": [
+      "analyze.py",
+      "analyze_controller.py",
+      "audit.py",
+      "finalize.py",
+      "plot.py",
+      "prepare.py",
+      "quality_run.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "application/experiments/runtime_policies/README.md",
+    "kind": "experiment"
+  },
+  "application/source_bf16_fusion": {
+    "path": "application/experiments/source_bf16_fusion",
+    "purpose": "旧融合与动态激活",
+    "steps": [
+      "build.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/source_bf16_fusion/README.md",
+    "kind": "experiment"
+  },
+  "application/source_bf16_fusion_dynamic": {
+    "path": "application/experiments/source_bf16_fusion_dynamic",
+    "purpose": "动态激活修正",
+    "steps": [
+      "build.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/source_bf16_fusion_dynamic/README.md",
+    "kind": "experiment"
+  },
+  "application/source_bf16_gemm": {
+    "path": "application/experiments/source_bf16_gemm",
+    "purpose": "cuBLASLt接入与旧融合kernel",
+    "steps": [
+      "build.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/source_bf16_gemm/README.md",
+    "kind": "experiment"
+  },
+  "application/source_bf16_pairdot": {
+    "path": "application/experiments/source_bf16_pairdot",
+    "purpose": "成对单dot源码与路由",
+    "steps": [
+      "build.py",
+      "prepare_analysis.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/source_bf16_pairdot/README.md",
+    "kind": "experiment"
+  },
+  "application/source_block_table": {
+    "path": "application/experiments/source_block_table",
+    "purpose": "脏行同步源码",
+    "steps": [
+      "build.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/source_block_table/README.md",
+    "kind": "experiment"
+  },
+  "application/source_decode_metadata": {
+    "path": "application/experiments/source_decode_metadata",
+    "purpose": "decode元数据源码",
+    "steps": [
+      "build.py",
+      "prepare_analysis.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/source_decode_metadata/README.md",
+    "kind": "experiment"
+  },
+  "application/source_sampler": {
+    "path": "application/experiments/source_sampler",
+    "purpose": "greedy采样源码",
+    "steps": [
+      "analyze.py",
+      "audit.py",
+      "build.py",
+      "prepare_analysis.py",
+      "run.py",
+      "validate.py"
+    ],
+    "instructions": "application/experiments/source_sampler/README.md",
+    "kind": "experiment"
+  },
+  "system_software/bf16_cublaslt": {
+    "path": "system_software/experiments/bf16_cublaslt",
+    "purpose": "原生库绑定与算法路由",
+    "steps": [],
+    "instructions": "system_software/experiments/bf16_cublaslt/README.md",
+    "kind": "implementation or mechanism component"
+  },
+  "system_software/bf16_fusion": {
+    "path": "system_software/experiments/bf16_fusion",
+    "purpose": "实际编译激活语义",
+    "steps": [
+      "analyze.py"
+    ],
+    "instructions": "system_software/experiments/bf16_fusion/README.md",
+    "kind": "experiment"
+  },
+  "system_software/call_stacks": {
+    "path": "system_software/experiments/call_stacks",
+    "purpose": "自身进程调用栈",
+    "steps": [
+      "prepare_analysis.py",
+      "render.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "system_software/experiments/call_stacks/README.md",
+    "kind": "experiment"
+  },
+  "system_software/graph_runtime": {
+    "path": "system_software/experiments/graph_runtime",
+    "purpose": "图粒度/分配/提交诊断",
+    "steps": [
+      "analyze.py",
+      "cache_probe.py",
+      "prepare_analysis.py",
+      "run.py"
+    ],
+    "instructions": "system_software/experiments/graph_runtime/README.md",
+    "kind": "experiment"
+  },
+  "system_software/linear_precision": {
+    "path": "system_software/experiments/linear_precision",
+    "purpose": "BF16/FP8/Marlin与质量",
+    "steps": [
+      "analyze.py",
+      "prepare_analysis.py",
+      "prepare_followup.py",
+      "run.py",
+      "summarize_layers.py"
+    ],
+    "instructions": "system_software/experiments/linear_precision/README.md",
+    "kind": "experiment"
+  },
+  "system_software/matrix_runtime": {
+    "path": "system_software/experiments/matrix_runtime",
+    "purpose": "CPU运行时分析入口",
+    "steps": [],
+    "instructions": "system_software/experiments/matrix_runtime/README.md",
+    "kind": "implementation or mechanism component"
+  },
+  "system_software/numa_transfer": {
+    "path": "system_software/experiments/numa_transfer",
+    "purpose": "进程NUMA传输校准",
+    "steps": [
+      "analyze.py",
+      "run.py"
+    ],
+    "instructions": "system_software/experiments/numa_transfer/README.md",
+    "kind": "experiment"
+  },
+  "system_software/numa_vllm": {
+    "path": "system_software/experiments/numa_vllm",
+    "purpose": "完整服务CPU亲和性",
+    "steps": [
+      "analyze.py",
+      "prepare.py",
+      "run.py"
+    ],
+    "instructions": "system_software/experiments/numa_vllm/README.md",
+    "kind": "experiment"
+  },
+  "system_software/source_channel_fp8": {
+    "path": "system_software/experiments/source_channel_fp8",
+    "purpose": "FP8逐通道源码",
+    "steps": [
+      "analyze.py",
+      "build.py",
+      "plot.py",
+      "run.py",
+      "summarize.py",
+      "validate_gpu.py"
+    ],
+    "instructions": "system_software/experiments/source_channel_fp8/README.md",
+    "kind": "experiment"
+  },
+  "microarchitecture/bf16_gemm": {
+    "path": "microarchitecture/experiments/bf16_gemm",
+    "purpose": "真实权重BF16算法/融合筛选",
+    "steps": [
+      "analyze_launches.py",
+      "autotune.py",
+      "fusion_ablation.py",
+      "fusion_screen.py",
+      "lt_probe.py",
+      "precision.py",
+      "prepare_analysis.py",
+      "profile_service.py",
+      "screen.py"
+    ],
+    "instructions": "microarchitecture/experiments/bf16_gemm/README.md",
+    "kind": "experiment"
+  },
+  "microarchitecture/block_table_transfer": {
+    "path": "microarchitecture/experiments/block_table_transfer",
+    "purpose": "同步次数/数据量消融",
+    "steps": [
+      "prepare_analysis.py",
+      "run.py"
+    ],
+    "instructions": "microarchitecture/experiments/block_table_transfer/README.md",
+    "kind": "experiment"
+  },
+  "microarchitecture/decode_profile": {
+    "path": "microarchitecture/experiments/decode_profile",
+    "purpose": "GPU时间线/带宽/GEMM校准",
+    "steps": [
+      "analyze.py",
+      "calibrate.py",
+      "compare.py",
+      "counter_probe.py",
+      "marlin_microbench.py",
+      "precision_microbench.py",
+      "run.py"
+    ],
+    "instructions": "microarchitecture/experiments/decode_profile/README.md",
+    "kind": "experiment"
+  },
+  "microarchitecture/matrix_coverage": {
+    "path": "microarchitecture/experiments/matrix_coverage",
+    "purpose": "真实形状时间覆盖与pairdot筛选",
+    "steps": [
+      "analyze.py",
+      "cpu_analysis.py",
+      "pairdot_screen.py",
+      "run.py",
+      "summarize.py"
+    ],
+    "instructions": "microarchitecture/experiments/matrix_coverage/README.md",
+    "kind": "experiment"
+  }
+}

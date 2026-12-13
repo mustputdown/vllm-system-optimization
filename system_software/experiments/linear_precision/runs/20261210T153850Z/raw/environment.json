@@ -1,0 +1,8 @@
+{
+  "gpu": "4",
+  "port": 18881,
+  "model": "/HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-Instruct",
+  "dataset": "/HDD/users/fengangran/hw/system_optimizer/application/data/prepared/sharegpt_baseline.json",
+  "dataset_sha256": "d7e2c8b31b181b60575b65f3de521010697fea24b4db60aeaf513b863554bfcf",
+  "pid": 3282291
+}

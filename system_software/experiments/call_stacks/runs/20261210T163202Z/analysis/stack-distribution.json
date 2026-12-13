@@ -1,0 +1,842 @@
+{
+  "root": {
+    "n": 924,
+    "children": {
+      "step [core:288]": {
+        "n": 895,
+        "children": {
+          "execute_model_with_error_logging [core:265]": {
+            "n": 893,
+            "children": {
+              "execute_model [abstract:87]": {
+                "n": 893,
+                "children": {
+                  "collective_rpc [uniproc_executor:58]": {
+                    "n": 893,
+                    "children": {
+                      "run_method [__init__:3007]": {
+                        "n": 893,
+                        "children": {
+                          "decorate_context [_contextlib:116]": {
+                            "n": 893,
+                            "children": {
+                              "execute_model [gpu_worker:362]": {
+                                "n": 893,
+                                "children": {
+                                  "decorate_context [_contextlib:116]": {
+                                    "n": 893,
+                                    "children": {
+                                      "execute_model [gpu_model_runner:1522]": {
+                                        "n": 16,
+                                        "children": {
+                                          "_prepare_inputs [gpu_model_runner:779]": {
+                                            "n": 1,
+                                            "children": {}
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:752]": {
+                                            "n": 1,
+                                            "children": {
+                                              "compute_slot_mapping [block_table:158]": {
+                                                "n": 1,
+                                                "children": {
+                                                  "compute_slot_mapping [block_table:93]": {
+                                                    "n": 1,
+                                                    "children": {}
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:803]": {
+                                            "n": 1,
+                                            "children": {}
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:708]": {
+                                            "n": 5,
+                                            "children": {
+                                              "refresh_metadata [gpu_input_batch:637]": {
+                                                "n": 1,
+                                                "children": {
+                                                  "_make_sampling_metadata [gpu_input_batch:691]": {
+                                                    "n": 1,
+                                                    "children": {}
+                                                  }
+                                                }
+                                              },
+                                              "commit_block_table [block_table:162]": {
+                                                "n": 4,
+                                                "children": {
+                                                  "commit_block_table [block_table:101]": {
+                                                    "n": 4,
+                                                    "children": {}
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:742]": {
+                                            "n": 1,
+                                            "children": {
+                                              "_get_cumsum_and_arange [gpu_model_runner:688]": {
+                                                "n": 1,
+                                                "children": {
+                                                  "cumsum [fromnumeric:2955]": {
+                                                    "n": 1,
+                                                    "children": {
+                                                      "_wrapfunc [fromnumeric:57]": {
+                                                        "n": 1,
+                                                        "children": {}
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:747]": {
+                                            "n": 2,
+                                            "children": {
+                                              "_get_cumsum_and_arange [gpu_model_runner:688]": {
+                                                "n": 1,
+                                                "children": {
+                                                  "repeat [fromnumeric:506]": {
+                                                    "n": 1,
+                                                    "children": {
+                                                      "_wrapfunc [fromnumeric:57]": {
+                                                        "n": 1,
+                                                        "children": {}
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:723]": {
+                                            "n": 3,
+                                            "children": {
+                                              "repeat [fromnumeric:506]": {
+                                                "n": 1,
+                                                "children": {}
+                                              },
+                                              "_get_cumsum_and_arange [gpu_model_runner:681]": {
+                                                "n": 2,
+                                                "children": {
+                                                  "cumsum [fromnumeric:2955]": {
+                                                    "n": 1,
+                                                    "children": {}
+                                                  },
+                                                  "_wrapfunc [fromnumeric:57]": {
+                                                    "n": 1,
+                                                    "children": {}
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:754]": {
+                                            "n": 1,
+                                            "children": {
+                                              "commit_slot_mapping [block_table:166]": {
+                                                "n": 1,
+                                                "children": {
+                                                  "compute_slot_mapping [block_table:95]": {
+                                                    "n": 1,
+                                                    "children": {}
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "_prepare_inputs [gpu_model_runner:876]": {
+                                            "n": 1,
+                                            "children": {}
+                                          }
+                                        }
+                                      },
+                                      "execute_model [gpu_model_runner:1611]": {
+                                        "n": 30,
+                                        "children": {
+                                          "_wrapped_call_impl [module:1751]": {
+                                            "n": 30,
+                                            "children": {
+                                              "_call_impl [module:1762]": {
+                                                "n": 30,
+                                                "children": {
+                                                  "forward [qwen2:496]": {
+                                                    "n": 30,
+                                                    "children": {
+                                                      "__call__ [decorators:279]": {
+                                                        "n": 30,
+                                                        "children": {
+                                                          "forward [qwen2:338]": {
+                                                            "n": 30,
+                                                            "children": {
+                                                              "_wrapped_call_impl [module:1751]": {
+                                                                "n": 28,
+                                                                "children": {
+                                                                  "_call_impl [module:1762]": {
+                                                                    "n": 28,
+                                                                    "children": {
+                                                                      "_fn [eval_frame:838]": {
+                                                                        "n": 28,
+                                                                        "children": {
+                                                                          "call_wrapped [graph_module:830]": {
+                                                                            "n": 28,
+                                                                            "children": {
+                                                                              "__call__ [graph_module:393]": {
+                                                                                "n": 28,
+                                                                                "children": {
+                                                                                  "_wrapped_call_impl [module:1751]": {
+                                                                                    "n": 28,
+                                                                                    "children": {
+                                                                                      "_call_impl [module:1762]": {
+                                                                                        "n": 28,
+                                                                                        "children": {
+                                                                                          "forward": {
+                                                                                            "n": 28,
+                                                                                            "children": {
+                                                                                              "__call__ [cuda_graph:192]": {
+                                                                                                "n": 8,
+                                                                                                "children": {
+                                                                                                  "__call__ [graph_module:393]": {
+                                                                                                    "n": 5,
+                                                                                                    "children": {
+                                                                                                      "_wrapped_call_impl [module:1751]": {
+                                                                                                        "n": 5,
+                                                                                                        "children": {
+                                                                                                          "_call_impl [module:1762]": {
+                                                                                                            "n": 5,
+                                                                                                            "children": {
+                                                                                                              "forward": {
+                                                                                                                "n": 5,
+                                                                                                                "children": {
+                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                    "n": 5,
+                                                                                                                    "children": {
+                                                                                                                      "unified_attention_with_output [layer:508]": {
+                                                                                                                        "n": 4,
+                                                                                                                        "children": {
+                                                                                                                          "forward [flash_attn:554]": {
+                                                                                                                            "n": 1,
+                                                                                                                            "children": {
+                                                                                                                              "flash_attn_varlen_func [flash_attn_interface:254]": {
+                                                                                                                                "n": 1,
+                                                                                                                                "children": {
+                                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                                    "n": 1,
+                                                                                                                                    "children": {}
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          },
+                                                                                                                          "maybe_save_kv_layer_to_connector [layer:431]": {
+                                                                                                                            "n": 3,
+                                                                                                                            "children": {
+                                                                                                                              "flash_attn_varlen_func [flash_attn_interface:254]": {
+                                                                                                                                "n": 3,
+                                                                                                                                "children": {
+                                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                                    "n": 3,
+                                                                                                                                    "children": {}
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  },
+                                                                                                  "replay [graphs:88]": {
+                                                                                                    "n": 1,
+                                                                                                    "children": {}
+                                                                                                  }
+                                                                                                }
+                                                                                              },
+                                                                                              "call_wrapped [graph_module:830]": {
+                                                                                                "n": 15,
+                                                                                                "children": {
+                                                                                                  "__call__ [graph_module:393]": {
+                                                                                                    "n": 7,
+                                                                                                    "children": {
+                                                                                                      "_wrapped_call_impl [module:1751]": {
+                                                                                                        "n": 7,
+                                                                                                        "children": {
+                                                                                                          "_call_impl [module:1762]": {
+                                                                                                            "n": 7,
+                                                                                                            "children": {
+                                                                                                              "forward": {
+                                                                                                                "n": 7,
+                                                                                                                "children": {
+                                                                                                                  "__call__ [_ops:1156]": {
+                                                                                                                    "n": 1,
+                                                                                                                    "children": {
+                                                                                                                      "unified_attention_with_output [layer:508]": {
+                                                                                                                        "n": 1,
+                                                                                                                        "children": {
+                                                                                                                          "forward [flash_attn:554]": {
+                                                                                                                            "n": 1,
+                                                                                                                            "children": {
+                                                                                                                              "flash_attn_varlen_func [flash_attn_interface:254]": {
+                                                                                                                                "n": 1,
+                                                                                                                                "children": {
+                                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                                    "n": 1,
+                                                                                                                                    "children": {}
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  },
+                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                    "n": 6,
+                                                                                                                    "children": {
+                                                                                                                      "unified_attention_with_output [layer:508]": {
+                                                                                                                        "n": 5,
+                                                                                                                        "children": {
+                                                                                                                          "forward [flash_attn:554]": {
+                                                                                                                            "n": 3,
+                                                                                                                            "children": {
+                                                                                                                              "flash_attn_varlen_func [flash_attn_interface:254]": {
+                                                                                                                                "n": 3,
+                                                                                                                                "children": {
+                                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                                    "n": 3,
+                                                                                                                                    "children": {}
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          },
+                                                                                                                          "maybe_save_kv_layer_to_connector [layer:431]": {
+                                                                                                                            "n": 1,
+                                                                                                                            "children": {}
+                                                                                                                          },
+                                                                                                                          "forward [flash_attn:556]": {
+                                                                                                                            "n": 1,
+                                                                                                                            "children": {}
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      },
+                                                                                                                      "unified_attention_with_output [layer:499]": {
+                                                                                                                        "n": 1,
+                                                                                                                        "children": {
+                                                                                                                          "forward [flash_attn:550]": {
+                                                                                                                            "n": 1,
+                                                                                                                            "children": {}
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  },
+                                                                                                  "replay [graphs:88]": {
+                                                                                                    "n": 5,
+                                                                                                    "children": {}
+                                                                                                  },
+                                                                                                  "__call__ [cuda_piecewise_backend:96]": {
+                                                                                                    "n": 1,
+                                                                                                    "children": {
+                                                                                                      "compiled_graph [compiler_interface:518]": {
+                                                                                                        "n": 1,
+                                                                                                        "children": {
+                                                                                                          "__call__ [output_code:460]": {
+                                                                                                            "n": 1,
+                                                                                                            "children": {
+                                                                                                              "call [ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts:516]": {
+                                                                                                                "n": 1,
+                                                                                                                "children": {
+                                                                                                                  "run [triton_heuristics:956]": {
+                                                                                                                    "n": 1,
+                                                                                                                    "children": {}
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  }
+                                                                                                }
+                                                                                              },
+                                                                                              "__call__ [cuda_graph:119]": {
+                                                                                                "n": 3,
+                                                                                                "children": {
+                                                                                                  "__call__ [cuda_piecewise_backend:96]": {
+                                                                                                    "n": 3,
+                                                                                                    "children": {
+                                                                                                      "compiled_graph [compiler_interface:518]": {
+                                                                                                        "n": 3,
+                                                                                                        "children": {
+                                                                                                          "__call__ [output_code:460]": {
+                                                                                                            "n": 3,
+                                                                                                            "children": {
+                                                                                                              "call [ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts:483]": {
+                                                                                                                "n": 1,
+                                                                                                                "children": {}
+                                                                                                              },
+                                                                                                              "call [ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts:503]": {
+                                                                                                                "n": 2,
+                                                                                                                "children": {
+                                                                                                                  "run [triton_heuristics:956]": {
+                                                                                                                    "n": 1,
+                                                                                                                    "children": {
+                                                                                                                      "launcher": {
+                                                                                                                        "n": 1,
+                                                                                                                        "children": {}
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  }
+                                                                                                }
+                                                                                              },
+                                                                                              "__call__ [cuda_graph:121]": {
+                                                                                                "n": 1,
+                                                                                                "children": {
+                                                                                                  "__call__ [graph_module:393]": {
+                                                                                                    "n": 1,
+                                                                                                    "children": {
+                                                                                                      "_wrapped_call_impl [module:1751]": {
+                                                                                                        "n": 1,
+                                                                                                        "children": {
+                                                                                                          "_call_impl [module:1762]": {
+                                                                                                            "n": 1,
+                                                                                                            "children": {
+                                                                                                              "forward": {
+                                                                                                                "n": 1,
+                                                                                                                "children": {
+                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                    "n": 1,
+                                                                                                                    "children": {
+                                                                                                                      "unified_attention_with_output [layer:508]": {
+                                                                                                                        "n": 1,
+                                                                                                                        "children": {
+                                                                                                                          "maybe_save_kv_layer_to_connector [layer:431]": {
+                                                                                                                            "n": 1,
+                                                                                                                            "children": {
+                                                                                                                              "flash_attn_varlen_func [flash_attn_interface:254]": {
+                                                                                                                                "n": 1,
+                                                                                                                                "children": {
+                                                                                                                                  "__call__ [_ops:1158]": {
+                                                                                                                                    "n": 1,
+                                                                                                                                    "children": {}
+                                                                                                                                  }
+                                                                                                                                }
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      }
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            }
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  }
+                                                                                                }
+                                                                                              }
+                                                                                            }
+                                                                                          }
+                                                                                        }
+                                                                                      }
+                                                                                    }
+                                                                                  }
+                                                                                }
+                                                                              }
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    }
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "execute_model [gpu_model_runner:1510]": {
+                                        "n": 5,
+                                        "children": {
+                                          "_update_states [gpu_model_runner:593]": {
+                                            "n": 2,
+                                            "children": {}
+                                          },
+                                          "_update_states [gpu_model_runner:574]": {
+                                            "n": 1,
+                                            "children": {}
+                                          },
+                                          "_update_states [gpu_model_runner:624]": {
+                                            "n": 1,
+                                            "children": {
+                                              "add_request [gpu_input_batch:301]": {
+                                                "n": 1,
+                                                "children": {}
+                                              }
+                                            }
+                                          },
+                                          "_update_states [gpu_model_runner:575]": {
+                                            "n": 1,
+                                            "children": {}
+                                          }
+                                        }
+                                      },
+                                      "execute_model [gpu_model_runner:1585]": {
+                                        "n": 1,
+                                        "children": {}
+                                      },
+                                      "execute_model [gpu_model_runner:1525]": {
+                                        "n": 1,
+                                        "children": {}
+                                      },
+                                      "execute_model [gpu_model_runner:1733]": {
+                                        "n": 837,
+                                        "children": {}
+                                      },
+                                      "execute_model [gpu_model_runner:1760]": {
+                                        "n": 1,
+                                        "children": {}
+                                      },
+                                      "execute_model [gpu_model_runner:1646]": {
+                                        "n": 2,
+                                        "children": {}
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "schedule [scheduler:592]": {
+            "n": 1,
+            "children": {
+              "_make_cached_request_data [scheduler:666]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          },
+          "schedule [scheduler:587]": {
+            "n": 1,
+            "children": {
+              "_make_cached_request_data [scheduler:641]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          }
+        }
+      },
+      "other EngineCore path": {
+        "n": 5,
+        "children": {
+          "thread": {
+            "n": 2,
+            "children": {
+              "__init__": {
+                "n": 1,
+                "children": {}
+              },
+              "__enter__ [grad_mode:270]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          },
+          "<genexpr> [kv_cache_coordinator:98]": {
+            "n": 1,
+            "children": {
+              "allocate_new_blocks [single_type_kv_cache_manager:123]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          },
+          "get [queue:171]": {
+            "n": 1,
+            "children": {
+              "send [socket:713]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          },
+          "process_input_sockets [core:856]": {
+            "n": 1,
+            "children": {
+              "recv_multipart [socket:813]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          }
+        }
+      },
+      "step [core:291]": {
+        "n": 11,
+        "children": {
+          "update_from_output [scheduler:923]": {
+            "n": 2,
+            "children": {
+              "make_stats [scheduler:1060]": {
+                "n": 2,
+                "children": {}
+              }
+            }
+          },
+          "update_from_output [scheduler:816]": {
+            "n": 3,
+            "children": {
+              "_update_request_with_output [scheduler:941]": {
+                "n": 1,
+                "children": {
+                  "check_stop [utils:26]": {
+                    "n": 1,
+                    "children": {}
+                  }
+                }
+              }
+            }
+          },
+          "update_from_output [scheduler:827]": {
+            "n": 1,
+            "children": {
+              "take_events [request:205]": {
+                "n": 1,
+                "children": {
+                  "check_stop [utils:35]": {
+                    "n": 1,
+                    "children": {}
+                  }
+                }
+              }
+            }
+          },
+          "update_from_output [scheduler:835]": {
+            "n": 1,
+            "children": {
+              "_update_request_with_output [scheduler:941]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          },
+          "update_from_output [scheduler:770]": {
+            "n": 1,
+            "children": {}
+          },
+          "update_from_output [scheduler:903]": {
+            "n": 1,
+            "children": {
+              "_update_request_with_output [scheduler:941]": {
+                "n": 1,
+                "children": {
+                  "check_stop [utils:35]": {
+                    "n": 1,
+                    "children": {}
+                  }
+                }
+              }
+            }
+          },
+          "update_from_output [scheduler:877]": {
+            "n": 1,
+            "children": {
+              "_update_request_with_output [scheduler:941]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          },
+          "update_from_output [scheduler:812]": {
+            "n": 1,
+            "children": {
+              "take_events [request:205]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          }
+        }
+      },
+      "step [core:287]": {
+        "n": 13,
+        "children": {
+          "schedule [scheduler:247]": {
+            "n": 10,
+            "children": {
+              "get_block_ids [kv_cache_manager:49]": {
+                "n": 1,
+                "children": {
+                  "allocate_new_blocks [kv_cache_coordinator:96]": {
+                    "n": 1,
+                    "children": {}
+                  }
+                }
+              },
+              "allocate_slots [kv_cache_manager:244]": {
+                "n": 1,
+                "children": {
+                  "allocate_new_blocks [kv_cache_coordinator:96]": {
+                    "n": 1,
+                    "children": {}
+                  }
+                }
+              },
+              "allocate_slots [kv_cache_manager:213]": {
+                "n": 2,
+                "children": {
+                  "__init__": {
+                    "n": 2,
+                    "children": {}
+                  }
+                }
+              },
+              "allocate_slots [kv_cache_manager:256]": {
+                "n": 1,
+                "children": {
+                  "allocate_new_blocks [kv_cache_coordinator:96]": {
+                    "n": 1,
+                    "children": {}
+                  }
+                }
+              },
+              "allocate_slots [kv_cache_manager:233]": {
+                "n": 3,
+                "children": {}
+              }
+            }
+          },
+          "schedule [scheduler:206]": {
+            "n": 1,
+            "children": {}
+          },
+          "schedule [scheduler:295]": {
+            "n": 1,
+            "children": {
+              "allocate_slots [kv_cache_manager:262]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          },
+          "schedule [scheduler:554]": {
+            "n": 1,
+            "children": {
+              "_make_cached_request_data [scheduler:642]": {
+                "n": 1,
+                "children": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "leaves": {
+    "_prepare_inputs [gpu_model_runner:779]": 1,
+    "__call__ [cuda_graph:192]": 2,
+    "call_wrapped [graph_module:830]": 2,
+    "__call__ [_ops:1158]": 10,
+    "__init__": 3,
+    "call [ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts:483]": 1,
+    "make_stats [scheduler:1060]": 2,
+    "compute_slot_mapping [block_table:93]": 1,
+    "check_stop [utils:26]": 1,
+    "_prepare_inputs [gpu_model_runner:803]": 1,
+    "_make_sampling_metadata [gpu_input_batch:691]": 1,
+    "replay [graphs:88]": 6,
+    "check_stop [utils:35]": 2,
+    "maybe_save_kv_layer_to_connector [layer:431]": 1,
+    "_make_cached_request_data [scheduler:666]": 1,
+    "_update_states [gpu_model_runner:593]": 2,
+    "forward [flash_attn:556]": 1,
+    "execute_model [gpu_model_runner:1585]": 1,
+    "schedule [scheduler:247]": 2,
+    "_update_states [gpu_model_runner:574]": 1,
+    "commit_block_table [block_table:101]": 4,
+    "allocate_new_blocks [kv_cache_coordinator:96]": 3,
+    "launcher": 1,
+    "allocate_new_blocks [single_type_kv_cache_manager:123]": 1,
+    "__enter__ [grad_mode:270]": 1,
+    "forward [flash_attn:550]": 1,
+    "_make_cached_request_data [scheduler:641]": 1,
+    "forward [qwen2:338]": 2,
+    "execute_model [gpu_model_runner:1525]": 1,
+    "execute_model [gpu_model_runner:1733]": 837,
+    "_update_request_with_output [scheduler:941]": 2,
+    "update_from_output [scheduler:770]": 1,
+    "forward": 1,
+    "schedule [scheduler:206]": 1,
+    "update_from_output [scheduler:816]": 2,
+    "_wrapfunc [fromnumeric:57]": 3,
+    "repeat [fromnumeric:506]": 1,
+    "send [socket:713]": 1,
+    "run [triton_heuristics:956]": 1,
+    "cumsum [fromnumeric:2955]": 1,
+    "compute_slot_mapping [block_table:95]": 1,
+    "_prepare_inputs [gpu_model_runner:747]": 1,
+    "allocate_slots [kv_cache_manager:262]": 1,
+    "execute_model [gpu_model_runner:1760]": 1,
+    "add_request [gpu_input_batch:301]": 1,
+    "allocate_slots [kv_cache_manager:233]": 3,
+    "call [ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts:503]": 1,
+    "take_events [request:205]": 1,
+    "_make_cached_request_data [scheduler:642]": 1,
+    "_prepare_inputs [gpu_model_runner:876]": 1,
+    "_update_states [gpu_model_runner:575]": 1,
+    "execute_model [gpu_model_runner:1646]": 2,
+    "recv_multipart [socket:813]": 1
+  },
+  "sync_samples": 837,
+  "total_samples": 924
+}

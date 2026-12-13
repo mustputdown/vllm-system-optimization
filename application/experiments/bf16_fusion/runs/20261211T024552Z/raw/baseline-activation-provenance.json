@@ -1,0 +1,7 @@
+{
+  "current_baseline_cache": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/c4ab7c7ceb/rank_0_0/inductor_cache",
+  "source": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/c4ab7c7ceb/rank_0_0/inductor_cache/e2/ce22caslkirjvstf2jrtns7ojm4njpil3oqgovevhb5ebhdzknts.py",
+  "sha256": "dc7bf9bb21eb9a1eabadef22630ec45578310b974d5152a4a5968f3e66e452b4",
+  "kernel_fragment": "def triton_poi_fused_mul_silu_1(in_ptr0, out_ptr0, xnumel, XBLOCK : tl.constexpr):\n    xoffset = tl.program_id(0) * XBLOCK\n    xindex = xoffset + tl.arange(0, XBLOCK)[:]\n    xmask = xindex < xnumel\n    x0 = (xindex % 18944)\n    x1 = xindex // 18944\n    x2 = xindex\n    tmp0 = tl.load(in_ptr0 + (x0 + 37888*x1), xmask).to(tl.float32)\n    tmp5 = tl.load(in_ptr0 + (18944 + x0 + 37888*x1), xmask).to(tl.float32)\n    tmp1 = tmp0.to(tl.float32)\n    tmp2 = tl.sigmoid(tmp1)\n    tmp3 = tmp1 * tmp2\n    tmp4 = tmp3.to(tl.float32)\n    tmp6 = tmp4 * tmp5\n    tl.store(out_ptr0 + (x2), tmp6, xmask)\n",
+  "fp32_silu_multiply_observed": true
+}

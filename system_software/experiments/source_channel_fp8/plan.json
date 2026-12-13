@@ -1,0 +1,95 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt128",
+    "decode64",
+    "phase_shift96"
+  ],
+  "reference_run": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/numa_vllm/runs/20261210T171520Z",
+  "reference_phase": "numa_restore",
+  "phases": [
+    {
+      "name": "fp8_tensor",
+      "budget": 2048,
+      "quantization": "fp8",
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0",
+          "VLLM_CHANNEL_FP8": "0"
+        },
+        "startup_markers": []
+      }
+    },
+    {
+      "name": "fp8_channel",
+      "budget": 2048,
+      "quantization": "fp8",
+      "channel_fp8": true,
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "system_software/experiments/source_channel_fp8/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0",
+          "VLLM_CHANNEL_FP8": "1"
+        },
+        "startup_markers": []
+      }
+    },
+    {
+      "name": "bf16_restore",
+      "budget": 2048,
+      "quality": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0",
+          "VLLM_CHANNEL_FP8": "0"
+        },
+        "startup_markers": []
+      }
+    }
+  ],
+  "quality_protocol": {
+    "script": "common/quality.py",
+    "dataset": "data/raw/gsm8k_test.jsonl",
+    "questions": 1319
+  },
+  "capture_files": [
+    {
+      "source": "system_software/experiments/source_channel_fp8/source-manifest.json",
+      "destination": "source_channel_fp8/source-manifest.json"
+    }
+  ],
+  "source_files": [
+    "application/experiments/source_block_table/build.py",
+    "application/experiments/source_block_table/validate.py",
+    "system_software/experiments/source_channel_fp8/analyze.py",
+    "system_software/experiments/source_channel_fp8/build.py",
+    "system_software/experiments/source_channel_fp8/plot.py",
+    "system_software/experiments/source_channel_fp8/run.py",
+    "tools/run_channel_fp8.py",
+    "system_software/experiments/source_channel_fp8/summarize.py",
+    "system_software/experiments/source_channel_fp8/validate_gpu.py"
+  ]
+}

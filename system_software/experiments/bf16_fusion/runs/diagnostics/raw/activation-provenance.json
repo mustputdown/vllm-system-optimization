@@ -1,0 +1,6 @@
+{
+  "source": "/HDD/users/fengangran/.cache/vllm/torch_compile_cache/5ecf772cd4/rank_0_0/inductor_cache/mc/cmcikgjyb4uthhkcwhn6viyhldz7sfjxqgap76bgqziekwtikmsx.py",
+  "sha256": "ffa4aa442062e8c495d7dacc2a55b4e781ed67ea345be38b2a2700c5b7437d86",
+  "kernel_fragment": "def triton_poi_fused_mul_silu_1(in_ptr0, out_ptr0, xnumel, XBLOCK : tl.constexpr):\n    xoffset = tl.program_id(0) * XBLOCK\n    xindex = xoffset + tl.arange(0, XBLOCK)[:]\n    xmask = xindex < xnumel\n    x0 = (xindex % 18944)\n    x1 = xindex // 18944\n    x2 = xindex\n    tmp0 = tl.load(in_ptr0 + (x0 + 37888*x1), xmask).to(tl.float32)\n    tmp5 = tl.load(in_ptr0 + (18944 + x0 + 37888*x1), xmask).to(tl.float32)\n    tmp1 = tmp0.to(tl.float32)\n    tmp2 = tl.sigmoid(tmp1)\n    tmp3 = tmp1 * tmp2\n    tmp4 = tmp3.to(tl.float32)\n    tmp6 = tmp4 * tmp5\n    tl.store(out_ptr0 + (x2), tmp6, xmask)\n",
+  "scope": "Observed generated Inductor activation from prior BF16 model execution; arithmetic uses FP32 sigmoid/multiply followed by BF16 output, without a BF16 SiLU intermediate."
+}

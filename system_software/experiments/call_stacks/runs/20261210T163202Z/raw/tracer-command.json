@@ -1,0 +1,18 @@
+[
+  "/HDD/users/fengangran/hw/system_optimizer/tools/pyspy/bin/py-spy",
+  "record",
+  "--pid",
+  "3330038",
+  "--subprocesses",
+  "--nonblocking",
+  "--rate",
+  "49",
+  "--duration",
+  "20",
+  "--format",
+  "raw",
+  "--full-filenames",
+  "--threads",
+  "-o",
+  "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/call_stacks/runs/20261210T163202Z/stacks.folded"
+]

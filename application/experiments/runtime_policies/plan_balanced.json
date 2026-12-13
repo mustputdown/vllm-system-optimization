@@ -1,0 +1,58 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt128",
+    "decode64",
+    "phase_shift96"
+  ],
+  "phases": [
+    {
+      "name": "adaptive_balanced",
+      "budget": 4096,
+      "adaptive": true,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.balanced.BalancedScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "1",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    },
+    {
+      "name": "baseline_after",
+      "budget": 2048,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    }
+  ],
+  "post_v1_revision": true,
+  "note": "V2 designed after V1 showed admission/throughput regression. Same workloads are development data, not independent held-out performance validation.",
+  "capture_files": [],
+  "quality_protocol": {
+    "script": "common/quality.py",
+    "dataset": "data/raw/gsm8k_test.jsonl",
+    "questions": 1319
+  },
+  "source_files": [
+    "application/experiments/source_block_table/build.py",
+    "application/experiments/source_block_table/validate.py"
+  ]
+}

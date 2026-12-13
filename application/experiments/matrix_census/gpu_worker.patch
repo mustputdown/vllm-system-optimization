@@ -1,0 +1,27 @@
+--- /HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py
++++ local/gpu_worker.py
+@@ -81,7 +81,6 @@
+             )
+             self.profiler = torch.profiler.profile(
+                 activities=[
+-                    torch.profiler.ProfilerActivity.CPU,
+                     torch.profiler.ProfilerActivity.CUDA,
+                 ],
+                 record_shapes=envs.VLLM_TORCH_PROFILER_RECORD_SHAPES,
+@@ -387,14 +386,8 @@
+         return output
+ 
+     def profile(self, is_start: bool = True):
+-        if self.profiler is None:
+-            raise RuntimeError("Profiler is not enabled.")
+-        if is_start:
+-            self.profiler.start()
+-        else:
+-            self.profiler.stop()
+-            print(self.profiler.key_averages().table(
+-                sort_by="self_cuda_time_total"))
++        from application.experiments.matrix_census.hooks import profile_control
++        profile_control(self, is_start)
+ 
+     def execute_dummy_batch(self) -> None:
+         self.model_runner._dummy_run(1)

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.cache/
+.venv/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+data/raw/*
+!data/raw/gsm8k_test.jsonl
+**/triton-cache/
+report/results/delivery/build/
+report/*
+!report/vLLM分层性能优化研究报告.pdf
+
+**/.matplotlib-cache/

@@ -1,0 +1,1158 @@
+{
+  "copies": 64,
+  "dur_us_sum": 422.366,
+  "events": [
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643738.089,
+      "dur": 6.56,
+      "args": {
+        "External id": 5,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 7,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643812.425,
+      "dur": 6.624,
+      "args": {
+        "External id": 10,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 18,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643829.513,
+      "dur": 6.463,
+      "args": {
+        "External id": 15,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 29,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.28036515550054
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643844.904,
+      "dur": 6.56,
+      "args": {
+        "External id": 20,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 40,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643860.52,
+      "dur": 6.72,
+      "args": {
+        "External id": 25,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 51,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.504761904761907
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643875.272,
+      "dur": 6.72,
+      "args": {
+        "External id": 30,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 62,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.504761904761907
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643889.896,
+      "dur": 6.688,
+      "args": {
+        "External id": 35,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 73,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.598086124401913
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643905.48,
+      "dur": 6.784,
+      "args": {
+        "External id": 40,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 84,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.32075471698113
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643920.872,
+      "dur": 6.528,
+      "args": {
+        "External id": 45,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 95,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.07843137254902
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643935.624,
+      "dur": 6.72,
+      "args": {
+        "External id": 50,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 106,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.504761904761907
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643950.184,
+      "dur": 6.848,
+      "args": {
+        "External id": 55,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 117,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.14018691588785
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643965.0,
+      "dur": 6.592,
+      "args": {
+        "External id": 60,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 128,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.883495145631066
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643979.464,
+      "dur": 6.976,
+      "args": {
+        "External id": 65,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 139,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 18.788990825688074
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893643994.472,
+      "dur": 7.008,
+      "args": {
+        "External id": 70,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 150,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 18.703196347031962
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644009.928,
+      "dur": 7.008,
+      "args": {
+        "External id": 75,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 161,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 18.703196347031962
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644024.584,
+      "dur": 6.784,
+      "args": {
+        "External id": 80,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 172,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.32075471698113
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644237.191,
+      "dur": 6.624,
+      "args": {
+        "External id": 85,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 183,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644251.783,
+      "dur": 6.56,
+      "args": {
+        "External id": 90,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 194,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644267.143,
+      "dur": 6.624,
+      "args": {
+        "External id": 95,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 205,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644281.735,
+      "dur": 6.656,
+      "args": {
+        "External id": 100,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 216,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.692307692307693
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644296.135,
+      "dur": 6.464,
+      "args": {
+        "External id": 105,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 227,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.277227722772277
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644310.759,
+      "dur": 6.496,
+      "args": {
+        "External id": 110,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 238,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.177339901477833
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644325.255,
+      "dur": 6.4,
+      "args": {
+        "External id": 115,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 249,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.48
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644339.911,
+      "dur": 6.496,
+      "args": {
+        "External id": 120,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 260,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.177339901477833
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644354.631,
+      "dur": 6.464,
+      "args": {
+        "External id": 125,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 271,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.277227722772277
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644369.639,
+      "dur": 6.656,
+      "args": {
+        "External id": 130,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 282,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.692307692307693
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644384.871,
+      "dur": 6.464,
+      "args": {
+        "External id": 135,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 293,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.277227722772277
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644399.495,
+      "dur": 6.496,
+      "args": {
+        "External id": 140,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 304,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.177339901477833
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644413.991,
+      "dur": 6.432,
+      "args": {
+        "External id": 145,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 315,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.378109452736318
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644428.999,
+      "dur": 6.624,
+      "args": {
+        "External id": 150,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 326,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644443.911,
+      "dur": 6.592,
+      "args": {
+        "External id": 155,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 337,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.883495145631066
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644458.887,
+      "dur": 6.528,
+      "args": {
+        "External id": 160,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 348,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.07843137254902
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644656.743,
+      "dur": 6.592,
+      "args": {
+        "External id": 165,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 359,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.883495145631066
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644677.895,
+      "dur": 6.688,
+      "args": {
+        "External id": 170,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 370,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.598086124401913
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644692.455,
+      "dur": 6.656,
+      "args": {
+        "External id": 175,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 381,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.692307692307693
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644707.175,
+      "dur": 6.56,
+      "args": {
+        "External id": 180,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 392,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644721.767,
+      "dur": 6.656,
+      "args": {
+        "External id": 185,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 403,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.692307692307693
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644736.327,
+      "dur": 6.624,
+      "args": {
+        "External id": 190,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 414,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644751.367,
+      "dur": 6.4,
+      "args": {
+        "External id": 195,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 425,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.48
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644765.735,
+      "dur": 6.592,
+      "args": {
+        "External id": 200,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 436,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.883495145631066
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644780.327,
+      "dur": 6.752,
+      "args": {
+        "External id": 205,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 447,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.412322274881518
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644794.887,
+      "dur": 6.56,
+      "args": {
+        "External id": 210,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 458,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644809.959,
+      "dur": 6.528,
+      "args": {
+        "External id": 215,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 469,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.07843137254902
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644824.615,
+      "dur": 6.432,
+      "args": {
+        "External id": 220,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 480,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.378109452736318
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644839.047,
+      "dur": 6.432,
+      "args": {
+        "External id": 225,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 491,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.378109452736318
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644853.895,
+      "dur": 6.432,
+      "args": {
+        "External id": 230,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 502,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.378109452736318
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644868.519,
+      "dur": 6.432,
+      "args": {
+        "External id": 235,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 513,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.378109452736318
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893644882.887,
+      "dur": 6.464,
+      "args": {
+        "External id": 240,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 524,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.277227722772277
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645076.295,
+      "dur": 6.624,
+      "args": {
+        "External id": 245,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 535,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645091.047,
+      "dur": 6.656,
+      "args": {
+        "External id": 250,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 546,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.692307692307693
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645105.799,
+      "dur": 6.656,
+      "args": {
+        "External id": 255,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 557,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.692307692307693
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645120.871,
+      "dur": 6.56,
+      "args": {
+        "External id": 260,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 568,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645135.783,
+      "dur": 6.623,
+      "args": {
+        "External id": 265,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 579,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.790427298807188
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645150.79,
+      "dur": 6.624,
+      "args": {
+        "External id": 270,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 590,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645165.414,
+      "dur": 6.624,
+      "args": {
+        "External id": 275,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 601,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.78743961352657
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645180.262,
+      "dur": 6.464,
+      "args": {
+        "External id": 280,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 612,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.277227722772277
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645195.238,
+      "dur": 6.72,
+      "args": {
+        "External id": 285,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 623,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.504761904761907
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645209.862,
+      "dur": 6.56,
+      "args": {
+        "External id": 290,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 634,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645224.71,
+      "dur": 6.496,
+      "args": {
+        "External id": 295,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 645,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.177339901477833
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645238.982,
+      "dur": 6.432,
+      "args": {
+        "External id": 300,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 656,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.378109452736318
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645253.286,
+      "dur": 6.528,
+      "args": {
+        "External id": 305,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 667,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 20.07843137254902
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645267.846,
+      "dur": 6.56,
+      "args": {
+        "External id": 310,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 678,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.98048780487805
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645282.502,
+      "dur": 6.592,
+      "args": {
+        "External id": 315,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 689,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.883495145631066
+      }
+    },
+    {
+      "ph": "X",
+      "cat": "gpu_memcpy",
+      "name": "Memcpy HtoD (Pinned -> Device)",
+      "pid": 0,
+      "tid": 7,
+      "ts": 6065893645297.126,
+      "dur": 6.688,
+      "args": {
+        "External id": 320,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 700,
+        "bytes": 131072,
+        "memory bandwidth (GB/s)": 19.598086124401913
+      }
+    }
+  ]
+}

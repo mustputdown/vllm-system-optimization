@@ -1,0 +1,9 @@
+{
+  "refined_interval_req_s": [
+    12,
+    16
+  ],
+  "validation_files": 10,
+  "all_workload_checks_passed": true,
+  "interpretation": "Observed onset of KV capacity pressure and preemption; not a unique exact threshold or maximum throughput."
+}

@@ -1,0 +1,8 @@
+gpu_index=4
+port=18880
+model=/HDD/users/fengangran/hw/system_optimizer/.cache/models/Qwen2.5-7B-Instruct
+dataset=/HDD/users/fengangran/hw/system_optimizer/application/benchmark/prepared/sharegpt_baseline.json
+started_utc=20261209T151033Z
+Python 3.12.16
+INFO 12-09 15:11:44 [__init__.py:241] Automatically detected platform cuda.
+0.10.1

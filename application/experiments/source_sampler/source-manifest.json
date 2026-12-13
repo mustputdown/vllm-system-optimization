@@ -1,0 +1,6 @@
+{
+  "version": "0.10.1",
+  "source": "/HDD/users/fengangran/miniconda3/envs/system_optimizer/lib/python3.12/site-packages/vllm/v1/sample/sampler.py",
+  "baseline_sha256": "db2dd76516188d5ccde26eb2856f363ddbd5910d84b821eebc5a1b119e3ceeae",
+  "patched_sha256": "9c11e3e9b3401c2ee837e8829e5e690846eb777df40f7d45ef0669081a610335"
+}

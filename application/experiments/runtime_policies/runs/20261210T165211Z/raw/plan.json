@@ -1,0 +1,12 @@
+{
+ "seed":20261210,"repeats":2,"step_target_ms":35,
+ "workloads":["sharegpt128","decode64","phase_shift96"],
+ "phases":[
+  {"name":"baseline_before","budget":2048},
+  {"name":"dirty_rows","budget":2048,"dirty":true},
+  {"name":"static_512","budget":512},
+  {"name":"static_4096","budget":4096},
+  {"name":"adaptive","budget":4096,"adaptive":true},
+  {"name":"baseline_after","budget":2048}
+ ]
+}

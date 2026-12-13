@@ -1,0 +1,27 @@
+[
+  {
+    "profile": true,
+    "workload": "mixed_sharegpt_16rps",
+    "rate": 16,
+    "seed": 20261209,
+    "admitted": 179,
+    "completed": 179,
+    "capture_window": {
+      "running_at_trigger": 95.0,
+      "admitted_at_trigger": 129,
+      "start_request_wall_s": 1796837233.6061847,
+      "start_ack_wall_s": 1796837233.6715615,
+      "admitted_at_stop": 179,
+      "completed_at_stop": 61,
+      "stop_request_wall_s": 1796837236.671949,
+      "stop_ack_wall_s": 1796837250.3702002
+    },
+    "admission_stopped_before_flush": true,
+    "capture_condition_valid": true,
+    "preemptions": 0.0,
+    "trace_files": [
+      "traces/batch-mixed16/4090_2274249.1796837237347280951.pt.trace.json.gz"
+    ],
+    "validated": true
+  }
+]

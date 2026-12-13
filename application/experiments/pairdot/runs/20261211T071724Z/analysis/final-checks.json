@@ -1,0 +1,22 @@
+{
+  "formal_development_windows": 44,
+  "formal_development_requests": 6699,
+  "heldout_windows": 14,
+  "heldout_requests": 1568,
+  "gsm8k_question_evaluations": 3957,
+  "total_performance_windows": 58,
+  "total_performance_requests": 8267,
+  "fixed_work": true,
+  "zero_preemptions": true,
+  "no_observed_foreign_gpu_processes": true,
+  "heldout_ids_and_prompt_disjoint": true,
+  "routing_frozen_before_holdout_selection": true,
+  "no_live_pairdot_compilation": true,
+  "default_enabled": false,
+  "strict_all_task_accuracy_equivalence_proven": false,
+  "source_bf16_pairdot_installed_source_unchanged": true,
+  "source_bf16_gemm_installed_source_unchanged": true,
+  "installed_worker_and_runner_unchanged": true,
+  "sched_schedstats": "0",
+  "perf_event_paranoid": "4"
+}

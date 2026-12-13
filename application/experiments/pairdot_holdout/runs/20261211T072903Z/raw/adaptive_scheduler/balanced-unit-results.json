@@ -1,0 +1,6 @@
+{
+  "checks": 40000,
+  "all_passed": true,
+  "hypothesis": "shape gate avoids small-prefill overchunking; age feedback relieves admission delay",
+  "post_v1_revision": true
+}

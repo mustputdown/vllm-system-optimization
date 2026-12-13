@@ -1,0 +1,140 @@
+{
+  "status": "completed",
+  "gpu": "2",
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.1+cu128",
+  "seed": 20261213,
+  "rows": [
+    {
+      "layer": 11,
+      "m": 32,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002460115938447416,
+      "equal_fraction": 0.9960888028144836
+    },
+    {
+      "layer": 11,
+      "m": 32,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022026612714398652,
+      "equal_fraction": 0.996138334274292
+    },
+    {
+      "layer": 11,
+      "m": 32,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00020470624440349638,
+      "equal_fraction": 0.9964154362678528
+    },
+    {
+      "layer": 11,
+      "m": 64,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00021429822663776577,
+      "equal_fraction": 0.9960649013519287
+    },
+    {
+      "layer": 11,
+      "m": 64,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00028047585510648787,
+      "equal_fraction": 0.9961012005805969
+    },
+    {
+      "layer": 11,
+      "m": 64,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002664559578988701,
+      "equal_fraction": 0.9962562322616577
+    },
+    {
+      "layer": 17,
+      "m": 32,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022451888071373105,
+      "equal_fraction": 0.9961251020431519
+    },
+    {
+      "layer": 17,
+      "m": 32,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002723069628700614,
+      "equal_fraction": 0.9959387183189392
+    },
+    {
+      "layer": 17,
+      "m": 32,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002102786529576406,
+      "equal_fraction": 0.9962224364280701
+    },
+    {
+      "layer": 17,
+      "m": 64,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022705008450429887,
+      "equal_fraction": 0.996016263961792
+    },
+    {
+      "layer": 17,
+      "m": 64,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00024319768999703228,
+      "equal_fraction": 0.9960690140724182
+    },
+    {
+      "layer": 17,
+      "m": 64,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022147357231006026,
+      "equal_fraction": 0.9962521195411682
+    },
+    {
+      "layer": 23,
+      "m": 32,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022915343288332224,
+      "equal_fraction": 0.9960343837738037
+    },
+    {
+      "layer": 23,
+      "m": 32,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00023314915597438812,
+      "equal_fraction": 0.9961234927177429
+    },
+    {
+      "layer": 23,
+      "m": 32,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00020815958851017058,
+      "equal_fraction": 0.9964352250099182
+    },
+    {
+      "layer": 23,
+      "m": 64,
+      "scale": 0.1,
+      "nrmse_vs_fp32_rounded_bf16": 0.00021077571727801114,
+      "equal_fraction": 0.9961680173873901
+    },
+    {
+      "layer": 23,
+      "m": 64,
+      "scale": 1.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.0002247369848191738,
+      "equal_fraction": 0.9960079789161682
+    },
+    {
+      "layer": 23,
+      "m": 64,
+      "scale": 3.0,
+      "nrmse_vs_fp32_rounded_bf16": 0.00022741580323781818,
+      "equal_fraction": 0.9963206052780151
+    }
+  ],
+  "fallback_equal": true,
+  "cuda_graph_equal": true,
+  "torch_compile_equal": true,
+  "kernel_sha256": "b51ab6e68a67dfb5f57bd36688b868a21b592830e5eadb958e61f9af4b19e6b5",
+  "scope": "Held-out local numerical check; task accuracy still requires full service evaluation"
+}

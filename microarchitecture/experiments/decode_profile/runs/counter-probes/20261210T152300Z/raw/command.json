@@ -1,0 +1,17 @@
+[
+  "/usr/bin/ncu",
+  "--clock-control",
+  "none",
+  "--cache-control",
+  "none",
+  "--target-processes",
+  "application-only",
+  "--launch-count",
+  "1",
+  "--kernel-name",
+  "regex:.*gemm.*",
+  "--metrics",
+  "sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed",
+  "/HDD/users/fengangran/miniconda3/envs/system_optimizer/bin/python",
+  "/HDD/users/fengangran/hw/system_optimizer/microarchitecture/experiments/decode_profile/counter-probes/20261210T152300Z/gemm.py"
+]

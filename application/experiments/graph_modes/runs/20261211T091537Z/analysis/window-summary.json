@@ -1,0 +1,266 @@
+[
+  {
+    "phase": "baseline_before",
+    "workload": "sharegpt512",
+    "repeat": 1,
+    "output_token_throughput": 2923.58208720294
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode1",
+    "repeat": 1,
+    "output_token_throughput": 61.326361361401865
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode32",
+    "repeat": 1,
+    "output_token_throughput": 1493.4714530243032
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode64",
+    "repeat": 1,
+    "output_token_throughput": 2539.577889969994
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "sharegpt512",
+    "repeat": 2,
+    "output_token_throughput": 2928.7927897457994
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode1",
+    "repeat": 2,
+    "output_token_throughput": 61.47728156397915
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode32",
+    "repeat": 2,
+    "output_token_throughput": 1491.830368459661
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode64",
+    "repeat": 2,
+    "output_token_throughput": 2554.9626196993563
+  },
+  {
+    "phase": "original_full",
+    "workload": "sharegpt512",
+    "repeat": 1,
+    "output_token_throughput": 2955.160031572965
+  },
+  {
+    "phase": "original_full",
+    "workload": "decode1",
+    "repeat": 1,
+    "output_token_throughput": 62.817047934582796
+  },
+  {
+    "phase": "original_full",
+    "workload": "decode32",
+    "repeat": 1,
+    "output_token_throughput": 1525.4049607037268
+  },
+  {
+    "phase": "original_full",
+    "workload": "decode64",
+    "repeat": 1,
+    "output_token_throughput": 2594.7255236480687
+  },
+  {
+    "phase": "original_full",
+    "workload": "sharegpt512",
+    "repeat": 2,
+    "output_token_throughput": 2949.2203088528468
+  },
+  {
+    "phase": "original_full",
+    "workload": "decode1",
+    "repeat": 2,
+    "output_token_throughput": 62.88985224142446
+  },
+  {
+    "phase": "original_full",
+    "workload": "decode32",
+    "repeat": 2,
+    "output_token_throughput": 1528.2889589863807
+  },
+  {
+    "phase": "original_full",
+    "workload": "decode64",
+    "repeat": 2,
+    "output_token_throughput": 2594.453115071887
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "sharegpt512",
+    "repeat": 1,
+    "output_token_throughput": 2972.1996785994916
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "decode1",
+    "repeat": 1,
+    "output_token_throughput": 61.621770330667694
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "decode32",
+    "repeat": 1,
+    "output_token_throughput": 1540.2871526973238
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "decode64",
+    "repeat": 1,
+    "output_token_throughput": 2646.5718537155844
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "sharegpt512",
+    "repeat": 2,
+    "output_token_throughput": 2968.0836133258845
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "decode1",
+    "repeat": 2,
+    "output_token_throughput": 61.62221511711449
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "decode32",
+    "repeat": 2,
+    "output_token_throughput": 1540.952018780442
+  },
+  {
+    "phase": "optimized_piece",
+    "workload": "decode64",
+    "repeat": 2,
+    "output_token_throughput": 2647.237367474079
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "sharegpt512",
+    "repeat": 1,
+    "output_token_throughput": 2998.5346744964395
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode1",
+    "repeat": 1,
+    "output_token_throughput": 62.87535082051337
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode32",
+    "repeat": 1,
+    "output_token_throughput": 1575.788914073028
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode64",
+    "repeat": 1,
+    "output_token_throughput": 2697.087473086197
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "sharegpt512",
+    "repeat": 2,
+    "output_token_throughput": 2990.3017974006343
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode1",
+    "repeat": 2,
+    "output_token_throughput": 62.86886277095499
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode32",
+    "repeat": 2,
+    "output_token_throughput": 1571.7801335988906
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode64",
+    "repeat": 2,
+    "output_token_throughput": 2687.467013627468
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "sharegpt512",
+    "repeat": 3,
+    "output_token_throughput": 2993.2803893504997
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode1",
+    "repeat": 3,
+    "output_token_throughput": 62.80046624486111
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode32",
+    "repeat": 3,
+    "output_token_throughput": 1574.8474404175336
+  },
+  {
+    "phase": "optimized_full",
+    "workload": "decode64",
+    "repeat": 3,
+    "output_token_throughput": 2695.0687579520854
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "sharegpt512",
+    "repeat": 1,
+    "output_token_throughput": 2925.7328694271996
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "decode1",
+    "repeat": 1,
+    "output_token_throughput": 61.69821590014228
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "decode32",
+    "repeat": 1,
+    "output_token_throughput": 1494.1250407133584
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "decode64",
+    "repeat": 1,
+    "output_token_throughput": 2545.576360493085
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "sharegpt512",
+    "repeat": 2,
+    "output_token_throughput": 2927.0016133966287
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "decode1",
+    "repeat": 2,
+    "output_token_throughput": 61.58065455041803
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "decode32",
+    "repeat": 2,
+    "output_token_throughput": 1483.23561539801
+  },
+  {
+    "phase": "baseline_after",
+    "workload": "decode64",
+    "repeat": 2,
+    "output_token_throughput": 2555.266323399068
+  }
+]

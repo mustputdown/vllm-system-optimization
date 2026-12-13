@@ -1,0 +1,1737 @@
+{
+  "completed": 96,
+  "duration_s": 19.601092261262238,
+  "output_token_throughput": 1619.5015857731494,
+  "max_admission_lag_s": 0.002034193881052415,
+  "summaries": {
+    "all": {
+      "count": 96,
+      "p50_ttft_ms": 6412.437787745148,
+      "p50_tpot_ms": 23.35577359562919,
+      "p50_e2e_ms": 12771.652995143086,
+      "p95_ttft_ms": 8307.743046665564,
+      "p95_tpot_ms": 33.68050643678991,
+      "p95_e2e_ms": 16197.815366322175,
+      "p99_ttft_ms": 8431.674333428964,
+      "p99_tpot_ms": 34.17687423209408,
+      "p99_e2e_ms": 16405.86618850939
+    },
+    "long_prefill": {
+      "count": 16,
+      "p50_ttft_ms": 4154.396153520793,
+      "p50_tpot_ms": 32.74153613130606,
+      "p50_e2e_ms": 6217.112929793075,
+      "p95_ttft_ms": 7930.526919662952,
+      "p95_tpot_ms": 34.17840212886591,
+      "p95_e2e_ms": 9697.014523902908,
+      "p99_ttft_ms": 8318.463936820626,
+      "p99_tpot_ms": 34.1829858191814,
+      "p99_e2e_ms": 9976.566478284076
+    },
+    "short_decode": {
+      "count": 80,
+      "p50_ttft_ms": 6741.375167388469,
+      "p50_tpot_ms": 20.735205334122476,
+      "p50_e2e_ms": 14487.720494857058,
+      "p95_ttft_ms": 8302.818739088252,
+      "p95_tpot_ms": 30.69027359548752,
+      "p95_e2e_ms": 16258.975615841337,
+      "p99_ttft_ms": 8433.223135238513,
+      "p99_tpot_ms": 30.70136471466689,
+      "p99_e2e_ms": 16405.88977719657
+    }
+  },
+  "requests": [
+    {
+      "id": "shift-0",
+      "class": "short_decode",
+      "arrival_s": 0.0,
+      "sent_s": 0.001234671100974083,
+      "admission_lag_s": 0.001234671100974083,
+      "ttft_ms": 26.91520005464554,
+      "tpot_ms": 29.45003361142102,
+      "e2e_ms": 11306.278073228896,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and upload it back to your server.\n\n3. **Restart your web server:**\n   - After saving the changes, you need to restart your web server (Apache, Nginx, etc.) for the changes to take effect",
+      "text_sha256": "cf5d48c7c77b64d560e72490ce7f8f7e7344cf525c9d5b214fc0857691293522"
+    },
+    {
+      "id": "shift-1",
+      "class": "short_decode",
+      "arrival_s": 0.011224655970998457,
+      "sent_s": 0.012069294229149818,
+      "admission_lag_s": 0.0008446382581513614,
+      "ttft_ms": 35.28295597061515,
+      "tpot_ms": 29.478118574981124,
+      "e2e_ms": 11325.402370188385,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as 1000, and cannot be increased. This method is particularly useful when you're using a shared hosting environment where you don't have control over server configurations.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page in your WordPress admin panel.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import File:**\n   - Open the extracted file and locate the import script or configuration file. This file is often named something like `import.php` or `import.json`.\n   - Modify the import script to handle the large number of input variables. This might involve splitting the import process into smaller chunks or using a different method to import the data.\n\n4. **Use a Plugin or Custom Script:**\n   - If the theme or plugin you are using provides an alternative import method, follow the instructions provided.\n   - Alternatively, you can use a custom script or a plugin that supports large imports. For example, some plugins like WP All Import or WP Importer have options to handle large imports.\n\n5. **Upload the Modified File:**\n   - Upload the modified import file back to your WordPress site. This might involve placing it in",
+      "text_sha256": "5ae22a2a140c8448c0335bf4d7e359c7c335a5a0e6755a559c93d5e28e742a1c"
+    },
+    {
+      "id": "shift-2",
+      "class": "short_decode",
+      "arrival_s": 0.08666962340545341,
+      "sent_s": 0.08763017039746046,
+      "admission_lag_s": 0.0009605469920070525,
+      "ttft_ms": 31.691676005721092,
+      "tpot_ms": 29.603359066971212,
+      "e2e_ms": 11369.778198655695,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-3",
+      "class": "short_decode",
+      "arrival_s": 0.08702757445548949,
+      "sent_s": 0.08782293414697051,
+      "admission_lag_s": 0.0007953596914810207,
+      "ttft_ms": 31.58228611573577,
+      "tpot_ms": 29.604100242899076,
+      "e2e_ms": 11369.952679146081,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-4",
+      "class": "short_decode",
+      "arrival_s": 0.17920075055269813,
+      "sent_s": 0.18028647219762206,
+      "admission_lag_s": 0.0010857216449239315,
+      "ttft_ms": 41.20129579678178,
+      "tpot_ms": 29.813427468348422,
+      "e2e_ms": 11459.744016174227,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as 1000, and cannot be increased. This method is particularly useful when you're using a shared hosting environment where you don't have control over server configurations.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page in your WordPress admin panel.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Files:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import File:**\n   - Open the extracted file and locate the import script or configuration file. This is often a PHP file or a JSON file.\n   - Modify the import script to handle the large number of input variables. This might involve splitting the import process into smaller chunks or using a different method to import the data.\n\n4. **Use a Custom Import Script:**\n   - Create a custom import script if the provided one is not suitable. This script should handle the import in smaller batches to avoid hitting the `max_input_vars` limit.\n   - For example, you can use a loop to import data in chunks, like this:\n     ```php\n     $data = json_decode(file_get_contents('path/to/your/data.json'), true);\n     $chunkSize = 500; // Adjust this value based on your needs",
+      "text_sha256": "2bd4ef0e9064b4eb11c409437c5e22bc20bb56989d7f1b75fbd4b6ed4ce975c2"
+    },
+    {
+      "id": "shift-5",
+      "class": "short_decode",
+      "arrival_s": 0.26552364487928987,
+      "sent_s": 0.2659254060126841,
+      "admission_lag_s": 0.0004017611333942406,
+      "ttft_ms": 41.10420821234584,
+      "tpot_ms": 30.02543891378856,
+      "e2e_ms": 11540.847312193364,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the demo content in a structured format. You may need to prepare the data for import. This often involves organizing the data into a format that can be easily imported.\n\n4. **Use a Custom Import Script:**\n   - Many themes and plugins provide a custom import script or a manual import process that doesn't rely on the `max_input_vars` setting. Look for a \"Custom Import\" or \"Manual Import\" option in the Demo Content import page.\n   - Follow the instructions provided by the theme or plugin documentation to import the data manually.\n\n5. **Manual Import Steps:**\n   - **Step 1:** Navigate to the Demo Content import page.\n   - **Step 2:** Look for an option to use a custom import script or manual import.\n   - **Step 3:** Follow the specific steps provided. This might involve:\n     - Uploading individual files or folders.\n",
+      "text_sha256": "8e013eaf87852b023f518879422cd4e14a268d5238a5886198311bec351e9fce"
+    },
+    {
+      "id": "shift-6",
+      "class": "short_decode",
+      "arrival_s": 0.2896453873551411,
+      "sent_s": 0.29038842814043164,
+      "admission_lag_s": 0.0007430407852905274,
+      "ttft_ms": 36.197169218212366,
+      "tpot_ms": 30.064837442949297,
+      "e2e_ms": 11551.029909867793,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an \"Import File\" or \"Upload File\" option on the Demo Content import page.\n   - This file is usually provided by the theme or plugin developer and contains the demo content in a structured format (e.g., CSV, JSON, XML).\n\n2. **Prepare the File**:\n   - Ensure that the file is correctly formatted and contains all the necessary data for the demo content.\n   - Some themes or plugins may provide instructions on how to prepare the file.\n\n3. **Upload the File**:\n   - Navigate to the Demo Content import page.\n   - Find the section where you can upload the file.\n   - Upload the prepared file and follow",
+      "text_sha256": "f298cd1896cf4094f8b6336e7248d267a0a7cdffefe3e3a51f0f82651d039939"
+    },
+    {
+      "id": "shift-7",
+      "class": "short_decode",
+      "arrival_s": 0.5489455193651849,
+      "sent_s": 0.5497739710845053,
+      "admission_lag_s": 0.0008284517193204444,
+      "ttft_ms": 29.95661413297057,
+      "tpot_ms": 30.35272198653836,
+      "e2e_ms": 11655.049134977162,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as 1000, and cannot be increased. This method is particularly useful when you're using a shared hosting environment where you don't have control over server configurations.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page in your WordPress admin panel.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import File:**\n   - Open the extracted file and locate the import script or configuration file. This is often a PHP file or a JSON file.\n   - Modify the import script to handle the large number of input variables. This might involve splitting the import process into smaller chunks or using a different method to import the data.\n\n4. **Use a Plugin or Custom Script:**\n   - If the theme or plugin you are using has an alternative import method, follow the instructions provided.\n   - Alternatively, you can use a custom script or a plugin that supports large imports. For example, some plugins like \"UpdraftPlus\" or \"Duplicator\" have options to handle large imports.\n\n5. **Upload the Modified Files:**\n   - Upload the modified files to your WordPress site. You may need to upload them to a specific",
+      "text_sha256": "40419c66b746170b8ca849b722d7770a1642961647975a1608bdb2227cdb6d57"
+    },
+    {
+      "id": "shift-8",
+      "class": "short_decode",
+      "arrival_s": 0.5903848044487664,
+      "sent_s": 0.5908646532334387,
+      "admission_lag_s": 0.00047984878467233205,
+      "ttft_ms": 41.370526887476444,
+      "tpot_ms": 30.39399595012008,
+      "e2e_ms": 11682.270975783467,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as 1000, and cannot be increased. This method is particularly useful when you're using a shared hosting environment where you don't have control over server configurations.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page in your WordPress admin panel.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import File:**\n   - Open the extracted file and locate the import script or configuration file. This is often a PHP file or a JSON file.\n   - Modify the import script to handle the large number of input variables. This might involve splitting the import process into smaller chunks or using a different method to import the data.\n\n4. **Use a Plugin or Custom Script:**\n   - If the theme or plugin you are using provides an alternative import method, follow the instructions provided.\n   - Alternatively, you can use a custom script or a plugin that supports large imports. For example, some plugins like \"UpdraftPlus\" or \"Duplicator\" have options to handle large imports.\n\n5. **Upload the Modified File:**\n   - Upload the modified file to your WordPress site. You can do this via FTP or through the",
+      "text_sha256": "62e262d2b516b108c2a01d662300df86e0decadec50df1d7c25571afc5fe6af6"
+    },
+    {
+      "id": "shift-9",
+      "class": "short_decode",
+      "arrival_s": 0.643672551208071,
+      "sent_s": 0.6443653712049127,
+      "admission_lag_s": 0.0006928199968416759,
+      "ttft_ms": 40.330184157937765,
+      "tpot_ms": 30.43523876181276,
+      "e2e_ms": 11697.026629932225,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the demo content section of the plugin or theme documentation.\n   - Download the demo content file.\n\n2. **Prepare the File:**\n   - Ensure the file is in a format that can be imported (usually a CSV or JSON file).\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the import page in your WordPress admin panel.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Steps (if needed):**\n   - If the plugin or theme provides a manual import guide, follow those steps.\n   - This might involve creating posts, pages, and other content manually using the WordPress editor.\n\n5. **Check for Specific Instructions:**\n   - Some plugins or themes provide specific instructions for alternative import methods. Make sure to read these carefully.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import the demo content. If you need further assistance, feel free to ask! \ud83c\udf1f\n\nIf you have any specific questions or need more detailed steps, let me know! \ud83e\udd19\n\n---\n\n**Example of Alternative Import Steps:**\n\n1. **Download the Demo Content File:**\n",
+      "text_sha256": "356378d655d080bd8549e903ac120b962698e73a2ab93f8fa16d37feb96aa730"
+    },
+    {
+      "id": "shift-10",
+      "class": "short_decode",
+      "arrival_s": 0.6662857874983705,
+      "sent_s": 0.6673778723925352,
+      "admission_lag_s": 0.00109208489416468,
+      "ttft_ms": 36.61258798092604,
+      "tpot_ms": 30.444262937129555,
+      "e2e_ms": 11696.765292901546,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as 1000, and cannot be increased. This method is particularly useful when you're using a shared hosting environment where you don't have control over server configurations.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page in your WordPress admin panel.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import File:**\n   - Open the extracted file and locate the import script or configuration file. This is often a PHP file or a JSON file.\n   - Modify the import script to handle the large number of input variables. This might involve splitting the import process into smaller chunks or using a different method to import the data.\n\n4. **Use a Plugin or Custom Script:**\n   - If the theme or plugin you are using has an alternative import method, follow the instructions provided.\n   - Alternatively, you can use a custom script or a plugin that supports large imports. For example, some plugins like \"UpdraftPlus\" or \"Duplicator\" have options to handle large imports.\n\n5. **Upload the Modified Files:**\n   - Upload the modified files to your WordPress site. You may need to upload them to a specific",
+      "text_sha256": "40419c66b746170b8ca849b722d7770a1642961647975a1608bdb2227cdb6d57"
+    },
+    {
+      "id": "shift-11",
+      "class": "short_decode",
+      "arrival_s": 0.7170867169411398,
+      "sent_s": 0.7181203602813184,
+      "admission_lag_s": 0.001033643340178636,
+      "ttft_ms": 39.252594113349915,
+      "tpot_ms": 30.483140052094395,
+      "e2e_ms": 11714.295234065503,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can use the `phpinfo()` function to find the path to your `php.ini` file.\n   - Run `phpinfo();` in your PHP script to see the configuration details.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file using a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher.\n   - For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n\n3. **Restart your web server:**\n   - After making changes to the `php.ini` file, you need to restart your web server (Apache, Nginx, etc.) for the changes to take effect.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message.\n\n",
+      "text_sha256": "f73ac7fe8c8834c3038838e45f7a458ceefa8f18907ffbdba8a1113f43e2da78"
+    },
+    {
+      "id": "shift-12",
+      "class": "short_decode",
+      "arrival_s": 0.7350686973559978,
+      "sent_s": 0.735269867349416,
+      "admission_lag_s": 0.0002011699934182376,
+      "ttft_ms": 40.54911667481065,
+      "tpot_ms": 30.495663460431615,
+      "e2e_ms": 11720.38822202012,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as 1000, and cannot be increased. This method is particularly useful when you're using a shared hosting environment where you don't have control over server configurations.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page in your WordPress admin panel.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Files:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import File:**\n   - Open the extracted files and locate the import file (usually a PHP file like `import.php` or `importer.php`).\n   - Modify the import file to handle the large number of input variables. This might involve changing how the data is processed and imported.\n\n4. **Use a Custom Import Script:**\n   - Create a custom PHP script on your local machine to handle the import process. This script can be designed to handle the large number of input variables more efficiently.\n   - Here\u2019s a basic example of how you might structure such a script:\n\n     ```php\n     <?php\n     // Define the path to the extracted demo content files\n     $demoContentPath = '/path/to/your/extracted/demo/content';\n\n     // Include the necessary files\n     require_once $demoContentPath .",
+      "text_sha256": "2edd89fac5d1634b7709ccd31eed356b194447e78234e71eae623b479da165a3"
+    },
+    {
+      "id": "shift-13",
+      "class": "short_decode",
+      "arrival_s": 0.7714878765635377,
+      "sent_s": 0.7725066193379462,
+      "admission_lag_s": 0.0010187427744084987,
+      "ttft_ms": 39.600406773388386,
+      "tpot_ms": 30.517505872119266,
+      "e2e_ms": 11727.805155795068,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as 1000, and cannot be increased. This method is particularly useful when you're using a shared hosting environment where you don't have control over server configurations.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page in your WordPress admin panel.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Files:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import File:**\n   - Open the extracted files and locate the import file (usually a PHP file like `import.php` or `importer.php`).\n   - Modify the import file to handle the large number of input variables. This might involve changing how the data is processed and imported.\n\n4. **Use a Custom Import Script:**\n   - Create a custom PHP script on your local machine to handle the import process. This script can be used to import the data in smaller chunks, bypassing the `max_input_vars` limit.\n   - Here\u2019s a basic example of how you might structure this script:\n\n     ```php\n     <?php\n     // Define the path to the extracted demo content files\n     $demoContentPath = '/path/to/your/extracted/demo/content';\n\n     // Define the path to the import file",
+      "text_sha256": "3790d747143c56c283350c155cd93d4c9e058271515756fb461a32225c644b78"
+    },
+    {
+      "id": "shift-14",
+      "class": "short_decode",
+      "arrival_s": 0.8918804937966129,
+      "sent_s": 0.8935330421663821,
+      "admission_lag_s": 0.0016525483697691357,
+      "ttft_ms": 42.829828802496195,
+      "tpot_ms": 30.60783193794422,
+      "e2e_ms": 11765.629461035132,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the demo content in a structured format. You may need to prepare the data for import. This often involves organizing the data into a format that can be imported manually or using a script.\n\n4. **Use a Script or Manual Import:**\n   - Depending on the platform or CMS you are using, you may need to write a script to import the data or manually import it through the admin panel.\n   - For example, if you are using WordPress, you might need to use a plugin like \"WP-CLI\" or \"Better WP Security\" to import the data.\n   - Alternatively, you can manually create the necessary posts, pages, and other content types through the admin panel.\n\n5. **Follow the Platform-Specific Instructions:**\n   - Each platform or CMS may have specific instructions for importing demo content. Refer to the documentation or support resources for the platform you are using.\n\n### Example",
+      "text_sha256": "3f548325fd442d99202b9f338e090d5f8893907663ba651d4ff35a5371fb9b27"
+    },
+    {
+      "id": "shift-15",
+      "class": "short_decode",
+      "arrival_s": 0.8929041709355195,
+      "sent_s": 0.8941642013378441,
+      "admission_lag_s": 0.0012600304023245856,
+      "ttft_ms": 42.29339072480798,
+      "tpot_ms": 30.608502819686738,
+      "e2e_ms": 11765.349970664829,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the demo content in a structured format. You may need to prepare the data for import. This often involves organizing the data into a format that can be imported manually or using a script.\n\n4. **Use a Script or Manual Import:**\n   - Depending on the platform or CMS you are using, you may need to write a script to import the data or manually import it through the admin panel.\n   - For example, if you are using WordPress, you might need to use a plugin like \"WP-CLI\" or \"Better WP Security\" to import the data.\n   - Alternatively, you can manually create the necessary posts, pages, and other content types through the admin panel.\n\n5. **Follow the Platform-Specific Instructions:**\n   - Each platform or CMS may have specific instructions for importing demo content. Refer to the documentation or support resources for the platform you are using.\n\n### Example",
+      "text_sha256": "3f548325fd442d99202b9f338e090d5f8893907663ba651d4ff35a5371fb9b27"
+    },
+    {
+      "id": "shift-16",
+      "class": "short_decode",
+      "arrival_s": 0.9101963440946786,
+      "sent_s": 0.9105988470837474,
+      "admission_lag_s": 0.0004025029890687426,
+      "ttft_ms": 43.76612510532141,
+      "tpot_ms": 30.62019743360871,
+      "e2e_ms": 11771.301742177457,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Download the Demo Content File**:\n   - Navigate to the Demo Content import page.\n   - Look for an option to download a file containing the demo content. This file is usually a ZIP or a CSV file.\n\n2. **Upload the File**:\n   - Go to the import page again.\n   - Look for an option to upload a file.\n   - Select the downloaded file and upload it.\n\n3. **Follow the Instructions**:\n   - After uploading the file, follow any additional instructions provided on the import page. This might include selecting specific options or confirming the import process.\n\n### Example Steps\n\n1. **Navigate to the Import Page**:\n   - Go to the Demo Content import page",
+      "text_sha256": "33d631f5272e8b57245aa58023f208c28fdc94d11f2b740217058586fdb498c8"
+    },
+    {
+      "id": "shift-17",
+      "class": "short_decode",
+      "arrival_s": 0.9396970178462779,
+      "sent_s": 0.9405554491095245,
+      "admission_lag_s": 0.000858431263246584,
+      "ttft_ms": 36.5314562804997,
+      "tpot_ms": 30.620041351969654,
+      "e2e_ms": 11764.007294084877,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the demo content in a structured format. You may need to prepare the data for import. This often involves organizing the data into a format that can be easily imported.\n\n4. **Use a Custom Import Script:**\n   - Many themes and plugins provide a custom import script or a manual import process that doesn't rely on the `max_input_vars` setting. Look for a \"Custom Import\" or \"Manual Import\" option in the Demo Content import page.\n   - Follow the instructions provided in the documentation or within the custom import script to import the data.\n\n5. **Manual Import:**\n   - If a custom import script is not available, you can manually import the data. This might involve:\n     - Creating the necessary database entries.\n     - Uploading media files.\n     - Manually inserting data into the database using SQL queries or a database management tool.\n\n6. **Check Documentation:",
+      "text_sha256": "b0634628d404f123a5a88847c1a7cef87347bf30e98069faaec089359d27cd0d"
+    },
+    {
+      "id": "shift-18",
+      "class": "short_decode",
+      "arrival_s": 0.9469331767505361,
+      "sent_s": 0.947228480130434,
+      "admission_lag_s": 0.00029530337989791544,
+      "ttft_ms": 29.88750021904707,
+      "tpot_ms": 30.621380474681022,
+      "e2e_ms": 11757.876222021878,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the demo content in a structured format. You may need to prepare the data for import. This often involves organizing the data into a format that can be easily imported.\n\n4. **Use a Custom Import Script:**\n   - Many themes and plugins provide a custom import script or a manual import process that doesn't rely on the `max_input_vars` setting. Look for a \"Custom Import\" or \"Manual Import\" option in the Demo Content import page.\n   - Follow the instructions provided in the documentation or within the custom import script to import the data.\n\n5. **Manual Import:**\n   - If a custom import script is not available, you can manually import the data. This might involve:\n     - Creating the necessary database entries.\n     - Uploading media files.\n     - Manually inserting data into the database using SQL queries or a database management tool.\n\n6. **Check Documentation:",
+      "text_sha256": "b0634628d404f123a5a88847c1a7cef87347bf30e98069faaec089359d27cd0d"
+    },
+    {
+      "id": "shift-19",
+      "class": "short_decode",
+      "arrival_s": 0.9510037159636624,
+      "sent_s": 0.9516252093017101,
+      "admission_lag_s": 0.0006214933380477294,
+      "ttft_ms": 47.33139183372259,
+      "tpot_ms": 30.620418812389005,
+      "e2e_ms": 11774.951796978712,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` entry.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing the `max_input_vars` value is not possible due to hosting limitations, you can use the \"Alternative Import\" method as suggested in the",
+      "text_sha256": "42cb6ef25fe7ba6618472935e43ead43ea3e8b41d27df6eb4d8b37bd17c42392"
+    },
+    {
+      "id": "shift-20",
+      "class": "short_decode",
+      "arrival_s": 0.9725540664053391,
+      "sent_s": 0.9728848952800035,
+      "admission_lag_s": 0.0003308288746644017,
+      "ttft_ms": 46.02982569485903,
+      "tpot_ms": 30.625176530905243,
+      "e2e_ms": 11775.472437031567,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data, such as demo content, into a WordPress site.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can usually find it in the root directory of your web server (e.g., `/etc/php/7.4/apache2/php.ini` for Apache on Ubuntu).\n\n2. **Edit the `php.ini` file:**\n   - Open the file with a text editor (e.g., `nano`, `vim`, or `vi`).\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n\n3. **Save and close the file.**\n4. **Restart your web server:**\n   - For Apache, you can use:\n     ```sh\n     sudo service apache2 restart\n     ```\n   - For Nginx, you can use:\n     ```sh\n     sudo service nginx restart\n     ```\n\n### 2. Use the \"Alternative Import\" Method\nIf you don't have access to the",
+      "text_sha256": "3ca383ea9e07df4f703cc636519fc2b1a23a92f70966486f75beca9f813f14f9"
+    },
+    {
+      "id": "shift-21",
+      "class": "short_decode",
+      "arrival_s": 1.0557512777563873,
+      "sent_s": 1.0563116860575974,
+      "admission_lag_s": 0.0005604083012100691,
+      "ttft_ms": 37.95133205130696,
+      "tpot_ms": 30.649094106799705,
+      "e2e_ms": 11776.554374955595,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to at least 5000. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing `max_input_vars` is not an option, you can use the \"",
+      "text_sha256": "5f39af1f6ac0b469f8e33a875febae195d620463872bfeadba55316cd67a30f5"
+    },
+    {
+      "id": "shift-22",
+      "class": "short_decode",
+      "arrival_s": 1.14073785835367,
+      "sent_s": 1.141377069056034,
+      "admission_lag_s": 0.000639210702364057,
+      "ttft_ms": 49.43473218008876,
+      "tpot_ms": 30.657926046681,
+      "e2e_ms": 11791.420408058912,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content section of your theme or plugin documentation.\n   - Download the demo content file.\n\n2. **Prepare the File:**\n   - Ensure the file is in a format that can be imported (usually a CSV or JSON file).\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content\" or \"Import\" section of your theme or plugin.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to import the content manually.\n\n4. **Manual Steps (if needed):**\n   - If the plugin or theme provides a manual import process, you may need to:\n     - Create the necessary database entries manually.\n     - Upload images and other media files.\n     - Manually insert the content into the appropriate sections.\n\n5. **Verify the Import:**\n   - After the import process, check the site to ensure all the demo content has been successfully added.\n\nIf you need more specific instructions or have any questions, feel free to ask! Here's a more detailed example of how to use the alternative import method:\n\n### Example: Using the Alternative Import Method\n\n1. **Download the Demo Content File:**\n   - Go to the theme or plugin documentation and",
+      "text_sha256": "e6bcab96b7bd6bada20ddf2cfa9bd4972127bba8e7703fb9761203e43049f6d2"
+    },
+    {
+      "id": "shift-23",
+      "class": "short_decode",
+      "arrival_s": 1.1516250508382708,
+      "sent_s": 1.1517667169682682,
+      "admission_lag_s": 0.00014166612999733097,
+      "ttft_ms": 39.09067530184984,
+      "tpot_ms": 30.658771201248424,
+      "e2e_ms": 11781.400045379996,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content section of your theme or plugin documentation.\n   - Download the demo content file.\n\n2. **Prepare the File:**\n   - Ensure the file is in a format that can be imported (usually a CSV or JSON file).\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content\" or \"Import\" section of your theme or plugin.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to import the content manually.\n\n4. **Manual Steps (if needed):**\n   - If the plugin or theme provides a manual import process, you may need to:\n     - Create the necessary database entries manually.\n     - Upload images and other media files.\n     - Manually insert the content into the appropriate sections.\n\n5. **Verify the Import:**\n   - After the import process, check the site to ensure all the demo content has been successfully added.\n\nIf you need more specific instructions or have any questions, feel free to ask! Here's a more detailed example of how to use the alternative import method:\n\n### Example: Using the Alternative Import Method\n\n1. **Download the Demo Content File:**\n   - Go to the theme or plugin documentation and",
+      "text_sha256": "e6bcab96b7bd6bada20ddf2cfa9bd4972127bba8e7703fb9761203e43049f6d2"
+    },
+    {
+      "id": "shift-24",
+      "class": "short_decode",
+      "arrival_s": 1.2661165403061132,
+      "sent_s": 1.2668349463492632,
+      "admission_lag_s": 0.0007184060431499883,
+      "ttft_ms": 36.57372295856476,
+      "tpot_ms": 30.674443057405107,
+      "e2e_ms": 11784.885413944721,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for WordPress\n\nIf you are using WordPress, here\u2019s a more detailed example:\n\n1. **Download the Import File",
+      "text_sha256": "da923736f6b45c2bf64464b79ae901fd4181e5046bdf6156df7acd348f6f0d86"
+    },
+    {
+      "id": "shift-25",
+      "class": "short_decode",
+      "arrival_s": 1.2855253044080932,
+      "sent_s": 1.2857222952879965,
+      "admission_lag_s": 0.00019699087990332487,
+      "ttft_ms": 38.6181129142642,
+      "tpot_ms": 30.67175449570033,
+      "e2e_ms": 11785.90008476749,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the demo content section of the plugin or theme documentation.\n   - Download the demo content file.\n\n2. **Prepare the File:**\n   - Ensure the file is in the correct format (usually a ZIP or JSON file).\n\n3. **Upload the File:**\n   - Navigate to the import page in your WordPress admin panel.\n   - Look for an option to upload the demo content file.\n\n4. **Use the Alternative Import Method:**\n   - If the import page has an \"Alternative Import\" option, use it.\n   - Follow the instructions provided on the page to import the content.\n\n5. **Manual Import (if needed):**\n   - If the alternative method doesn't work, you might need to manually import the content.\n   - Extract the downloaded file and review the content.\n   - Manually create the posts, pages, and other content as needed.\n\n6. **Check for Errors:**\n   - After importing, check for any errors or missing content.\n   - Make sure all the content is correctly imported.\n\nIf you need more specific instructions or have any questions, feel free to ask! \ud83c\udf1f\n\n### Example of Alternative Import Steps:\n\n1. **Download the Demo Content:**\n   - Go to the plugin or theme documentation",
+      "text_sha256": "6d96a9bdd55803053b3fc01bf7ae68ad56feb197167121458321ae3b15659247"
+    },
+    {
+      "id": "shift-26",
+      "class": "short_decode",
+      "arrival_s": 1.5297429210080424,
+      "sent_s": 1.5300214192830026,
+      "admission_lag_s": 0.00027849827496018165,
+      "ttft_ms": 40.227720979601145,
+      "tpot_ms": 30.701708380502524,
+      "e2e_ms": 11798.982030712068,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the demo content section of the plugin or theme documentation.\n   - Download the demo content file.\n\n2. **Prepare the File:**\n   - Ensure the file is in a format that can be imported (usually a CSV or JSON file).\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the import page in your WordPress admin panel.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Steps (if needed):**\n   - If the plugin or theme provides a manual import guide, follow those steps.\n   - This might involve creating posts, pages, and other content manually using the WordPress editor.\n\n5. **Check for Specific Instructions:**\n   - Some plugins or themes provide specific instructions for alternative import methods. Make sure to read these carefully.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import the demo content. If you need further assistance, feel free to ask! \ud83c\udf1f\n\nIf you have any specific questions or need more detailed steps, let me know! \ud83e\udd19\n\n---\n\n**Example of Alternative Import Steps:**\n\n1. **Download the Demo Content File:**\n",
+      "text_sha256": "356378d655d080bd8549e903ac120b962698e73a2ab93f8fa16d37feb96aa730"
+    },
+    {
+      "id": "shift-27",
+      "class": "short_decode",
+      "arrival_s": 1.5700201821045083,
+      "sent_s": 1.5702923932112753,
+      "admission_lag_s": 0.00027221110676700633,
+      "ttft_ms": 41.021835058927536,
+      "tpot_ms": 30.70011729248082,
+      "e2e_ms": 11799.166758079082,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content**: First, download the demo content package from the source where you usually get it.\n\n2. **Extract the Files**: Extract the downloaded package to a local directory on your computer.\n\n3. **Navigate to the Import Page**: Log in to your WordPress admin panel and navigate to the page where you usually import demo content (e.g., a plugin or theme settings page).\n\n4. **Select the Alternative Import Method**: Look for an option that says \"Alternative Import\" or \"Manual Import.\" This method typically allows you to import content by manually uploading files or pasting data.\n\n5. **Follow the Instructions**: Follow the specific instructions provided on the import page. This might involve:\n   - Uploading specific files (e.g., CSV files, JSON files, or XML files).\n   - Pasting data into designated fields.\n   - Running a script or clicking a button to import the data.\n\n6. **Verify the Import**: After the import process, verify that the content has been successfully imported by checking the site.\n\nIf you need more specific instructions or have any questions about the process, feel free to ask! Here's a more detailed example of how you might proceed:\n\n### Example: Using a Plugin for Alternative Import\n\n1. **Download the Demo Content**: Download the demo content package from",
+      "text_sha256": "76dee96deebd9ecd96bd8732278474d43a1244253b04b6d741c2a5fe5d4f6a39"
+    },
+    {
+      "id": "shift-28",
+      "class": "short_decode",
+      "arrival_s": 1.5770263461915914,
+      "sent_s": 1.5778232524171472,
+      "admission_lag_s": 0.0007969062255557269,
+      "ttft_ms": 33.52476470172405,
+      "tpot_ms": 30.701273360457417,
+      "e2e_ms": 11792.112461756915,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content**: First, download the demo content package from the source where you usually get it.\n\n2. **Extract the Files**: Extract the downloaded package to a local directory on your computer.\n\n3. **Navigate to the Import Page**: Log in to your WordPress admin panel and navigate to the page where you usually import demo content (e.g., a plugin or theme settings page).\n\n4. **Select the Alternative Import Method**: Look for an option that says \"Alternative Import\" or \"Manual Import.\" This method typically allows you to import content by manually uploading files or pasting data.\n\n5. **Follow the Instructions**: Follow the specific instructions provided on the import page. This might involve:\n   - Uploading specific files (e.g., CSV files, JSON files, or XML files).\n   - Pasting data into designated fields.\n   - Running a script or clicking a button to import the data.\n\n6. **Verify the Import**: After the import process, verify that the content has been successfully imported by checking the site.\n\nIf you need more specific instructions or have any questions about the process, feel free to ask! Here's a more detailed example of how you might proceed:\n\n### Example: Using a Plugin for Alternative Import\n\n1. **Download the Demo Content**: Download the demo content package from",
+      "text_sha256": "76dee96deebd9ecd96bd8732278474d43a1244253b04b6d741c2a5fe5d4f6a39"
+    },
+    {
+      "id": "shift-29",
+      "class": "short_decode",
+      "arrival_s": 1.5957448244577173,
+      "sent_s": 1.5977790183387697,
+      "admission_lag_s": 0.002034193881052415,
+      "ttft_ms": 35.52505886182189,
+      "tpot_ms": 30.692835963348184,
+      "e2e_ms": 11790.881232824177,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package.\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the necessary data for the demo content.\n   - You may need to manually prepare the data if the import method requires specific formats or structures.\n\n4. **Use the Alternative Import Method:**\n   - Go back to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the data.\n\n5. **Import the Data:**\n   - Use the provided tools or methods to import the prepared data.\n   - This might involve uploading files, running scripts, or manually entering data.\n\n6. **Verify the Import:**\n   - After the import process, verify that the demo content has been successfully imported.\n   - Check the site to ensure all expected content is present.\n\nIf you need more specific instructions or have any questions about the process, feel free to ask! Here's a more detailed example of how to proceed:\n\n### Example Steps:\n\n1. **Download the Demo Content:**\n   - Navigate to",
+      "text_sha256": "cc16277567f4bf91ea02b1cb5475613aaeb769de7f20d7f3fd11820f7928a433"
+    },
+    {
+      "id": "shift-30",
+      "class": "short_decode",
+      "arrival_s": 1.6146999206127992,
+      "sent_s": 1.6154351471923292,
+      "admission_lag_s": 0.0007352265795299573,
+      "ttft_ms": 39.27164198830724,
+      "tpot_ms": 30.68946936841344,
+      "e2e_ms": 11793.338410090655,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` entry.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing the `max_input_vars` value is not possible due to hosting limitations, you can use the \"Alternative Import\" method as suggested in the message.\n\n####",
+      "text_sha256": "93375b2ba1585b707ba160e5ec96595c26882b6b1565d9633e5f7260af0bc0eb"
+    },
+    {
+      "id": "shift-31",
+      "class": "short_decode",
+      "arrival_s": 1.6569475296153653,
+      "sent_s": 1.6578074903227389,
+      "admission_lag_s": 0.0008599607073735971,
+      "ttft_ms": 36.15881176665425,
+      "tpot_ms": 30.69013873402117,
+      "e2e_ms": 11790.481946896762,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the demo content section of the plugin or theme documentation.\n   - Download the demo content file.\n\n2. **Prepare the File:**\n   - Ensure the file is in a format that can be imported (usually a CSV or JSON file).\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the import page in your WordPress admin panel.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Steps (if needed):**\n   - If the plugin or theme provides a manual import guide, follow those steps.\n   - This might involve creating posts, pages, and other content manually using the WordPress editor.\n\n5. **Check for Specific Instructions:**\n   - Some plugins or themes provide specific instructions for alternative import methods. Make sure to read these carefully.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import the demo content. If you need further assistance, feel free to ask! \ud83c\udf1f\n\nIf you have any specific questions or need more detailed steps, let me know! \ud83e\udd19\n\n---\n\n**Example of Alternative Import Steps:**\n\n1. **Download the Demo Content File:**\n",
+      "text_sha256": "356378d655d080bd8549e903ac120b962698e73a2ab93f8fa16d37feb96aa730"
+    },
+    {
+      "id": "shift-32",
+      "class": "long_prefill",
+      "arrival_s": 1.6664761998212079,
+      "sent_s": 1.6674749641679227,
+      "admission_lag_s": 0.0009987643467148644,
+      "ttft_ms": 494.96880592778325,
+      "tpot_ms": 34.023959507485706,
+      "e2e_ms": 2638.4782548993826,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-33",
+      "class": "long_prefill",
+      "arrival_s": 1.6700913584068058,
+      "sent_s": 1.6704053953289986,
+      "admission_lag_s": 0.0003140369221927841,
+      "ttft_ms": 1025.0995187088847,
+      "tpot_ms": 34.176492257901124,
+      "e2e_ms": 3178.2185309566557,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-34",
+      "class": "long_prefill",
+      "arrival_s": 1.8999172399493518,
+      "sent_s": 1.9000375419855118,
+      "admission_lag_s": 0.00012030203615998047,
+      "ttft_ms": 1339.2018913291395,
+      "tpot_ms": 34.18413174176027,
+      "e2e_ms": 3492.8021910600364,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-35",
+      "class": "long_prefill",
+      "arrival_s": 2.0762201199929256,
+      "sent_s": 2.076782619114965,
+      "admission_lag_s": 0.0005624991220396502,
+      "ttft_ms": 1714.0062879770994,
+      "tpot_ms": 34.0888537614355,
+      "e2e_ms": 3861.604074947536,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-36",
+      "class": "long_prefill",
+      "arrival_s": 2.084110359239996,
+      "sent_s": 2.084588929079473,
+      "admission_lag_s": 0.0004785698394771387,
+      "ttft_ms": 2285.182687919587,
+      "tpot_ms": 33.913962069957975,
+      "e2e_ms": 4421.762298326939,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-37",
+      "class": "long_prefill",
+      "arrival_s": 2.1165567980741304,
+      "sent_s": 2.1176250870339572,
+      "admission_lag_s": 0.001068288959826802,
+      "ttft_ms": 2830.54739004001,
+      "tpot_ms": 33.60268789240055,
+      "e2e_ms": 4947.516727261245,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-38",
+      "class": "long_prefill",
+      "arrival_s": 2.1532357451674353,
+      "sent_s": 2.1534072114154696,
+      "admission_lag_s": 0.0001714662480343243,
+      "ttft_ms": 3373.9367076195776,
+      "tpot_ms": 33.20674971485185,
+      "e2e_ms": 5465.961939655244,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-39",
+      "class": "long_prefill",
+      "arrival_s": 2.2187198330560642,
+      "sent_s": 2.2189911319874227,
+      "admission_lag_s": 0.0002712989313584657,
+      "ttft_ms": 3883.0725150182843,
+      "tpot_ms": 32.888243433147196,
+      "e2e_ms": 5955.031851306558,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-40",
+      "class": "long_prefill",
+      "arrival_s": 2.273801229315035,
+      "sent_s": 2.274159647990018,
+      "admission_lag_s": 0.0003584186749829854,
+      "ttft_ms": 4425.719792023301,
+      "tpot_ms": 32.59482882946493,
+      "e2e_ms": 6479.194008279592,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-41",
+      "class": "long_prefill",
+      "arrival_s": 2.356209761761528,
+      "sent_s": 2.3566659511998296,
+      "admission_lag_s": 0.000456189438301724,
+      "ttft_ms": 4967.92454412207,
+      "tpot_ms": 32.335050869733095,
+      "e2e_ms": 7005.032748915255,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-42",
+      "class": "long_prefill",
+      "arrival_s": 2.5568373965643665,
+      "sent_s": 2.5570800281129777,
+      "admission_lag_s": 0.00024263154861126068,
+      "ttft_ms": 5386.873321142048,
+      "tpot_ms": 31.894052571188364,
+      "e2e_ms": 7396.1986331269145,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-43",
+      "class": "long_prefill",
+      "arrival_s": 2.6656600942849438,
+      "sent_s": 2.6666962821036577,
+      "admission_lag_s": 0.0010361878187139517,
+      "ttft_ms": 5891.408843919635,
+      "tpot_ms": 31.53447343391322,
+      "e2e_ms": 7878.080670256168,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-44",
+      "class": "long_prefill",
+      "arrival_s": 2.667629555788204,
+      "sent_s": 2.6684344480745494,
+      "admission_lag_s": 0.0008048922863452823,
+      "ttft_ms": 6527.558238245547,
+      "tpot_ms": 31.212084645789766,
+      "e2e_ms": 8493.919570930302,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-45",
+      "class": "long_prefill",
+      "arrival_s": 2.7131537102152077,
+      "sent_s": 2.7146111400797963,
+      "admission_lag_s": 0.001457429864588633,
+      "ttft_ms": 7113.893100060523,
+      "tpot_ms": 30.86856676502124,
+      "e2e_ms": 9058.61280625686,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-46",
+      "class": "long_prefill",
+      "arrival_s": 2.7166603444973996,
+      "sent_s": 2.7171790772117674,
+      "admission_lag_s": 0.0005187327143678644,
+      "ttft_ms": 7768.886495847255,
+      "tpot_ms": 28.756318207357136,
+      "e2e_ms": 9580.534542910755,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-47",
+      "class": "long_prefill",
+      "arrival_s": 2.746904257849632,
+      "sent_s": 2.747161437291652,
+      "admission_lag_s": 0.0002571794420198614,
+      "ttft_ms": 8415.448191110045,
+      "tpot_ms": 25.88898850427497,
+      "e2e_ms": 10046.454466879368,
+      "usage": {
+        "prompt_tokens": 3072,
+        "total_tokens": 3136,
+        "completion_tokens": 64
+      },
+      "text": "\\_vars (1000)\nMinimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page. PHP max\\_input\\_vars (1000)\nMinimum 50",
+      "text_sha256": "9a8e4a6938e7d80c9ee8220fcbee256819ac5fd582601dee0eb21b4bb0c21f31"
+    },
+    {
+      "id": "shift-48",
+      "class": "short_decode",
+      "arrival_s": 2.7587387710436455,
+      "sent_s": 2.7594973002560437,
+      "admission_lag_s": 0.0007585292123981624,
+      "ttft_ms": 8431.19033286348,
+      "tpot_ms": 20.821588731543514,
+      "e2e_ms": 16405.858817044646,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` entry.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing the `max_input_vars` value is not possible, you can use the \"Alternative Import\" method as suggested in the message.\n\n#### Steps to Use Alternative",
+      "text_sha256": "15c11dd3d3424089435a130f271794318e4c4c1d7fddb869231c5766154ed155"
+    },
+    {
+      "id": "shift-49",
+      "class": "short_decode",
+      "arrival_s": 2.7712333767085595,
+      "sent_s": 2.7714437120594084,
+      "admission_lag_s": 0.00021033535084891142,
+      "ttft_ms": 8419.285096228123,
+      "tpot_ms": 20.822558686983413,
+      "e2e_ms": 16394.32507334277,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` entry.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing the `max_input_vars` value is not possible, you can use the \"Alternative Import\" method as suggested in the message.\n\n#### Steps to Use Alternative",
+      "text_sha256": "15c11dd3d3424089435a130f271794318e4c4c1d7fddb869231c5766154ed155"
+    },
+    {
+      "id": "shift-50",
+      "class": "short_decode",
+      "arrival_s": 2.7783800641591907,
+      "sent_s": 2.779457102995366,
+      "admission_lag_s": 0.0010770388361751593,
+      "ttft_ms": 8440.870344173163,
+      "tpot_ms": 20.796699483463097,
+      "e2e_ms": 16406.00624633953,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file containing the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include specifying the file type, selecting categories, or customizing settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Demo Content File**:\n   - Go",
+      "text_sha256": "72de61d9fc91de4c1bfe3968feeb44efe85ae8836f837d767a69238812ea4e23"
+    },
+    {
+      "id": "shift-51",
+      "class": "short_decode",
+      "arrival_s": 2.8939389506852424,
+      "sent_s": 2.8941455790773034,
+      "admission_lag_s": 0.00020662839206098127,
+      "ttft_ms": 8326.209200080484,
+      "tpot_ms": 20.797528759345372,
+      "e2e_ms": 16291.662714909762,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file containing the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include specifying the file type, selecting categories, or customizing settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Demo Content File**:\n   - Go",
+      "text_sha256": "72de61d9fc91de4c1bfe3968feeb44efe85ae8836f837d767a69238812ea4e23"
+    },
+    {
+      "id": "shift-52",
+      "class": "short_decode",
+      "arrival_s": 2.9480453047070485,
+      "sent_s": 2.948874967172742,
+      "admission_lag_s": 0.0008296624656933815,
+      "ttft_ms": 8301.587662193924,
+      "tpot_ms": 20.771978015697734,
+      "e2e_ms": 16257.255242206156,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include specifying the file type, selecting categories, or customizing settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Demo Content File**",
+      "text_sha256": "87a718ea4956cfe655eaa6f18cf686d33c41cd32d7a389eca6d1cb74036c75d6"
+    },
+    {
+      "id": "shift-53",
+      "class": "short_decode",
+      "arrival_s": 3.0274897650202797,
+      "sent_s": 3.0284444610588253,
+      "admission_lag_s": 0.0009546960385455883,
+      "ttft_ms": 8222.057033330202,
+      "tpot_ms": 20.772702456999074,
+      "e2e_ms": 16178.002074360847,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include specifying the file type, selecting categories, or customizing settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Demo Content File**",
+      "text_sha256": "87a718ea4956cfe655eaa6f18cf686d33c41cd32d7a389eca6d1cb74036c75d6"
+    },
+    {
+      "id": "shift-54",
+      "class": "short_decode",
+      "arrival_s": 3.0830100733225136,
+      "sent_s": 3.0831971880979836,
+      "admission_lag_s": 0.00018711477546995425,
+      "ttft_ms": 8196.833139285445,
+      "tpot_ms": 20.747800819653598,
+      "e2e_ms": 16143.240853212774,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to at least 5000. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing `max_input_vars` is not an option, you can use the \"",
+      "text_sha256": "5f39af1f6ac0b469f8e33a875febae195d620463872bfeadba55316cd67a30f5"
+    },
+    {
+      "id": "shift-55",
+      "class": "short_decode",
+      "arrival_s": 3.161537096690043,
+      "sent_s": 3.1635618903674185,
+      "admission_lag_s": 0.0020247936773754027,
+      "ttft_ms": 8116.498971823603,
+      "tpot_ms": 20.748612305572543,
+      "e2e_ms": 16063.217484857887,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to at least 5000. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing `max_input_vars` is not an option, you can use the \"",
+      "text_sha256": "5f39af1f6ac0b469f8e33a875febae195d620463872bfeadba55316cd67a30f5"
+    },
+    {
+      "id": "shift-56",
+      "class": "short_decode",
+      "arrival_s": 3.206287860289344,
+      "sent_s": 3.2067754273302853,
+      "admission_lag_s": 0.000487567040941439,
+      "ttft_ms": 8103.410960640758,
+      "tpot_ms": 20.72182810541933,
+      "e2e_ms": 16039.871125016361,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` path.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message.\n\n1. **Navigate to the Demo Content Import Page:**\n   - Go to the",
+      "text_sha256": "f42f6067cd76262a3194cc037c440aee747116e587982b7b1e0c58ae95bbe0c9"
+    },
+    {
+      "id": "shift-57",
+      "class": "short_decode",
+      "arrival_s": 3.239537429750404,
+      "sent_s": 3.2403703713789582,
+      "admission_lag_s": 0.0008329416285541846,
+      "ttft_ms": 8069.852159824222,
+      "tpot_ms": 20.72260984859135,
+      "e2e_ms": 16006.61173183471,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` path.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message.\n\n1. **Navigate to the Demo Content Import Page:**\n   - Go to the",
+      "text_sha256": "f42f6067cd76262a3194cc037c440aee747116e587982b7b1e0c58ae95bbe0c9"
+    },
+    {
+      "id": "shift-58",
+      "class": "short_decode",
+      "arrival_s": 3.249809235645365,
+      "sent_s": 3.2501710522919893,
+      "admission_lag_s": 0.00036181664662437996,
+      "ttft_ms": 8089.80612270534,
+      "tpot_ms": 20.696230471017465,
+      "e2e_ms": 16016.46239310503,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file.\n\n2. **Prepare the Data:**\n   - The demo content file is usually a compressed archive (e.g., ZIP, TAR).\n   - Extract the contents of the archive to a local directory.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Import Steps:**\n   - You might need to upload individual files or directories.\n   - Some plugins or themes provide a step-by-step guide for manual import.\n\n5. **Verify the Import:**\n   - After the import process, verify that all the demo content has been successfully added to your site.\n\nIf you need more specific instructions or have any questions, feel free to ask! Here's a more detailed example of how to proceed with the manual import:\n\n### Example: Manual Import via FTP\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file (e.g., `demo-content.zip`).\n\n2. **Extract the Archive:**\n   - Extract",
+      "text_sha256": "8a16702bf5d8d552f5493b6d592fa16e01a2e401b32205830c278b1a56d05db5"
+    },
+    {
+      "id": "shift-59",
+      "class": "short_decode",
+      "arrival_s": 3.2524296350347743,
+      "sent_s": 3.252594013232738,
+      "admission_lag_s": 0.000164378197963444,
+      "ttft_ms": 8087.41169096902,
+      "tpot_ms": 20.697039132573043,
+      "e2e_ms": 16014.377678744495,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file.\n\n2. **Prepare the Data:**\n   - The demo content file is usually a compressed archive (e.g., ZIP, TAR).\n   - Extract the contents of the archive to a local directory.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Import Steps:**\n   - You might need to upload individual files or directories.\n   - Some plugins or themes provide a step-by-step guide for manual import.\n\n5. **Verify the Import:**\n   - After the import process, verify that all the demo content has been successfully added to your site.\n\nIf you need more specific instructions or have any questions, feel free to ask! Here's a more detailed example of how to proceed with the manual import:\n\n### Example: Manual Import via FTP\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file (e.g., `demo-content.zip`).\n\n2. **Extract the Archive:**\n   - Extract",
+      "text_sha256": "8a16702bf5d8d552f5493b6d592fa16e01a2e401b32205830c278b1a56d05db5"
+    },
+    {
+      "id": "shift-60",
+      "class": "short_decode",
+      "arrival_s": 3.2766891176964195,
+      "sent_s": 3.2774265273474157,
+      "admission_lag_s": 0.0007374096509962236,
+      "ttft_ms": 8092.006478924304,
+      "tpot_ms": 20.67117357636284,
+      "e2e_ms": 16009.065958671272,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an \"Import File\" or \"Upload File\" option on the Demo Content import page.\n   - This file usually contains the serialized data of the demo content.\n\n2. **Prepare the Import File**:\n   - Ensure that the file is correctly formatted and contains all the necessary data for the demo content.\n   - If you need to create this file, you might need to export the demo content from another instance of the same CMS or theme and then modify it to fit your needs.\n\n3. **Upload the File**:\n   - Navigate to the Demo Content import page.\n   - Find the section where you can upload a file and upload the prepared file.\n\n",
+      "text_sha256": "47791827b0979fd4d7f26423088bd537a8cf1b6fc6560d1bba92942bec070949"
+    },
+    {
+      "id": "shift-61",
+      "class": "short_decode",
+      "arrival_s": 3.3297305275191014,
+      "sent_s": 3.3299249350093305,
+      "admission_lag_s": 0.0001944074902291426,
+      "ttft_ms": 8039.5459472201765,
+      "tpot_ms": 20.671921762742354,
+      "e2e_ms": 15956.891982350498,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an \"Import File\" or \"Upload File\" option on the Demo Content import page.\n   - This file usually contains the serialized data of the demo content.\n\n2. **Prepare the Import File**:\n   - Ensure that the file is correctly formatted and contains all the necessary data for the demo content.\n   - If you need to create this file, you might need to export the demo content from another instance of the same CMS or theme and then modify it to fit your needs.\n\n3. **Upload the File**:\n   - Navigate to the Demo Content import page.\n   - Find the section where you can upload a file and upload the prepared file.\n\n",
+      "text_sha256": "47791827b0979fd4d7f26423088bd537a8cf1b6fc6560d1bba92942bec070949"
+    },
+    {
+      "id": "shift-62",
+      "class": "short_decode",
+      "arrival_s": 3.353928703780578,
+      "sent_s": 3.3541478672996163,
+      "admission_lag_s": 0.00021916351903827902,
+      "ttft_ms": 8045.667876023799,
+      "tpot_ms": 20.643696153667747,
+      "e2e_ms": 15952.203502878547,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` path.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message.\n\n1. **Navigate to the Demo Content Import Page:**\n   - Go to the",
+      "text_sha256": "f42f6067cd76262a3194cc037c440aee747116e587982b7b1e0c58ae95bbe0c9"
+    },
+    {
+      "id": "shift-63",
+      "class": "short_decode",
+      "arrival_s": 3.3783062197572353,
+      "sent_s": 3.378797711338848,
+      "admission_lag_s": 0.0004914915816125465,
+      "ttft_ms": 8021.056880708784,
+      "tpot_ms": 20.6444242691947,
+      "e2e_ms": 15927.871375810355,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` path.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message.\n\n1. **Navigate to the Demo Content Import Page:**\n   - Go to the",
+      "text_sha256": "f42f6067cd76262a3194cc037c440aee747116e587982b7b1e0c58ae95bbe0c9"
+    },
+    {
+      "id": "shift-64",
+      "class": "short_decode",
+      "arrival_s": 3.3832247307914196,
+      "sent_s": 3.3833324890583754,
+      "admission_lag_s": 0.00010775826695574864,
+      "ttft_ms": 8046.557642985135,
+      "tpot_ms": 20.61604331405566,
+      "e2e_ms": 15942.502232268453,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` entry.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing the `max_input_vars` value is not possible due to hosting limitations, you can use the \"Alternative Import\" method as suggested in the",
+      "text_sha256": "42cb6ef25fe7ba6618472935e43ead43ea3e8b41d27df6eb4d8b37bd17c42392"
+    },
+    {
+      "id": "shift-65",
+      "class": "short_decode",
+      "arrival_s": 3.528290813150372,
+      "sent_s": 3.5286104530096054,
+      "admission_lag_s": 0.0003196398592333338,
+      "ttft_ms": 7901.31601318717,
+      "tpot_ms": 20.616983407597708,
+      "e2e_ms": 15797.620658297092,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` entry.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the `php.ini` file or if increasing the `max_input_vars` value is not possible due to hosting limitations, you can use the \"Alternative Import\" method as suggested in the",
+      "text_sha256": "42cb6ef25fe7ba6618472935e43ead43ea3e8b41d27df6eb4d8b37bd17c42392"
+    },
+    {
+      "id": "shift-66",
+      "class": "short_decode",
+      "arrival_s": 3.647447663096591,
+      "sent_s": 3.6480644773691893,
+      "admission_lag_s": 0.0006168142725981873,
+      "ttft_ms": 7812.442617956549,
+      "tpot_ms": 20.587482678098482,
+      "e2e_ms": 15697.448483668268,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-67",
+      "class": "short_decode",
+      "arrival_s": 3.649268027130548,
+      "sent_s": 3.6494608861394227,
+      "admission_lag_s": 0.0001928590088744464,
+      "ttft_ms": 7811.057020910084,
+      "tpot_ms": 20.58856102684148,
+      "e2e_ms": 15696.475894190371,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-68",
+      "class": "short_decode",
+      "arrival_s": 3.653122007321522,
+      "sent_s": 3.653915988281369,
+      "admission_lag_s": 0.0007939809598473957,
+      "ttft_ms": 7836.042279843241,
+      "tpot_ms": 20.561202443824893,
+      "e2e_ms": 15710.982815828174,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the demo content in a structured format. You may need to prepare the data for import. This often involves organizing the data into a format that can be imported manually or using a script.\n\n4. **Use a Script or Manual Import:**\n   - Depending on the platform or CMS you are using, you may need to write a script to import the data or manually import it through the admin panel.\n   - For example, if you are using WordPress, you might need to use a plugin like \"WP-CLI\" or \"Better WP Security\" to import the data.\n   - Alternatively, you can manually create the necessary posts, pages, and other content types through the admin panel.\n\n5. **Follow the Platform-Specific Instructions:**\n   - Each platform or CMS may have specific instructions for importing demo content. Refer to the documentation or support resources for the platform you are using.\n\n### Example",
+      "text_sha256": "3f548325fd442d99202b9f338e090d5f8893907663ba651d4ff35a5371fb9b27"
+    },
+    {
+      "id": "shift-69",
+      "class": "short_decode",
+      "arrival_s": 3.7999363384071114,
+      "sent_s": 3.800883220974356,
+      "admission_lag_s": 0.0009468825672445114,
+      "ttft_ms": 7689.108703285456,
+      "tpot_ms": 20.56211372351094,
+      "e2e_ms": 15564.398259390146,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the demo content in a structured format. You may need to prepare the data for import. This often involves organizing the data into a format that can be imported manually or using a script.\n\n4. **Use a Script or Manual Import:**\n   - Depending on the platform or CMS you are using, you may need to write a script to import the data or manually import it through the admin panel.\n   - For example, if you are using WordPress, you might need to use a plugin like \"WP-CLI\" or \"Better WP Security\" to import the data.\n   - Alternatively, you can manually create the necessary posts, pages, and other content types through the admin panel.\n\n5. **Follow the Platform-Specific Instructions:**\n   - Each platform or CMS may have specific instructions for importing demo content. Refer to the documentation or support resources for the platform you are using.\n\n### Example",
+      "text_sha256": "3f548325fd442d99202b9f338e090d5f8893907663ba651d4ff35a5371fb9b27"
+    },
+    {
+      "id": "shift-70",
+      "class": "short_decode",
+      "arrival_s": 3.833134719106733,
+      "sent_s": 3.8336302381940186,
+      "admission_lag_s": 0.000495519087285512,
+      "ttft_ms": 7686.350557021797,
+      "tpot_ms": 20.53319264504835,
+      "e2e_ms": 15550.563340075314,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file.\n\n2. **Prepare the Data:**\n   - The demo content file is usually a compressed archive (e.g., ZIP, TAR).\n   - Extract the contents of the archive to a local directory.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Import Steps:**\n   - You might need to upload individual files or directories.\n   - Some plugins or themes provide a step-by-step guide for manual import.\n\n5. **Verify the Import:**\n   - After the import process, verify that all the demo content has been successfully added to your site.\n\nIf you need more specific instructions or have any questions, feel free to ask! Here's a more detailed example of how to proceed with the manual import:\n\n### Example: Manual Import via FTP\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file (e.g., `demo-content.zip`).\n\n2. **Extract the Archive:**\n   - Extract",
+      "text_sha256": "8a16702bf5d8d552f5493b6d592fa16e01a2e401b32205830c278b1a56d05db5"
+    },
+    {
+      "id": "shift-71",
+      "class": "short_decode",
+      "arrival_s": 3.9125508744900896,
+      "sent_s": 3.913616819307208,
+      "admission_lag_s": 0.0010659448171184138,
+      "ttft_ms": 7606.39265878126,
+      "tpot_ms": 20.53397496330598,
+      "e2e_ms": 15470.90506972745,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file.\n\n2. **Prepare the Data:**\n   - The demo content file is usually a compressed archive (e.g., ZIP, TAR).\n   - Extract the contents of the archive to a local directory.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the Demo Content import page.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Import Steps:**\n   - You might need to upload individual files or directories.\n   - Some plugins or themes provide a step-by-step guide for manual import.\n\n5. **Verify the Import:**\n   - After the import process, verify that all the demo content has been successfully added to your site.\n\nIf you need more specific instructions or have any questions, feel free to ask! Here's a more detailed example of how to proceed with the manual import:\n\n### Example: Manual Import via FTP\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content file (e.g., `demo-content.zip`).\n\n2. **Extract the Archive:**\n   - Extract",
+      "text_sha256": "8a16702bf5d8d552f5493b6d592fa16e01a2e401b32205830c278b1a56d05db5"
+    },
+    {
+      "id": "shift-72",
+      "class": "short_decode",
+      "arrival_s": 4.168359783371288,
+      "sent_s": 4.169559705071151,
+      "admission_lag_s": 0.001199921699862827,
+      "ttft_ms": 7380.949384067208,
+      "tpot_ms": 20.503079178244576,
+      "e2e_ms": 15233.62870933488,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and upload it back to your server.\n\n3. **Restart your web server:**\n   - After saving the changes, you need to restart your web server (Apache, Nginx, etc.) for the changes to take effect",
+      "text_sha256": "cf5d48c7c77b64d560e72490ce7f8f7e7344cf525c9d5b214fc0857691293522"
+    },
+    {
+      "id": "shift-73",
+      "class": "short_decode",
+      "arrival_s": 4.176809167190878,
+      "sent_s": 4.177026706282049,
+      "admission_lag_s": 0.00021753909117183667,
+      "ttft_ms": 7373.494932893664,
+      "tpot_ms": 20.504111281836856,
+      "e2e_ms": 15226.56955383718,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` value. Here\u2019s how you can do it:\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Upload this file to your server and access it via your web browser. Look for the `Loaded Configuration File` entry to find the path to your `php.ini` file.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to 5000 or higher. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and upload it back to your server.\n\n3. **Restart your web server:**\n   - After saving the changes, you need to restart your web server (Apache, Nginx, etc.) for the changes to take effect",
+      "text_sha256": "cf5d48c7c77b64d560e72490ce7f8f7e7344cf525c9d5b214fc0857691293522"
+    },
+    {
+      "id": "shift-74",
+      "class": "short_decode",
+      "arrival_s": 4.206172417497717,
+      "sent_s": 4.2072347132489085,
+      "admission_lag_s": 0.0010622957511916553,
+      "ttft_ms": 7373.810714110732,
+      "tpot_ms": 20.473565675279335,
+      "e2e_ms": 15215.186367742717,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the necessary data for the demo content. You may need to prepare this data for import. This often involves organizing the data into a format that can be easily imported.\n\n4. **Use a Database Management Tool:**\n   - Use a database management tool like phpMyAdmin, MySQL Workbench, or any other tool you prefer.\n   - Import the SQL files (usually found in the extracted directory) into your database. These SQL files contain the necessary data and structure for the demo content.\n\n5. **Manually Import Other Files:**\n   - If the demo content includes other files (e.g., images, XML files, etc.), you may need to manually upload these files to the appropriate directories on your server.\n   - Ensure that the file paths in the database match the actual file paths on your server.\n\n6. **Run Additional Setup Scripts:**\n   - Some themes or plugins may require",
+      "text_sha256": "7a4c930c93621a2dae943bf043ab42e0739e2b178eecab8d924712be1c5dd44a"
+    },
+    {
+      "id": "shift-75",
+      "class": "short_decode",
+      "arrival_s": 4.252994503355795,
+      "sent_s": 4.253290760330856,
+      "admission_lag_s": 0.00029625697506041604,
+      "ttft_ms": 7327.793542761356,
+      "tpot_ms": 20.474249929889996,
+      "e2e_ms": 15169.431265909225,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method bypasses the direct import process that relies on the `max_input_vars` setting.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Prepare the Data:**\n   - The extracted files will contain the necessary data for the demo content. You may need to prepare this data for import. This often involves organizing the data into a format that can be easily imported.\n\n4. **Use a Database Management Tool:**\n   - Use a database management tool like phpMyAdmin, MySQL Workbench, or any other tool you prefer.\n   - Import the SQL files (usually found in the extracted directory) into your database. These SQL files contain the necessary data and structure for the demo content.\n\n5. **Manually Import Other Files:**\n   - If the demo content includes other files (e.g., images, XML files, etc.), you may need to manually upload these files to the appropriate directories on your server.\n   - Ensure that the file paths in the database match the actual file paths on your server.\n\n6. **Run Additional Setup Scripts:**\n   - Some themes or plugins may require",
+      "text_sha256": "7a4c930c93621a2dae943bf043ab42e0739e2b178eecab8d924712be1c5dd44a"
+    },
+    {
+      "id": "shift-76",
+      "class": "short_decode",
+      "arrival_s": 4.329152170443895,
+      "sent_s": 4.329378366004676,
+      "admission_lag_s": 0.00022619556078051772,
+      "ttft_ms": 7281.6580561921,
+      "tpot_ms": 20.444842898007238,
+      "e2e_ms": 15112.032886128873,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Download the Demo Content File**:\n   - Navigate to the \"Demo Content\" or \"Import\" section of your CMS or theme.\n   - Download the demo content file that is provided. This file usually contains the necessary data in a format that can be imported.\n\n2. **Upload the File**:\n   - Go to the \"Import\" or \"Alternative Import\" section of your CMS or theme.\n   - Upload the downloaded file.\n\n3. **Follow the Instructions**:\n   - Follow the on-screen instructions to complete the import process. This might involve selecting the file, confirming the import, and waiting for the process to complete.\n\n### Example Steps for a Specific CMS or Theme\n\nSince you didn't specify",
+      "text_sha256": "6efc556d522f67ada749eeeb6db6cf502b6116ee3df200406973c321281056c4"
+    },
+    {
+      "id": "shift-77",
+      "class": "short_decode",
+      "arrival_s": 4.364845623871734,
+      "sent_s": 4.364988204091787,
+      "admission_lag_s": 0.00014258022005364523,
+      "ttft_ms": 7246.06674304232,
+      "tpot_ms": 20.445673713124997,
+      "e2e_ms": 15076.759775169194,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Download the Demo Content File**:\n   - Navigate to the \"Demo Content\" or \"Import\" section of your CMS or theme.\n   - Download the demo content file that is provided. This file usually contains the necessary data in a format that can be imported.\n\n2. **Upload the File**:\n   - Go to the \"Import\" or \"Alternative Import\" section of your CMS or theme.\n   - Upload the downloaded file.\n\n3. **Follow the Instructions**:\n   - Follow the on-screen instructions to complete the import process. This might involve selecting the file, confirming the import, and waiting for the process to complete.\n\n### Example Steps for a Specific CMS or Theme\n\nSince you didn't specify",
+      "text_sha256": "6efc556d522f67ada749eeeb6db6cf502b6116ee3df200406973c321281056c4"
+    },
+    {
+      "id": "shift-78",
+      "class": "short_decode",
+      "arrival_s": 4.421269507661773,
+      "sent_s": 4.421715921256691,
+      "admission_lag_s": 0.0004464135949184822,
+      "ttft_ms": 7222.040886059403,
+      "tpot_ms": 20.40849127332551,
+      "e2e_ms": 15038.493043743074,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-79",
+      "class": "short_decode",
+      "arrival_s": 4.549623504646859,
+      "sent_s": 4.550529426429421,
+      "admission_lag_s": 0.0009059217825617694,
+      "ttft_ms": 7093.242973554879,
+      "tpot_ms": 20.40930131970669,
+      "e2e_ms": 14910.005379002541,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-80",
+      "class": "short_decode",
+      "arrival_s": 4.700548033123426,
+      "sent_s": 4.700772607233375,
+      "admission_lag_s": 0.0002245741099491383,
+      "ttft_ms": 6973.469081800431,
+      "tpot_ms": 20.3752019588517,
+      "e2e_ms": 14777.171432040632,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an \"Import File\" or \"Upload File\" option on the Demo Content import page.\n   - This file usually contains the serialized data of the demo content.\n\n2. **Prepare the Import File**:\n   - Ensure that the file is correctly formatted and contains all the necessary data.\n   - If you need to create the file, you might need to export the demo content from another instance of the CMS or theme and then modify it to fit your needs.\n\n3. **Upload the File**:\n   - Navigate to the Demo Content import page.\n   - Find the \"Import File\" or \"Upload File\" option and upload the prepared file.\n\n4.",
+      "text_sha256": "532b9b9c3509766f5058f3da68a72f608eb087780365a6fe76d6a40343c6278b"
+    },
+    {
+      "id": "shift-81",
+      "class": "short_decode",
+      "arrival_s": 4.753458442458537,
+      "sent_s": 4.753650013357401,
+      "admission_lag_s": 0.00019157089886423506,
+      "ttft_ms": 6920.630245003849,
+      "tpot_ms": 20.37600061537664,
+      "e2e_ms": 14724.638480693102,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an \"Import File\" or \"Upload File\" option on the Demo Content import page.\n   - This file usually contains the serialized data of the demo content.\n\n2. **Prepare the Import File**:\n   - Ensure that the file is correctly formatted and contains all the necessary data.\n   - If you need to create the file, you might need to export the demo content from another instance of the CMS or theme and then modify it to fit your needs.\n\n3. **Upload the File**:\n   - Navigate to the Demo Content import page.\n   - Find the \"Import File\" or \"Upload File\" option and upload the prepared file.\n\n4.",
+      "text_sha256": "532b9b9c3509766f5058f3da68a72f608eb087780365a6fe76d6a40343c6278b"
+    },
+    {
+      "id": "shift-82",
+      "class": "short_decode",
+      "arrival_s": 4.802296013178414,
+      "sent_s": 4.803888030350208,
+      "admission_lag_s": 0.0015920171717942466,
+      "ttft_ms": 6899.911773856729,
+      "tpot_ms": 20.344073496340695,
+      "e2e_ms": 14691.691922955215,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an \"Import File\" or \"Upload File\" option on the Demo Content import page.\n   - This file usually contains the serialized data of the demo content.\n\n2. **Prepare the Import File**:\n   - Ensure that the file is correctly formatted and contains all the necessary data for the demo content.\n   - If you need to create this file, you might need to export the demo content from another instance of the same CMS or theme and then modify it to fit your needs.\n\n3. **Upload the File**:\n   - Navigate to the Demo Content import page.\n   - Use the \"Upload File\" or \"Import File\" button to upload the",
+      "text_sha256": "49eb5433c31c52e5e15ba02770720f97484fe2903e09d9112c697c44a0e7eefd"
+    },
+    {
+      "id": "shift-83",
+      "class": "short_decode",
+      "arrival_s": 4.816489241791038,
+      "sent_s": 4.816616692114621,
+      "admission_lag_s": 0.0001274503235837443,
+      "ttft_ms": 6887.209183070809,
+      "tpot_ms": 20.344994331201825,
+      "e2e_ms": 14679.342011921108,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere are the general steps to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an \"Import File\" or \"Upload File\" option on the Demo Content import page.\n   - This file usually contains the serialized data of the demo content.\n\n2. **Prepare the Import File**:\n   - Ensure that the file is correctly formatted and contains all the necessary data for the demo content.\n   - If you need to create this file, you might need to export the demo content from another instance of the same CMS or theme and then modify it to fit your needs.\n\n3. **Upload the File**:\n   - Navigate to the Demo Content import page.\n   - Use the \"Upload File\" or \"Import File\" button to upload the",
+      "text_sha256": "49eb5433c31c52e5e15ba02770720f97484fe2903e09d9112c697c44a0e7eefd"
+    },
+    {
+      "id": "shift-84",
+      "class": "short_decode",
+      "arrival_s": 4.835376931003874,
+      "sent_s": 4.8361324751749635,
+      "admission_lag_s": 0.0007555441710893618,
+      "ttft_ms": 6903.272410854697,
+      "tpot_ms": 20.295779611039954,
+      "e2e_ms": 14676.556001883,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` path.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to at least 5000. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message.\n\n1. **Navigate to the Demo Content Import Page:**\n   -",
+      "text_sha256": "ea0e2ebf479c88a4185c064d235732d21dc2e8eab196d21979d7f50676cae795"
+    },
+    {
+      "id": "shift-85",
+      "class": "short_decode",
+      "arrival_s": 4.846730201238259,
+      "sent_s": 4.847487491089851,
+      "admission_lag_s": 0.0007572898515917359,
+      "ttft_ms": 6891.929724253714,
+      "tpot_ms": 20.296428887557735,
+      "e2e_ms": 14665.461988188326,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that the `max_input_vars` setting in your PHP configuration is set to 1000, but it needs to be at least 5000 to handle the number of input variables being processed. This is a common issue when importing large amounts of data or when dealing with complex forms.\n\nHere are a few steps you can take to resolve this issue:\n\n### 1. Increase `max_input_vars` in PHP Configuration\nIf you have access to your server's PHP configuration file (usually `php.ini`), you can increase the `max_input_vars` setting.\n\n1. **Locate the `php.ini` file:**\n   - You can find the location of your `php.ini` file by creating a PHP file with the following content:\n     ```php\n     <?php\n     phpinfo();\n     ?>\n     ```\n   - Access this file via your web browser and look for the `Loaded Configuration File` path.\n\n2. **Edit the `php.ini` file:**\n   - Open the `php.ini` file in a text editor.\n   - Find the line that starts with `max_input_vars` and change the value to at least 5000. For example:\n     ```ini\n     max_input_vars = 5000\n     ```\n   - Save the file and restart your web server to apply the changes.\n\n### 2. Use Alternative Import Method\nIf you don't have access to the server configuration or if increasing `max_input_vars` is not an option, you can use the \"Alternative Import\" method as suggested in the message.\n\n1. **Navigate to the Demo Content Import Page:**\n   -",
+      "text_sha256": "ea0e2ebf479c88a4185c064d235732d21dc2e8eab196d21979d7f50676cae795"
+    },
+    {
+      "id": "shift-86",
+      "class": "short_decode",
+      "arrival_s": 4.882476556134556,
+      "sent_s": 4.883496890310198,
+      "admission_lag_s": 0.0010203341756422901,
+      "ttft_ms": 6890.942130703479,
+      "tpot_ms": 20.250076590976423,
+      "e2e_ms": 14646.721465047449,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-87",
+      "class": "short_decode",
+      "arrival_s": 5.027842219085888,
+      "sent_s": 5.028893171343952,
+      "admission_lag_s": 0.0010509522580646191,
+      "ttft_ms": 6745.56293990463,
+      "tpot_ms": 20.250914952725015,
+      "e2e_ms": 14501.663366798311,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a Specific CMS or Theme\n\n#### For WordPress:\n\n1. **Download the Import File**:\n   - Go",
+      "text_sha256": "3df5dc9bc296f06edfc22a0a973b4fa65611fe8e625d3697c15623390618c379"
+    },
+    {
+      "id": "shift-88",
+      "class": "short_decode",
+      "arrival_s": 5.072825869749452,
+      "sent_s": 5.073676212225109,
+      "admission_lag_s": 0.0008503424756574063,
+      "ttft_ms": 6737.187394872308,
+      "tpot_ms": 20.199974485753255,
+      "e2e_ms": 14473.777622915804,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method is particularly useful when you can't increase the `max_input_vars` limit due to hosting restrictions.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import Script:**\n   - Locate the import script or configuration file within the extracted package. This file is often named something like `import.php` or `import-config.php`.\n   - Open this file in a text editor.\n\n4. **Adjust the Import Script:**\n   - Look for any settings related to the number of variables or the import process. You might need to adjust the script to handle the data in smaller chunks.\n   - If the script has a configuration option to specify the number of items to import at a time, increase this value to a number that is within the `max_input_vars` limit (e.g., 1000).\n\n5. **Run the Import Script Locally:**\n   - Run the modified import script locally on your computer. This will allow you to import the data without hitting the server's `max_input_vars` limit.\n   - Once the data is imported locally, you can",
+      "text_sha256": "a82eecdcd4813f049c1ba03c4c7cb0eba702c4e6b863eaf364e66a8269498086"
+    },
+    {
+      "id": "shift-89",
+      "class": "short_decode",
+      "arrival_s": 5.088526262468737,
+      "sent_s": 5.088814294431359,
+      "admission_lag_s": 0.0002880319626212824,
+      "ttft_ms": 6722.060784697533,
+      "tpot_ms": 20.20088847065174,
+      "e2e_ms": 14459.00106895715,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low. This method is particularly useful when you can't increase the `max_input_vars` limit due to hosting restrictions.\n\n### How to Use the \"Alternative Import\" Method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content import page.\n   - Download the demo content package. This package usually contains a compressed file (e.g., `.zip` or `.tar.gz`).\n\n2. **Extract the Downloaded File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Modify the Import Script:**\n   - Locate the import script or configuration file within the extracted package. This file is often named something like `import.php` or `import-config.php`.\n   - Open this file in a text editor.\n\n4. **Adjust the Import Script:**\n   - Look for any settings related to the number of variables or the import process. You might need to adjust the script to handle the data in smaller chunks.\n   - If the script has a configuration option to specify the number of items to import at a time, increase this value to a number that is within the `max_input_vars` limit (e.g., 1000).\n\n5. **Run the Import Script Locally:**\n   - Run the modified import script locally on your computer. This will allow you to import the data without hitting the server's `max_input_vars` limit.\n   - Once the data is imported locally, you can",
+      "text_sha256": "a82eecdcd4813f049c1ba03c4c7cb0eba702c4e6b863eaf364e66a8269498086"
+    },
+    {
+      "id": "shift-90",
+      "class": "short_decode",
+      "arrival_s": 5.1399120060777355,
+      "sent_s": 5.141802553087473,
+      "admission_lag_s": 0.0018905470097374533,
+      "ttft_ms": 6703.237790148705,
+      "tpot_ms": 20.155168274616916,
+      "e2e_ms": 14422.667239326984,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content section of your theme or plugin documentation.\n   - Download the demo content file.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content\" or \"Import\" section in your WordPress admin panel.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Steps (if needed):**\n   - If the alternative method requires manual steps, you might need to:\n     - Create the necessary posts, pages, and custom post types manually.\n     - Import the content using a plugin like \"All in One WP Migration\" or \"UpdraftPlus\" to handle the import process.\n\n5. **Check for Specific Instructions:**\n   - Refer to the documentation for any specific instructions or requirements for the alternative import method.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import the demo content. If you need further assistance, feel free to ask! \ud83c\udf1f\n\nIf you have any specific questions or need more detailed steps, let me know! \ud83e\udd19\n\n",
+      "text_sha256": "7f92bc8f9c8914ddad46a01d2d4254e34c5b8caa9e97029ee04cf0ef8ede7bf7"
+    },
+    {
+      "id": "shift-91",
+      "class": "short_decode",
+      "arrival_s": 5.2595026304906165,
+      "sent_s": 5.259969357401133,
+      "admission_lag_s": 0.00046672691051607984,
+      "ttft_ms": 6585.082417819649,
+      "tpot_ms": 20.156095138758264,
+      "e2e_ms": 14304.866855964065,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content section of your theme or plugin documentation.\n   - Download the demo content file.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content\" or \"Import\" section in your WordPress admin panel.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Steps (if needed):**\n   - If the alternative method requires manual steps, you might need to:\n     - Create the necessary posts, pages, and custom post types manually.\n     - Import the content using a plugin like \"All in One WP Migration\" or \"UpdraftPlus\" to handle the import process.\n\n5. **Check for Specific Instructions:**\n   - Refer to the documentation for any specific instructions or requirements for the alternative import method.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import the demo content. If you need further assistance, feel free to ask! \ud83c\udf1f\n\nIf you have any specific questions or need more detailed steps, let me know! \ud83e\udd19\n\n",
+      "text_sha256": "7f92bc8f9c8914ddad46a01d2d4254e34c5b8caa9e97029ee04cf0ef8ede7bf7"
+    },
+    {
+      "id": "shift-92",
+      "class": "short_decode",
+      "arrival_s": 5.580820681799602,
+      "sent_s": 5.581670869141817,
+      "admission_lag_s": 0.0008501873422153139,
+      "ttft_ms": 6297.317337244749,
+      "tpot_ms": 20.111023946896236,
+      "e2e_ms": 13999.839508906007,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content section of your theme or plugin documentation.\n   - Download the demo content file.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content\" or \"Import\" section in your WordPress admin panel.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Steps (if needed):**\n   - If the alternative method requires manual steps, you might need to:\n     - Create the necessary posts, pages, and custom post types manually.\n     - Import the content using a plugin like \"All in One WP Migration\" or \"UpdraftPlus\" to handle the import process.\n\n5. **Check for Specific Instructions:**\n   - Some themes or plugins provide specific instructions for alternative import methods. Make sure to follow these carefully.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import the demo content. If you need further assistance, feel free to ask! \ud83c\udf1f\n\nIf you have any specific questions or need more detailed steps, let me know!",
+      "text_sha256": "e533fe307f6a300b53d85be3df2494be6ddd51d92e1cb59ef590963ec8b3fbd9"
+    },
+    {
+      "id": "shift-93",
+      "class": "short_decode",
+      "arrival_s": 5.623892689785049,
+      "sent_s": 5.624669075012207,
+      "admission_lag_s": 0.0007763852271578386,
+      "ttft_ms": 6254.3305503204465,
+      "tpot_ms": 20.111871848014175,
+      "e2e_ms": 13957.177468109876,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nThe message you're seeing indicates that your server's `max_input_vars` setting is too low, and it needs to be increased to at least 5000. However, if you can't change this setting due to hosting limitations, you can use an alternative method to import demo content.\n\nHere's a step-by-step guide on how to use the \"Alternative Import\" method:\n\n1. **Download the Demo Content:**\n   - Go to the Demo Content section of your theme or plugin documentation.\n   - Download the demo content file.\n\n2. **Extract the File:**\n   - Extract the downloaded file to a local directory on your computer.\n\n3. **Use the Alternative Import Method:**\n   - Navigate to the \"Demo Content\" or \"Import\" section in your WordPress admin panel.\n   - Look for an option labeled \"Alternative Import\" or \"Manual Import.\"\n   - Follow the instructions provided to manually import the content.\n\n4. **Manual Steps (if needed):**\n   - If the alternative method requires manual steps, you might need to:\n     - Create the necessary posts, pages, and custom post types manually.\n     - Import the content using a plugin like \"All in One WP Migration\" or \"UpdraftPlus\" to handle the import process.\n\n5. **Check for Specific Instructions:**\n   - Some themes or plugins provide specific instructions for alternative import methods. Make sure to follow these carefully.\n\nBy using the alternative import method, you can bypass the `max_input_vars` limitation and successfully import the demo content. If you need further assistance, feel free to ask! \ud83c\udf1f\n\nIf you have any specific questions or need more detailed steps, let me know!",
+      "text_sha256": "e533fe307f6a300b53d85be3df2494be6ddd51d92e1cb59ef590963ec8b3fbd9"
+    },
+    {
+      "id": "shift-94",
+      "class": "short_decode",
+      "arrival_s": 5.797904316891762,
+      "sent_s": 5.798724151216447,
+      "admission_lag_s": 0.0008198343246856865,
+      "ttft_ms": 6114.999229088426,
+      "tpot_ms": 20.06446539883942,
+      "e2e_ms": 13799.689476843923,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a WordPress Theme\n\nIf you are using a WordPress theme, the process might look like this:\n\n1. **",
+      "text_sha256": "a51df2cf9d48ce80f9c670b48314ca64c40bb75b5ed39767e3d37bb40d9a7f0a"
+    },
+    {
+      "id": "shift-95",
+      "class": "short_decode",
+      "arrival_s": 5.853753762491142,
+      "sent_s": 5.854589336086065,
+      "admission_lag_s": 0.0008355735949221454,
+      "ttft_ms": 6059.164359234273,
+      "tpot_ms": 20.06520854562093,
+      "e2e_ms": 13744.13923220709,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 448,
+        "completion_tokens": 384
+      },
+      "text": "Minimum 5000 is required\n\nDo not worry if you are unable to update your server configuration due to hosting limit, you can use \"Alternative Import\" method in Demo Content import page.\n\nWhat is the \"Alternative Import\" method and how can I use it in the Demo Content import page? The \"Alternative Import\" method is a workaround to import demo content when the server's `max_input_vars` limit is too low, such as in your case where it's set to 1000 but needs to be at least 5000.\n\n### What is the Alternative Import Method?\n\nThe alternative import method typically involves breaking down the import process into smaller chunks or using a different approach to bypass the `max_input_vars` limit. This can be done by:\n\n1. **Uploading a File**: Instead of importing content through the web interface, you can upload a file that contains the demo content.\n2. **Using a Plugin or Tool**: Some content management systems (CMS) or themes provide plugins or tools that can handle the import process more efficiently.\n\n### How to Use the Alternative Import Method\n\nHere\u2019s a general guide on how to use the alternative import method:\n\n1. **Locate the Import File**:\n   - Look for an option to download or generate a file that contains the demo content. This file is usually a CSV, JSON, or XML file.\n\n2. **Upload the File**:\n   - Navigate to the \"Demo Content Import\" page in your CMS or theme settings.\n   - Find the option to upload a file and select the file you downloaded or generated.\n\n3. **Follow the Instructions**:\n   - Follow any additional instructions provided on the import page. This might include selecting specific categories, tags, or other settings.\n\n### Example Steps for a WordPress Theme\n\nIf you are using a WordPress theme, the process might look like this:\n\n1. **",
+      "text_sha256": "a51df2cf9d48ce80f9c670b48314ca64c40bb75b5ed39767e3d37bb40d9a7f0a"
+    }
+  ],
+  "validated": true,
+  "phase": "adaptive",
+  "workload": "phase_shift96",
+  "repeat": 1,
+  "window_start": 1796922387.7093139,
+  "window_end": 1796922407.312781,
+  "preemptions": 0.0,
+  "process_before": [
+    {
+      "pid": 3363127,
+      "cpu_seconds": 27.01,
+      "rss_bytes": 1052811264,
+      "threads": 135,
+      "voluntary_context_switches": 2471,
+      "involuntary_context_switches": 202
+    },
+    {
+      "pid": 3363791,
+      "cpu_seconds": 82.18,
+      "rss_bytes": 2109497344,
+      "threads": 310,
+      "voluntary_context_switches": 3002,
+      "involuntary_context_switches": 215
+    },
+    {
+      "pid": 3363790,
+      "cpu_seconds": 0.03,
+      "rss_bytes": 17403904,
+      "threads": 1,
+      "voluntary_context_switches": 2,
+      "involuntary_context_switches": 0
+    }
+  ],
+  "process_after": [
+    {
+      "pid": 3363127,
+      "cpu_seconds": 29.72,
+      "rss_bytes": 1053741056,
+      "threads": 135,
+      "voluntary_context_switches": 3845,
+      "involuntary_context_switches": 236
+    },
+    {
+      "pid": 3363791,
+      "cpu_seconds": 101.96,
+      "rss_bytes": 2110550016,
+      "threads": 310,
+      "voluntary_context_switches": 4651,
+      "involuntary_context_switches": 243
+    },
+    {
+      "pid": 3363790,
+      "cpu_seconds": 0.03,
+      "rss_bytes": 17403904,
+      "threads": 1,
+      "voluntary_context_switches": 2,
+      "involuntary_context_switches": 0
+    }
+  ]
+}

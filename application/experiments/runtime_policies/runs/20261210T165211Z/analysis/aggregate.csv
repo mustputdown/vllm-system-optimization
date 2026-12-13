@@ -1,0 +1,4 @@
+phase,workload,repeats,output_token_throughput,output_token_throughput_std,p95_ttft_ms,p95_ttft_ms_std,p95_tpot_ms,p95_tpot_ms_std,p95_e2e_ms,p95_e2e_ms_std,preemptions,preemptions_std
+baseline_before,sharegpt128,1,1696.7513782411766,,124.23774723429231,,29.47043648201714,,10285.488224844446,,0.0,
+baseline_before,decode64,1,2548.3841684485615,,1531.2206321861595,,24.147952423131883,,9634.629906341434,,0.0,
+baseline_before,phase_shift96,1,2096.48198238993,,3696.5816968586296,,70.64871788246646,,12927.722838940099,,0.0,

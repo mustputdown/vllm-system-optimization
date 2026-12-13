@@ -1,0 +1,15 @@
+{
+  "steps": 4000,
+  "seed": 20261210,
+  "operations": {
+    "clear": 501,
+    "swap": 513,
+    "idle": 1013,
+    "deferred": 457,
+    "add": 543,
+    "append": 495,
+    "move": 478
+  },
+  "all_equal": true,
+  "scope": "real BlockTable classes, CPU tensors; GPU integration measured separately"
+}

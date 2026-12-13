@@ -1,0 +1,232 @@
+{
+  "gpu": "2",
+  "weights": [
+    "model.layers.0.mlp.down_proj.weight",
+    "model.layers.1.mlp.down_proj.weight",
+    "model.layers.2.mlp.down_proj.weight"
+  ],
+  "weight_errors": [
+    {
+      "weight": "model.layers.0.mlp.down_proj.weight",
+      "mode": "tensor",
+      "weight_nrmse": 0.026503244414925575,
+      "scale_shape": [
+        1
+      ]
+    },
+    {
+      "weight": "model.layers.0.mlp.down_proj.weight",
+      "mode": "channel",
+      "weight_nrmse": 0.02645983174443245,
+      "scale_shape": [
+        3584,
+        1
+      ]
+    },
+    {
+      "weight": "model.layers.1.mlp.down_proj.weight",
+      "mode": "tensor",
+      "weight_nrmse": 0.026445718482136726,
+      "scale_shape": [
+        1
+      ]
+    },
+    {
+      "weight": "model.layers.1.mlp.down_proj.weight",
+      "mode": "channel",
+      "weight_nrmse": 0.026453780010342598,
+      "scale_shape": [
+        3584,
+        1
+      ]
+    },
+    {
+      "weight": "model.layers.2.mlp.down_proj.weight",
+      "mode": "tensor",
+      "weight_nrmse": 0.026588305830955505,
+      "scale_shape": [
+        1
+      ]
+    },
+    {
+      "weight": "model.layers.2.mlp.down_proj.weight",
+      "mode": "channel",
+      "weight_nrmse": 0.026464072987437248,
+      "scale_shape": [
+        3584,
+        1
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "m": 1,
+      "mode": "tensor",
+      "median_ms_per_layer": 0.08697919845581055,
+      "raw_ms": [
+        0.08700586954752604,
+        0.0869376023610433,
+        0.08688106536865234,
+        0.08710827032725016,
+        0.08690346876780192,
+        0.08704000314076742,
+        0.08697919845581055
+      ],
+      "output_nrmse_by_weight": [
+        0.037475015968084335,
+        0.03706101328134537,
+        0.0381903238594532
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    },
+    {
+      "m": 1,
+      "mode": "channel",
+      "median_ms_per_layer": 0.08581120173136393,
+      "raw_ms": [
+        0.0858400026957194,
+        0.08581120173136393,
+        0.08577706813812255,
+        0.08587946891784667,
+        0.08584533532460531,
+        0.08581120173136393,
+        0.08577706813812255
+      ],
+      "output_nrmse_by_weight": [
+        0.03765635937452316,
+        0.03715144097805023,
+        0.0364997461438179
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    },
+    {
+      "m": 32,
+      "mode": "tensor",
+      "median_ms_per_layer": 0.08898560206095378,
+      "raw_ms": [
+        0.08902400334676107,
+        0.0890880028406779,
+        0.08898560206095378,
+        0.0889952023824056,
+        0.0889514684677124,
+        0.08898560206095378,
+        0.0889514684677124
+      ],
+      "output_nrmse_by_weight": [
+        0.03754875808954239,
+        0.03777044638991356,
+        0.03767899423837662
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    },
+    {
+      "m": 32,
+      "mode": "channel",
+      "median_ms_per_layer": 0.08813866774241129,
+      "raw_ms": [
+        0.0881322701772054,
+        0.08826879660288493,
+        0.08820052941640218,
+        0.08813866774241129,
+        0.0881322701772054,
+        0.08809813658396402,
+        0.08816640377044678
+      ],
+      "output_nrmse_by_weight": [
+        0.037560366094112396,
+        0.03771829977631569,
+        0.03782330080866814
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    },
+    {
+      "m": 128,
+      "mode": "tensor",
+      "median_ms_per_layer": 0.14216532707214355,
+      "raw_ms": [
+        0.14230186144510906,
+        0.14213120142618815,
+        0.14209705988566082,
+        0.14230186144510906,
+        0.14216532707214355,
+        0.14209173520406088,
+        0.14226986567179362
+      ],
+      "output_nrmse_by_weight": [
+        0.03779682517051697,
+        0.03764736279845238,
+        0.037850603461265564
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    },
+    {
+      "m": 128,
+      "mode": "channel",
+      "median_ms_per_layer": 0.14158506393432618,
+      "raw_ms": [
+        0.14158506393432618,
+        0.14168747266133627,
+        0.14168747266133627,
+        0.14155093828837076,
+        0.14155093828837076,
+        0.14158506393432618,
+        0.14168747266133627
+      ],
+      "output_nrmse_by_weight": [
+        0.037770338356494904,
+        0.037661921232938766,
+        0.03771612420678139
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    },
+    {
+      "m": 512,
+      "mode": "tensor",
+      "median_ms_per_layer": 0.2991445223490397,
+      "raw_ms": [
+        0.29898026784261067,
+        0.2988373438517253,
+        0.2989397366841634,
+        0.29917866388956704,
+        0.29986133575439455,
+        0.29917866388956704,
+        0.2991445223490397
+      ],
+      "output_nrmse_by_weight": [
+        0.03778201714158058,
+        0.037671130150556564,
+        0.037817344069480896
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    },
+    {
+      "m": 512,
+      "mode": "channel",
+      "median_ms_per_layer": 0.29956267674764,
+      "raw_ms": [
+        0.2995829264322917,
+        0.2995882670084635,
+        0.29956267674764,
+        0.2997920036315918,
+        0.2871295928955078,
+        0.28020801544189455,
+        0.27993173599243165
+      ],
+      "output_nrmse_by_weight": [
+        0.03773333504796028,
+        0.03768739476799965,
+        0.03773500397801399
+      ],
+      "dynamic_activation_quant_timed": true,
+      "weights_rotated": 3
+    }
+  ],
+  "note": "Real weights/random activations, not task quality. Three weights rotate to exceed L2 working set; no hardware counters."
+}

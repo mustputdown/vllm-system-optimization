@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "m": 32,
+      "unfused_median_us": 302.7626673380534,
+      "fused_median_us": 297.30133215586346,
+      "intermediate_write_read_bytes_eliminated_per_layer": 4849664
+    },
+    {
+      "m": 64,
+      "unfused_median_us": 308.9066743850708,
+      "fused_median_us": 299.6906638145447,
+      "intermediate_write_read_bytes_eliminated_per_layer": 9699328
+    },
+    {
+      "m": 128,
+      "unfused_median_us": 345.08800506591797,
+      "fused_median_us": 330.75199524561566,
+      "intermediate_write_read_bytes_eliminated_per_layer": 19398656
+    }
+  ]
+}

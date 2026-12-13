@@ -1,0 +1,15 @@
+{
+  "baseline_accuracy": 0.9059893858984079,
+  "fp8_accuracy": 0.88855193328279,
+  "paired_delta": -0.017437452615617893,
+  "paired_bootstrap_95": [
+    -0.029567854435178165,
+    -0.00530705079605762
+  ],
+  "baseline_format_failures": 16,
+  "fp8_format_failures": 26,
+  "baseline_length_finishes": 11,
+  "fp8_length_finishes": 7,
+  "gsm8k_baseline_token_throughput": 2697.552400308867,
+  "gsm8k_fp8_token_throughput": 3694.1543871234353
+}

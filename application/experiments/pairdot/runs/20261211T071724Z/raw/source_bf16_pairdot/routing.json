@@ -1,0 +1,153 @@
+{
+  "environment": {
+    "gpu": "2",
+    "device": "NVIDIA GeForce RTX 4090",
+    "torch": "2.7.1+cu128",
+    "layers": [
+      9,
+      13,
+      19
+    ],
+    "seed": 20261214,
+    "weight_layout": "original native, no weight permutation",
+    "M": "runtime non-specialized",
+    "precision": "BF16 operands, FP32 accumulation, BF16 projection rounding then FP32 activation",
+    "paired_measurements": 5,
+    "weights_bytes": 814743552,
+    "diagnostic_development_only": true,
+    "kernel_sha256": "e232931821432c983770524e00e087c8c57716d32b5a724ff1fa9b49de782281"
+  },
+  "points": {
+    "32": [
+      32,
+      128,
+      64,
+      4,
+      4,
+      0
+    ],
+    "64": [
+      32,
+      128,
+      64,
+      4,
+      4,
+      0
+    ],
+    "120": [
+      32,
+      128,
+      64,
+      4,
+      3,
+      0
+    ],
+    "128": [
+      32,
+      256,
+      64,
+      8,
+      3,
+      1
+    ],
+    "136": [
+      64,
+      128,
+      64,
+      4,
+      3,
+      1
+    ],
+    "160": [
+      64,
+      128,
+      64,
+      4,
+      3,
+      0
+    ],
+    "168": [
+      64,
+      128,
+      64,
+      4,
+      3,
+      1
+    ],
+    "184": [
+      64,
+      128,
+      64,
+      4,
+      3,
+      0
+    ],
+    "192": [
+      64,
+      128,
+      64,
+      8,
+      3,
+      1
+    ],
+    "200": [
+      64,
+      256,
+      64,
+      8,
+      3,
+      0
+    ],
+    "256": [
+      64,
+      256,
+      64,
+      8,
+      3,
+      0
+    ],
+    "512": [
+      64,
+      128,
+      64,
+      4,
+      3,
+      1
+    ],
+    "768": [
+      64,
+      256,
+      32,
+      8,
+      3,
+      0
+    ],
+    "1024": [
+      64,
+      128,
+      64,
+      4,
+      3,
+      1
+    ],
+    "1536": [
+      64,
+      256,
+      32,
+      8,
+      3,
+      1
+    ],
+    "2048": [
+      64,
+      256,
+      32,
+      8,
+      3,
+      0
+    ]
+  },
+  "source": "microarchitecture/experiments/matrix_coverage/pairdot-runs/20261211T065509Z/measurements.json",
+  "rule": "nearest actual M anchor, ties lower; only 32<=M<=2048; no request labels or future lengths",
+  "default_enabled": false
+}

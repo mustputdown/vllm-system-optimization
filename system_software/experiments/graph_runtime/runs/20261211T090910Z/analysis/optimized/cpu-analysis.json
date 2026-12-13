@@ -1,0 +1,107 @@
+{
+  "phase": "optimized",
+  "trace": "/HDD/users/fengangran/hw/system_optimizer/system_software/experiments/graph_runtime/runs/20261211T090910Z/optimized/cpu-traces/4090_3879490.1796978002691061292.pt.trace.json.gz",
+  "scope_wall": {
+    "prepare": {
+      "count": 85,
+      "elapsed_wall_ms": 41.359298,
+      "mean_wall_ms": 0.4865799764705883,
+      "kernel_overlap_ms": 0.154328125,
+      "kernel_overlap_fraction": 0.0037314009778405812
+    },
+    "model_submit": {
+      "count": 85,
+      "elapsed_wall_ms": 478.537206,
+      "mean_wall_ms": 5.629849482352941,
+      "kernel_overlap_ms": 425.60559765625,
+      "kernel_overlap_fraction": 0.8893887294862711
+    },
+    "head_submit": {
+      "count": 85,
+      "elapsed_wall_ms": 9.492084,
+      "mean_wall_ms": 0.11167157647058824,
+      "kernel_overlap_ms": 9.3861044921875,
+      "kernel_overlap_fraction": 0.9888349589181363
+    },
+    "readback": {
+      "count": 85,
+      "elapsed_wall_ms": 2312.743934,
+      "mean_wall_ms": 27.20875216470588,
+      "kernel_overlap_ms": 2290.410625,
+      "kernel_overlap_fraction": 0.9903433714940618
+    }
+  },
+  "cuda_runtime": {
+    "cudaMemcpyAsync": {
+      "count": 595,
+      "wall_ms": 2310.178641999999
+    },
+    "cudaLaunchKernel": {
+      "count": 10508,
+      "wall_ms": 42.503958000000225
+    },
+    "cudaDeviceGetAttribute": {
+      "count": 6358,
+      "wall_ms": 1.4503550000000027
+    },
+    "cudaMemsetAsync": {
+      "count": 589,
+      "wall_ms": 2.505553000000001
+    },
+    "cudaFuncSetAttribute": {
+      "count": 2380,
+      "wall_ms": 1.5336520000000005
+    },
+    "cudaOccupancyMaxActiveBlocksPerMultiprocessor": {
+      "count": 631,
+      "wall_ms": 0.49124700000000004
+    },
+    "cudaStreamSynchronize": {
+      "count": 85,
+      "wall_ms": 0.3148790000000001
+    },
+    "cudaStreamIsCapturing": {
+      "count": 2233,
+      "wall_ms": 1.2263339999999994
+    },
+    "cudaGraphLaunch": {
+      "count": 2233,
+      "wall_ms": 63.23706100000007
+    },
+    "cudaDriverGetVersion": {
+      "count": 2233,
+      "wall_ms": 0.12525099999999934
+    },
+    "cudaDeviceSynchronize": {
+      "count": 1,
+      "wall_ms": 1.246797
+    }
+  },
+  "large_gaps_over_100us": {
+    "count": 181,
+    "total_ms": 200.8710732421875,
+    "overlap_scope_ms": {
+      "prepare": 36.5652978515625,
+      "model_submit": 36.4738623046875,
+      "head_submit": 0.0,
+      "readback": 1.9085146484375
+    }
+  },
+  "model_submission_by_shape": {
+    "graph_eligible": {
+      "count": 77,
+      "mean_model_submit_ms": 4.830153753246753,
+      "total_model_submit_ms": 371.921839
+    },
+    "large_m_direct": {
+      "count": 8,
+      "mean_model_submit_ms": 13.326920874999999,
+      "total_model_submit_ms": 106.61536699999999
+    }
+  },
+  "limitations": [
+    "Elapsed CPU scopes include asynchronous GPU waits and tracing overhead; not CPU cycles or active CPU work.",
+    "GPU overlap with readback supports a dependency/wait explanation, not an exact CPU-compute/wait partition.",
+    "This trace is a separate short 16rps mixed workload; do not add its time to the full-workload CUDA trace."
+  ]
+}

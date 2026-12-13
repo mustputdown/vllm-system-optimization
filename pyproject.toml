@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vllm-layer-experiments"
+version = "0.1.0"
+description = "Layered performance experiments for vLLM inference"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "vllm==0.10.1",
+  "torch==2.7.1",
+  "aiohttp",
+  "numpy",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+profiling = ["py-spy==0.4.1"]
+report = ["python-docx", "reportlab", "markdown", "pillow", "pypandoc"]
+dev = ["ruff"]
+
+[tool.setuptools.packages.find]
+include = ["common*", "application*", "system_software*", "microarchitecture*"]
+exclude = ["*.runs*", "*.overlay*", "*.validation*"]
+namespaces = true
+
+[tool.ruff]
+target-version = "py310"
+extend-exclude = ["**/runs/**", "**/*-runs/**", "**/overlay/**", "**/validation/**", ".cache", "data"]

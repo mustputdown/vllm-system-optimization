@@ -1,0 +1,32 @@
+244:                 continue
+245: 
+246:             while True:
+247:                 new_blocks = self.kv_cache_manager.allocate_slots(
+248:                     request,
+249:                     num_new_tokens,
+250:                     num_lookahead_tokens=self.num_lookahead_tokens)
+251:                 if new_blocks is None:
+252:                     # The request cannot be scheduled.
+253:                     # Preempt the lowest-priority request.
+254:                     if self.policy == SchedulingPolicy.PRIORITY:
+255:                         preempted_req = max(
+256:                             self.running,
+257:                             key=lambda r: (r.priority, r.arrival_time),
+258:                         )
+259:                         self.running.remove(preempted_req)
+260:                     else:
+261:                         preempted_req = self.running.pop()
+262: 
+263:                     self.kv_cache_manager.free(preempted_req)
+264:                     preempted_req.status = RequestStatus.PREEMPTED
+265:                     preempted_req.num_computed_tokens = 0
+266:                     if self.log_stats:
+267:                         preempted_req.record_event(
+268:                             EngineCoreEventType.PREEMPTED, scheduled_timestamp)
+269: 
+270:                     self.waiting.prepend_request(preempted_req)
+271:                     preempted_reqs.append(preempted_req)
+272:                     if preempted_req == request:
+273:                         # No more request to preempt.
+274:                         can_schedule = False
+275:                         break

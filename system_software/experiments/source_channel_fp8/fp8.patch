@@ -1,0 +1,18 @@
+--- vllm/model_executor/layers/quantization/fp8.py
++++ vllm/model_executor/layers/quantization/fp8.py
+@@ -366,8 +366,13 @@
+ 
+         # If checkpoint not serialized fp8, quantize the weights.
+         elif not self.quant_config.is_checkpoint_fp8_serialized:
+-            qweight, weight_scale = ops.scaled_fp8_quant(layer.weight,
+-                                                         scale=None)
++            # CUTLASS supports per-output-channel weight scales. Preserve
++            # the original path for Marlin and backends lacking this support.
++            channelwise = (not self.use_marlin
++                           and self.fp8_linear.cutlass_fp8_supported)
++            qweight, weight_scale = ops.scaled_fp8_quant(
++                layer.weight, scale=None,
++                use_per_token_if_dynamic=channelwise)
+ 
+             # Update the layer with the new values.
+             layer.weight = Parameter(qweight.t(), requires_grad=False)

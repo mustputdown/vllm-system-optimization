@@ -1,0 +1,19 @@
+{
+  "seed": 20261209,
+  "raw_count": 94145,
+  "valid_first_pair_count": 58766,
+  "selected_count": 512,
+  "raw_sha256": "35f0e213ce091ed9b9af2a1f0755e9d39f9ccec34ab281cd4ca60d70f6479ba4",
+  "dataset_sha256": "d7e2c8b31b181b60575b65f3de521010697fea24b4db60aeaf513b863554bfcf",
+  "tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "input_tokens": {
+    "p50": 108,
+    "p90": 599,
+    "p99": 957
+  },
+  "reference_output_tokens": {
+    "p50": 226,
+    "p90": 426,
+    "p99": 503
+  }
+}

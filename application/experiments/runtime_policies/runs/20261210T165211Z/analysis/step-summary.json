@@ -1,0 +1,41 @@
+[
+  {
+    "phase": "baseline_before",
+    "workload": "sharegpt128",
+    "repeat": 1,
+    "steps": 774,
+    "cap_min": 2048,
+    "cap_max": 2048,
+    "unique_caps": 1,
+    "mean_step_ms": 21.900322905546705,
+    "pure_decode_steps": 677,
+    "max_tokens": 979,
+    "all_budget_bounds": true
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "decode64",
+    "repeat": 1,
+    "steps": 393,
+    "cap_min": 2048,
+    "cap_max": 2048,
+    "unique_caps": 1,
+    "mean_step_ms": 24.36785720900156,
+    "pure_decode_steps": 383,
+    "max_tokens": 2048,
+    "all_budget_bounds": true
+  },
+  {
+    "phase": "baseline_before",
+    "workload": "phase_shift96",
+    "repeat": 1,
+    "steps": 495,
+    "cap_min": 2048,
+    "cap_max": 2048,
+    "unique_caps": 1,
+    "mean_step_ms": 30.255143712227692,
+    "pure_decode_steps": 442,
+    "max_tokens": 2048,
+    "all_budget_bounds": true
+  }
+]

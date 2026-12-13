@@ -1,0 +1,27 @@
+{
+  "source_sha256": "d7e2c8b31b181b60575b65f3de521010697fea24b4db60aeaf513b863554bfcf",
+  "full_sharegpt": true,
+  "seed": 20261209,
+  "workloads": {
+    "sharegpt512": {
+      "requests": 512,
+      "input_tokens": 106457,
+      "output_tokens": 118431
+    },
+    "decode1": {
+      "requests": 1,
+      "input_tokens": 256,
+      "output_tokens": 384
+    },
+    "decode64": {
+      "requests": 64,
+      "input_tokens": 16384,
+      "output_tokens": 24576
+    },
+    "phase_shift96": {
+      "requests": 96,
+      "input_tokens": 54272,
+      "output_tokens": 31744
+    }
+  }
+}

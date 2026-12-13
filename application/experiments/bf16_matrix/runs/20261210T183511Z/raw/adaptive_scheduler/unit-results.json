@@ -1,0 +1,6 @@
+{
+  "bounds_checks": 40000,
+  "all_passed": true,
+  "seed": 20261210,
+  "scope": "controller invariants; real scheduler integration is a separate experiment"
+}

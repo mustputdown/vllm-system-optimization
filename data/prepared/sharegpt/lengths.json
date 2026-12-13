@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "zrFZkAu_0",
+    "input_tokens": 65,
+    "reference_output_tokens": 26
+  },
+  {
+    "id": "AIuDPad_0",
+    "input_tokens": 162,
+    "reference_output_tokens": 278
+  },
+  {
+    "id": "ZRnydDz_0",
+    "input_tokens": 112,
+    "reference_output_tokens": 26
+  },
+  {
+    "id": "VQn6fVI_0",
+    "input_tokens": 198,
+    "reference_output_tokens": 179
+  },
+  {
+    "id": "zsbTIpY_0",
+    "input_tokens": 100,
+    "reference_output_tokens": 398
+  },
+  {
+    "id": "ljkhT5X_0",
+    "input_tokens": 310,
+    "reference_output_tokens": 127
+  },
+  {
+    "id": "Oi4eYIv_0",
+    "input_tokens": 1007,
+    "reference_output_tokens": 358
+  },
+  {
+    "id": "pNyWNvn_0",
+    "input_tokens": 505,
+    "reference_output_tokens": 437
+  },
+  {
+    "id": "bv5DQXm_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 400
+  },
+  {
+    "id": "nLoiLyy_0",
+    "input_tokens": 252,
+    "reference_output_tokens": 434
+  },
+  {
+    "id": "uWeR9j2_0",
+    "input_tokens": 129,
+    "reference_output_tokens": 242
+  },
+  {
+    "id": "0XQKLAy_20",
+    "input_tokens": 32,
+    "reference_output_tokens": 230
+  },
+  {
+    "id": "nWbA6Hq_0",
+    "input_tokens": 48,
+    "reference_output_tokens": 390
+  },
+  {
+    "id": "NBQfbOZ_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 222
+  },
+  {
+    "id": "bpqTQQc_0",
+    "input_tokens": 34,
+    "reference_output_tokens": 340
+  },
+  {
+    "id": "WR7Xt39_0",
+    "input_tokens": 53,
+    "reference_output_tokens": 57
+  },
+  {
+    "id": "tXFun96_0",
+    "input_tokens": 57,
+    "reference_output_tokens": 21
+  },
+  {
+    "id": "Cq1ousO_0",
+    "input_tokens": 111,
+    "reference_output_tokens": 328
+  },
+  {
+    "id": "jJ9BRGy_0",
+    "input_tokens": 100,
+    "reference_output_tokens": 68
+  },
+  {
+    "id": "gDRR1z3_78",
+    "input_tokens": 313,
+    "reference_output_tokens": 312
+  },
+  {
+    "id": "MFXD9cs_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 394
+  },
+  {
+    "id": "iIcCycL_0",
+    "input_tokens": 57,
+    "reference_output_tokens": 157
+  },
+  {
+    "id": "mbL9rHH_0",
+    "input_tokens": 198,
+    "reference_output_tokens": 348
+  },
+  {
+    "id": "kWg2j3y_0",
+    "input_tokens": 94,
+    "reference_output_tokens": 218
+  },
+  {
+    "id": "gHQQdiJ_0",
+    "input_tokens": 117,
+    "reference_output_tokens": 253
+  },
+  {
+    "id": "vjTQuqi_0",
+    "input_tokens": 318,
+    "reference_output_tokens": 52
+  },
+  {
+    "id": "wU75z0b_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 158
+  },
+  {
+    "id": "WDCapYY_0",
+    "input_tokens": 89,
+    "reference_output_tokens": 42
+  },
+  {
+    "id": "cXi7zx3_0",
+    "input_tokens": 71,
+    "reference_output_tokens": 374
+  },
+  {
+    "id": "v63lUVz_0",
+    "input_tokens": 182,
+    "reference_output_tokens": 451
+  },
+  {
+    "id": "e9sC5ew_0",
+    "input_tokens": 116,
+    "reference_output_tokens": 161
+  },
+  {
+    "id": "64Mwa6N_0",
+    "input_tokens": 101,
+    "reference_output_tokens": 410
+  },
+  {
+    "id": "qhtfsbQ_0",
+    "input_tokens": 202,
+    "reference_output_tokens": 384
+  },
+  {
+    "id": "yfpApnH_0",
+    "input_tokens": 233,
+    "reference_output_tokens": 299
+  },
+  {
+    "id": "ffibOzN_0",
+    "input_tokens": 37,
+    "reference_output_tokens": 87
+  },
+  {
+    "id": "RLlwg2u_0",
+    "input_tokens": 43,
+    "reference_output_tokens": 491
+  },
+  {
+    "id": "k3fRtDd_0",
+    "input_tokens": 60,
+    "reference_output_tokens": 48
+  },
+  {
+    "id": "eXFbQP3_0",
+    "input_tokens": 458,
+    "reference_output_tokens": 146
+  },
+  {
+    "id": "vRGA964_0",
+    "input_tokens": 167,
+    "reference_output_tokens": 247
+  },
+  {
+    "id": "Cl1d2ra_0",
+    "input_tokens": 51,
+    "reference_output_tokens": 46
+  },
+  {
+    "id": "7W2fsyw_0",
+    "input_tokens": 58,
+    "reference_output_tokens": 264
+  },
+  {
+    "id": "t5P7b1R_0",
+    "input_tokens": 634,
+    "reference_output_tokens": 333
+  },
+  {
+    "id": "QmikItQ_0",
+    "input_tokens": 242,
+    "reference_output_tokens": 70
+  },
+  {
+    "id": "pJas1Vc_0",
+    "input_tokens": 915,
+    "reference_output_tokens": 425
+  },
+  {
+    "id": "Tg9hQ4b_0",
+    "input_tokens": 82,
+    "reference_output_tokens": 483
+  },
+  {
+    "id": "D0w8tDX_0",
+    "input_tokens": 892,
+    "reference_output_tokens": 472
+  },
+  {
+    "id": "N38YVLK_0",
+    "input_tokens": 456,
+    "reference_output_tokens": 78
+  },
+  {
+    "id": "DgTeLpw_0",
+    "input_tokens": 154,
+    "reference_output_tokens": 506
+  },
+  {
+    "id": "F9QMqLK_0",
+    "input_tokens": 67,
+    "reference_output_tokens": 428
+  },
+  {
+    "id": "fIMtCTp_16",
+    "input_tokens": 483,
+    "reference_output_tokens": 99
+  },
+  {
+    "id": "q85SXTd_0",
+    "input_tokens": 34,
+    "reference_output_tokens": 462
+  },
+  {
+    "id": "XiY2T3n_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 409
+  },
+  {
+    "id": "6uBt5io_0",
+    "input_tokens": 159,
+    "reference_output_tokens": 295
+  },
+  {
+    "id": "0CDwuLd_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 491
+  },
+  {
+    "id": "9YOLNTO_0",
+    "input_tokens": 232,
+    "reference_output_tokens": 338
+  },
+  {
+    "id": "1fElGeb_0",
+    "input_tokens": 32,
+    "reference_output_tokens": 18
+  },
+  {
+    "id": "QbRohXA_0",
+    "input_tokens": 104,
+    "reference_output_tokens": 226
+  },
+  {
+    "id": "dp5atGY_0",
+    "input_tokens": 172,
+    "reference_output_tokens": 455
+  },
+  {
+    "id": "ZZrp7Yn_0",
+    "input_tokens": 50,
+    "reference_output_tokens": 321
+  },
+  {
+    "id": "eAPbXxs_0",
+    "input_tokens": 256,
+    "reference_output_tokens": 175
+  },
+  {
+    "id": "UtXvMMn_18",
+    "input_tokens": 533,
+    "reference_output_tokens": 142
+  },
+  {
+    "id": "vRfbcKe_132",
+    "input_tokens": 309,
+    "reference_output_tokens": 425
+  },
+  {
+    "id": "GTtpJRf_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 47
+  },
+  {
+    "id": "BzGyUWn_0",
+    "input_tokens": 117,
+    "reference_output_tokens": 204
+  },
+  {
+    "id": "Qw30cz6_0",
+    "input_tokens": 32,
+    "reference_output_tokens": 342
+  },
+  {
+    "id": "CpVLHnZ_78",
+    "input_tokens": 414,
+    "reference_output_tokens": 384
+  },
+  {
+    "id": "HMUV6ml_0",
+    "input_tokens": 107,
+    "reference_output_tokens": 95
+  },
+  {
+    "id": "Bb4ofNg_0",
+    "input_tokens": 137,
+    "reference_output_tokens": 429
+  },
+  {
+    "id": "avPN6pm_26",
+    "input_tokens": 241,
+    "reference_output_tokens": 89
+  },
+  {
+    "id": "yW4k8hG_0",
+    "input_tokens": 76,
+    "reference_output_tokens": 255
+  },
+  {
+    "id": "L5q08JH_0",
+    "input_tokens": 52,
+    "reference_output_tokens": 130
+  },
+  {
+    "id": "0ZRU1eG_0",
+    "input_tokens": 64,
+    "reference_output_tokens": 238
+  },
+  {
+    "id": "MKhOge1_0",
+    "input_tokens": 38,
+    "reference_output_tokens": 395
+  },
+  {
+    "id": "M0K78Ef_0",
+    "input_tokens": 55,
+    "reference_output_tokens": 187
+  },
+  {
+    "id": "PhlBT6U_0",
+    "input_tokens": 254,
+    "reference_output_tokens": 52
+  },
+  {
+    "id": "YMyTUc1_0",
+    "input_tokens": 61,
+    "reference_output_tokens": 291
+  },
+  {
+    "id": "ku8Tnf9_44",
+    "input_tokens": 127,
+    "reference_output_tokens": 366
+  },
+  {
+    "id": "AOgneWp_0",
+    "input_tokens": 490,
+    "reference_output_tokens": 184
+  },
+  {
+    "id": "8MFpSex_0",
+    "input_tokens": 52,
+    "reference_output_tokens": 167
+  },
+  {
+    "id": "CPMMqsM_0",
+    "input_tokens": 32,
+    "reference_output_tokens": 39
+  },
+  {
+    "id": "SLrpbSJ_126",
+    "input_tokens": 205,
+    "reference_output_tokens": 49
+  },
+  {
+    "id": "BXW2c69_0",
+    "input_tokens": 112,
+    "reference_output_tokens": 226
+  },
+  {
+    "id": "BIqnkwg_12",
+    "input_tokens": 671,
+    "reference_output_tokens": 230
+  },
+  {
+    "id": "n3eGtS0_0",
+    "input_tokens": 176,
+    "reference_output_tokens": 97
+  },
+  {
+    "id": "zJ2yb8e_0",
+    "input_tokens": 58,
+    "reference_output_tokens": 355
+  },
+  {
+    "id": "aRxNSfz_0",
+    "input_tokens": 329,
+    "reference_output_tokens": 189
+  },
+  {
+    "id": "lglH3tY_0",
+    "input_tokens": 123,
+    "reference_output_tokens": 202
+  },
+  {
+    "id": "klkwHTI_0",
+    "input_tokens": 38,
+    "reference_output_tokens": 198
+  },
+  {
+    "id": "PLzIrub_78",
+    "input_tokens": 99,
+    "reference_output_tokens": 235
+  },
+  {
+    "id": "f35zf7Y_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 372
+  },
+  {
+    "id": "iZhoCVP_0",
+    "input_tokens": 59,
+    "reference_output_tokens": 159
+  },
+  {
+    "id": "TRptUKs_0",
+    "input_tokens": 181,
+    "reference_output_tokens": 78
+  },
+  {
+    "id": "mOCmUFc_0",
+    "input_tokens": 304,
+    "reference_output_tokens": 428
+  },
+  {
+    "id": "JvO0fHN_0",
+    "input_tokens": 598,
+    "reference_output_tokens": 266
+  },
+  {
+    "id": "gkOY45y_0",
+    "input_tokens": 79,
+    "reference_output_tokens": 49
+  },
+  {
+    "id": "LgQhRns_0",
+    "input_tokens": 226,
+    "reference_output_tokens": 248
+  },
+  {
+    "id": "1cf5iRp_0",
+    "input_tokens": 70,
+    "reference_output_tokens": 146
+  },
+  {
+    "id": "yCT4Wbg_0",
+    "input_tokens": 371,
+    "reference_output_tokens": 291
+  },
+  {
+    "id": "ObHb3oM_0",
+    "input_tokens": 119,
+    "reference_output_tokens": 182
+  },
+  {
+    "id": "GqDujaO_14",
+    "input_tokens": 599,
+    "reference_output_tokens": 189
+  },
+  {
+    "id": "CeBn7fI_0",
+    "input_tokens": 344,
+    "reference_output_tokens": 267
+  },
+  {
+    "id": "356j2Gz_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 119
+  },
+  {
+    "id": "OCPmym8_0",
+    "input_tokens": 451,
+    "reference_output_tokens": 238
+  },
+  {
+    "id": "xRLhkni_0",
+    "input_tokens": 32,
+    "reference_output_tokens": 21
+  },
+  {
+    "id": "TrKtMTN_0",
+    "input_tokens": 141,
+    "reference_output_tokens": 286
+  },
+  {
+    "id": "73zkcTy_0",
+    "input_tokens": 32,
+    "reference_output_tokens": 323
+  },
+  {
+    "id": "xmtkjOc_0",
+    "input_tokens": 690,
+    "reference_output_tokens": 152
+  },
+  {
+    "id": "7jT9zHn_0",
+    "input_tokens": 305,
+    "reference_output_tokens": 36
+  },
+  {
+    "id": "WGcQJKH_0",
+    "input_tokens": 59,
+    "reference_output_tokens": 98
+  },
+  {
+    "id": "O3PrdYZ_0",
+    "input_tokens": 112,
+    "reference_output_tokens": 216
+  },
+  {
+    "id": "V0dVcgN_0",
+    "input_tokens": 262,
+    "reference_output_tokens": 108
+  },
+  {
+    "id": "HgREWBw_0",
+    "input_tokens": 80,
+    "reference_output_tokens": 166
+  },
+  {
+    "id": "kvFxv1J_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 67
+  },
+  {
+    "id": "OY6zxGs_0",
+    "input_tokens": 44,
+    "reference_output_tokens": 149
+  },
+  {
+    "id": "wfg9swX_0",
+    "input_tokens": 112,
+    "reference_output_tokens": 376
+  },
+  {
+    "id": "6OIpSZ0_0",
+    "input_tokens": 89,
+    "reference_output_tokens": 128
+  },
+  {
+    "id": "7hOv2It_0",
+    "input_tokens": 152,
+    "reference_output_tokens": 174
+  },
+  {
+    "id": "K6n3REG_0",
+    "input_tokens": 100,
+    "reference_output_tokens": 297
+  },
+  {
+    "id": "L0Eg0Tw_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 117
+  },
+  {
+    "id": "14s18aO_120",
+    "input_tokens": 904,
+    "reference_output_tokens": 99
+  },
+  {
+    "id": "MqeI6EG_0",
+    "input_tokens": 62,
+    "reference_output_tokens": 184
+  },
+  {
+    "id": "xd92L6L_80",
+    "input_tokens": 247,
+    "reference_output_tokens": 128
+  },
+  {
+    "id": "O7jvuNP_0",
+    "input_tokens": 197,
+    "reference_output_tokens": 211
+  },
+  {
+    "id": "lWDhtS9_0",
+    "input_tokens": 282,
+    "reference_output_tokens": 33
+  },
+  {
+    "id": "oEJ2ylO_0",
+    "input_tokens": 55,
+    "reference_output_tokens": 442
+  },
+  {
+    "id": "I0B0wYt_0",
+    "input_tokens": 934,
+    "reference_output_tokens": 378
+  },
+  {
+    "id": "bvWXLgt_0",
+    "input_tokens": 84,
+    "reference_output_tokens": 72
+  },
+  {
+    "id": "AOTUOeU_6",
+    "input_tokens": 630,
+    "reference_output_tokens": 31
+  },
+  {
+    "id": "diQywwU_0",
+    "input_tokens": 59,
+    "reference_output_tokens": 54
+  },
+  {
+    "id": "BtsSmUZ_0",
+    "input_tokens": 93,
+    "reference_output_tokens": 230
+  },
+  {
+    "id": "BkbhiBv_0",
+    "input_tokens": 72,
+    "reference_output_tokens": 192
+  },
+  {
+    "id": "1ZfD8ie_0",
+    "input_tokens": 52,
+    "reference_output_tokens": 406
+  },
+  {
+    "id": "y3M4hPD_0",
+    "input_tokens": 464,
+    "reference_output_tokens": 190
+  },
+  {
+    "id": "d6rzY1I_0",
+    "input_tokens": 53,
+    "reference_output_tokens": 146
+  },
+  {
+    "id": "frXKpPn_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 218
+  },
+  {
+    "id": "nUuoEMr_0",
+    "input_tokens": 42,
+    "reference_output_tokens": 251
+  },
+  {
+    "id": "Rxwms9C_0",
+    "input_tokens": 44,
+    "reference_output_tokens": 52
+  },
+  {
+    "id": "nKFO303_8",
+    "input_tokens": 713,
+    "reference_output_tokens": 503
+  },
+  {
+    "id": "K9cgxlO_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 194
+  },
+  {
+    "id": "rukZGNu_90",
+    "input_tokens": 710,
+    "reference_output_tokens": 116
+  },
+  {
+    "id": "wJfXNrI_0",
+    "input_tokens": 264,
+    "reference_output_tokens": 235
+  },
+  {
+    "id": "FQgJmab_0",
+    "input_tokens": 112,
+    "reference_output_tokens": 274
+  },
+  {
+    "id": "sVD2OG9_0",
+    "input_tokens": 210,
+    "reference_output_tokens": 246
+  },
+  {
+    "id": "e5e46jc_0",
+    "input_tokens": 126,
+    "reference_output_tokens": 331
+  },
+  {
+    "id": "m18rQ8q_82",
+    "input_tokens": 364,
+    "reference_output_tokens": 350
+  },
+  {
+    "id": "iBwIj64_0",
+    "input_tokens": 40,
+    "reference_output_tokens": 182
+  },
+  {
+    "id": "nYVyYON_0",
+    "input_tokens": 41,
+    "reference_output_tokens": 272
+  },
+  {
+    "id": "PvScEsS_0",
+    "input_tokens": 252,
+    "reference_output_tokens": 202
+  },
+  {
+    "id": "WddI4by_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 321
+  },
+  {
+    "id": "wGbTxi9_0",
+    "input_tokens": 56,
+    "reference_output_tokens": 328
+  },
+  {
+    "id": "QrDmiis_0",
+    "input_tokens": 107,
+    "reference_output_tokens": 269
+  },
+  {
+    "id": "6VoxpSa_0",
+    "input_tokens": 78,
+    "reference_output_tokens": 442
+  },
+  {
+    "id": "P8txtMl_0",
+    "input_tokens": 112,
+    "reference_output_tokens": 149
+  },
+  {
+    "id": "JnijQgE_26",
+    "input_tokens": 62,
+    "reference_output_tokens": 145
+  },
+  {
+    "id": "xQQ30VB_0",
+    "input_tokens": 39,
+    "reference_output_tokens": 150
+  },
+  {
+    "id": "Jc79quW_0",
+    "input_tokens": 85,
+    "reference_output_tokens": 478
+  },
+  {
+    "id": "0Dzgqow_0",
+    "input_tokens": 140,
+    "reference_output_tokens": 426
+  },
+  {
+    "id": "BD3XlW7_108",
+    "input_tokens": 220,
+    "reference_output_tokens": 274
+  },
+  {
+    "id": "6QUDIXG_326",
+    "input_tokens": 83,
+    "reference_output_tokens": 84
+  },
+  {
+    "id": "bY6dkux_0",
+    "input_tokens": 92,
+    "reference_output_tokens": 165
+  },
+  {
+    "id": "VMMAivz_0",
+    "input_tokens": 34,
+    "reference_output_tokens": 283
+  },
+  {
+    "id": "jG6gSXC_0",
+    "input_tokens": 59,
+    "reference_output_tokens": 273
+  },
+  {
+    "id": "LQFULIA_94",
+    "input_tokens": 321,
+    "reference_output_tokens": 88
+  },
+  {
+    "id": "gpVyfsh_0",
+    "input_tokens": 41,
+    "reference_output_tokens": 276
+  },
+  {
+    "id": "0PkJiwS_0",
+    "input_tokens": 54,
+    "reference_output_tokens": 274
+  },
+  {
+    "id": "9QQieo5_0",
+    "input_tokens": 491,
+    "reference_output_tokens": 227
+  },
+  {
+    "id": "bSw5aGm_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 359
+  },
+  {
+    "id": "MtrF4Lm_16",
+    "input_tokens": 466,
+    "reference_output_tokens": 59
+  },
+  {
+    "id": "HSs2cuh_0",
+    "input_tokens": 108,
+    "reference_output_tokens": 438
+  },
+  {
+    "id": "mFpAWUJ_0",
+    "input_tokens": 48,
+    "reference_output_tokens": 238
+  },
+  {
+    "id": "fvDh5bD_0",
+    "input_tokens": 164,
+    "reference_output_tokens": 212
+  },
+  {
+    "id": "eZ5aJ9B_0",
+    "input_tokens": 726,
+    "reference_output_tokens": 445
+  },
+  {
+    "id": "iTKxCXt_26",
+    "input_tokens": 379,
+    "reference_output_tokens": 364
+  },
+  {
+    "id": "wvlSDFG_108",
+    "input_tokens": 912,
+    "reference_output_tokens": 157
+  },
+  {
+    "id": "Tb2vcKS_0",
+    "input_tokens": 93,
+    "reference_output_tokens": 94
+  },
+  {
+    "id": "earNT67_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 288
+  },
+  {
+    "id": "XZ3do12_0",
+    "input_tokens": 297,
+    "reference_output_tokens": 393
+  },
+  {
+    "id": "wehlXqZ_34",
+    "input_tokens": 657,
+    "reference_output_tokens": 69
+  },
+  {
+    "id": "R4iR1yl_30",
+    "input_tokens": 570,
+    "reference_output_tokens": 371
+  },
+  {
+    "id": "mwN7As7_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 43
+  },
+  {
+    "id": "WfV6QgR_0",
+    "input_tokens": 43,
+    "reference_output_tokens": 307
+  },
+  {
+    "id": "HELyvLS_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 240
+  },
+  {
+    "id": "Q1M5e3e_0",
+    "input_tokens": 56,
+    "reference_output_tokens": 76
+  },
+  {
+    "id": "E7bff2U_0",
+    "input_tokens": 177,
+    "reference_output_tokens": 447
+  },
+  {
+    "id": "AnS9GNn_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 362
+  },
+  {
+    "id": "SDCym2p_0",
+    "input_tokens": 1010,
+    "reference_output_tokens": 287
+  },
+  {
+    "id": "VXevQqK_0",
+    "input_tokens": 446,
+    "reference_output_tokens": 125
+  },
+  {
+    "id": "MOhlKAI_0",
+    "input_tokens": 132,
+    "reference_output_tokens": 193
+  },
+  {
+    "id": "In5Mulc_0",
+    "input_tokens": 48,
+    "reference_output_tokens": 53
+  },
+  {
+    "id": "CVb15hK_0",
+    "input_tokens": 295,
+    "reference_output_tokens": 300
+  },
+  {
+    "id": "nfBvNCH_0",
+    "input_tokens": 72,
+    "reference_output_tokens": 324
+  },
+  {
+    "id": "1AtJCHV_0",
+    "input_tokens": 45,
+    "reference_output_tokens": 24
+  },
+  {
+    "id": "di5BQmL_0",
+    "input_tokens": 54,
+    "reference_output_tokens": 71
+  },
+  {
+    "id": "QWW9iLT_0",
+    "input_tokens": 226,
+    "reference_output_tokens": 266
+  },
+  {
+    "id": "LZKPayE_0",
+    "input_tokens": 62,
+    "reference_output_tokens": 27
+  },
+  {
+    "id": "UTJglx8_4",
+    "input_tokens": 798,
+    "reference_output_tokens": 336
+  },
+  {
+    "id": "GjUumVV_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 296
+  },
+  {
+    "id": "VhPUJni_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 277
+  },
+  {
+    "id": "i64mbD1_0",
+    "input_tokens": 127,
+    "reference_output_tokens": 26
+  },
+  {
+    "id": "5dIG1fw_0",
+    "input_tokens": 59,
+    "reference_output_tokens": 28
+  },
+  {
+    "id": "lQHYg0f_8",
+    "input_tokens": 864,
+    "reference_output_tokens": 148
+  },
+  {
+    "id": "cPk2T0i_42",
+    "input_tokens": 97,
+    "reference_output_tokens": 202
+  },
+  {
+    "id": "VB88kZk_0",
+    "input_tokens": 615,
+    "reference_output_tokens": 28
+  },
+  {
+    "id": "BSYMR5h_0",
+    "input_tokens": 73,
+    "reference_output_tokens": 149
+  },
+  {
+    "id": "I6IzvEF_82",
+    "input_tokens": 177,
+    "reference_output_tokens": 116
+  },
+  {
+    "id": "ChlZGr4_0",
+    "input_tokens": 58,
+    "reference_output_tokens": 259
+  },
+  {
+    "id": "U5stETL_0",
+    "input_tokens": 433,
+    "reference_output_tokens": 378
+  },
+  {
+    "id": "WXeeL3A_0",
+    "input_tokens": 70,
+    "reference_output_tokens": 227
+  },
+  {
+    "id": "ACpbv6m_0",
+    "input_tokens": 91,
+    "reference_output_tokens": 398
+  },
+  {
+    "id": "aCtZoBU_4",
+    "input_tokens": 561,
+    "reference_output_tokens": 132
+  },
+  {
+    "id": "K0JYgCP_0",
+    "input_tokens": 80,
+    "reference_output_tokens": 218
+  },
+  {
+    "id": "KyNpCqC_30",
+    "input_tokens": 106,
+    "reference_output_tokens": 185
+  },
+  {
+    "id": "gDRR1z3_84",
+    "input_tokens": 652,
+    "reference_output_tokens": 140
+  },
+  {
+    "id": "HnSRwY1_0",
+    "input_tokens": 382,
+    "reference_output_tokens": 163
+  },
+  {
+    "id": "LPc67Pd_16",
+    "input_tokens": 255,
+    "reference_output_tokens": 234
+  },
+  {
+    "id": "Caxpnd3_0",
+    "input_tokens": 87,
+    "reference_output_tokens": 16
+  },
+  {
+    "id": "LkHpReV_0",
+    "input_tokens": 224,
+    "reference_output_tokens": 245
+  },
+  {
+    "id": "6xnIp51_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 28
+  },
+  {
+    "id": "TTPyjdr_0",
+    "input_tokens": 111,
+    "reference_output_tokens": 81
+  },
+  {
+    "id": "hDlaLd8_0",
+    "input_tokens": 212,
+    "reference_output_tokens": 312
+  },
+  {
+    "id": "ysMparQ_0",
+    "input_tokens": 122,
+    "reference_output_tokens": 451
+  },
+  {
+    "id": "Jb45xGp_0",
+    "input_tokens": 59,
+    "reference_output_tokens": 100
+  },
+  {
+    "id": "GmGYTPJ_0",
+    "input_tokens": 766,
+    "reference_output_tokens": 273
+  },
+  {
+    "id": "VhmR6hd_0",
+    "input_tokens": 32,
+    "reference_output_tokens": 240
+  },
+  {
+    "id": "tLPffpo_10",
+    "input_tokens": 832,
+    "reference_output_tokens": 250
+  },
+  {
+    "id": "TCWcs0c_0",
+    "input_tokens": 49,
+    "reference_output_tokens": 285
+  },
+  {
+    "id": "5BdH1Ps_0",
+    "input_tokens": 942,
+    "reference_output_tokens": 94
+  },
+  {
+    "id": "Y4EoGWN_0",
+    "input_tokens": 123,
+    "reference_output_tokens": 103
+  },
+  {
+    "id": "yMwEvl7_10",
+    "input_tokens": 84,
+    "reference_output_tokens": 502
+  },
+  {
+    "id": "qer7Syg_0",
+    "input_tokens": 66,
+    "reference_output_tokens": 278
+  },
+  {
+    "id": "XT02vZK_0",
+    "input_tokens": 285,
+    "reference_output_tokens": 340
+  },
+  {
+    "id": "u5bsykF_14",
+    "input_tokens": 348,
+    "reference_output_tokens": 121
+  },
+  {
+    "id": "LEhfSP4_18",
+    "input_tokens": 108,
+    "reference_output_tokens": 306
+  },
+  {
+    "id": "l6cwpWD_0",
+    "input_tokens": 150,
+    "reference_output_tokens": 409
+  },
+  {
+    "id": "mxpbx3k_0",
+    "input_tokens": 92,
+    "reference_output_tokens": 323
+  },
+  {
+    "id": "YohVLm8_0",
+    "input_tokens": 177,
+    "reference_output_tokens": 88
+  },
+  {
+    "id": "d7m4xNP_0",
+    "input_tokens": 45,
+    "reference_output_tokens": 246
+  },
+  {
+    "id": "oTCk1Pd_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 29
+  },
+  {
+    "id": "BsnA54x_0",
+    "input_tokens": 373,
+    "reference_output_tokens": 328
+  },
+  {
+    "id": "a3AK5Wv_0",
+    "input_tokens": 163,
+    "reference_output_tokens": 481
+  },
+  {
+    "id": "G971G4d_0",
+    "input_tokens": 110,
+    "reference_output_tokens": 187
+  },
+  {
+    "id": "aSSiPww_0",
+    "input_tokens": 166,
+    "reference_output_tokens": 102
+  },
+  {
+    "id": "gdnVih9_0",
+    "input_tokens": 184,
+    "reference_output_tokens": 243
+  },
+  {
+    "id": "IWkMGRK_0",
+    "input_tokens": 270,
+    "reference_output_tokens": 187
+  },
+  {
+    "id": "3ut8Zqm_0",
+    "input_tokens": 102,
+    "reference_output_tokens": 25
+  },
+  {
+    "id": "f2CgDBb_0",
+    "input_tokens": 51,
+    "reference_output_tokens": 241
+  },
+  {
+    "id": "chyBTW7_0",
+    "input_tokens": 120,
+    "reference_output_tokens": 286
+  },
+  {
+    "id": "wos4BvS_0",
+    "input_tokens": 131,
+    "reference_output_tokens": 111
+  },
+  {
+    "id": "WbUY7xL_11",
+    "input_tokens": 220,
+    "reference_output_tokens": 29
+  },
+  {
+    "id": "AuWl9Ok_0",
+    "input_tokens": 73,
+    "reference_output_tokens": 376
+  },
+  {
+    "id": "lZgMFTt_22",
+    "input_tokens": 127,
+    "reference_output_tokens": 211
+  },
+  {
+    "id": "cJSm7V1_0",
+    "input_tokens": 38,
+    "reference_output_tokens": 350
+  },
+  {
+    "id": "gqvyxyE_0",
+    "input_tokens": 80,
+    "reference_output_tokens": 19
+  },
+  {
+    "id": "ibjA2xN_0",
+    "input_tokens": 100,
+    "reference_output_tokens": 29
+  },
+  {
+    "id": "01gVJ2y_0",
+    "input_tokens": 38,
+    "reference_output_tokens": 505
+  },
+  {
+    "id": "2E1kjoI_0",
+    "input_tokens": 49,
+    "reference_output_tokens": 385
+  },
+  {
+    "id": "Es3y1PJ_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 358
+  },
+  {
+    "id": "J1Y5jCn_0",
+    "input_tokens": 96,
+    "reference_output_tokens": 246
+  },
+  {
+    "id": "X14zBD4_0",
+    "input_tokens": 103,
+    "reference_output_tokens": 200
+  },
+  {
+    "id": "0CT001m_0",
+    "input_tokens": 90,
+    "reference_output_tokens": 170
+  },
+  {
+    "id": "P15ArRr_24",
+    "input_tokens": 32,
+    "reference_output_tokens": 310
+  },
+  {
+    "id": "XaKRzwW_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 159
+  },
+  {
+    "id": "UNJIKCX_0",
+    "input_tokens": 409,
+    "reference_output_tokens": 212
+  },
+  {
+    "id": "nspc8Nf_310",
+    "input_tokens": 885,
+    "reference_output_tokens": 507
+  },
+  {
+    "id": "vfB6P5R_0",
+    "input_tokens": 236,
+    "reference_output_tokens": 474
+  },
+  {
+    "id": "wzPTz2W_0",
+    "input_tokens": 98,
+    "reference_output_tokens": 227
+  },
+  {
+    "id": "Cx4gef4_0",
+    "input_tokens": 719,
+    "reference_output_tokens": 152
+  },
+  {
+    "id": "x4JBuWH_0",
+    "input_tokens": 343,
+    "reference_output_tokens": 205
+  },
+  {
+    "id": "Fwmzl9L_0",
+    "input_tokens": 40,
+    "reference_output_tokens": 260
+  },
+  {
+    "id": "G7EE3DN_0",
+    "input_tokens": 137,
+    "reference_output_tokens": 143
+  },
+  {
+    "id": "0q9zuSj_0",
+    "input_tokens": 83,
+    "reference_output_tokens": 198
+  },
+  {
+    "id": "JY78DO1_0",
+    "input_tokens": 38,
+    "reference_output_tokens": 363
+  },
+  {
+    "id": "whw8vaq_0",
+    "input_tokens": 218,
+    "reference_output_tokens": 102
+  },
+  {
+    "id": "e41YPAJ_0",
+    "input_tokens": 177,
+    "reference_output_tokens": 291
+  },
+  {
+    "id": "cQxsrph_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 70
+  },
+  {
+    "id": "cfz0d02_45",
+    "input_tokens": 167,
+    "reference_output_tokens": 280
+  },
+  {
+    "id": "4qMUfeV_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 493
+  },
+  {
+    "id": "XIOymfX_0",
+    "input_tokens": 34,
+    "reference_output_tokens": 168
+  },
+  {
+    "id": "avuElbZ_0",
+    "input_tokens": 134,
+    "reference_output_tokens": 55
+  },
+  {
+    "id": "wqm9Ids_14",
+    "input_tokens": 77,
+    "reference_output_tokens": 198
+  },
+  {
+    "id": "ZCIr6aq_0",
+    "input_tokens": 86,
+    "reference_output_tokens": 21
+  },
+  {
+    "id": "Y68zBrP_366",
+    "input_tokens": 38,
+    "reference_output_tokens": 168
+  },
+  {
+    "id": "fpN01gG_0",
+    "input_tokens": 174,
+    "reference_output_tokens": 213
+  },
+  {
+    "id": "5KXvzFi_0",
+    "input_tokens": 425,
+    "reference_output_tokens": 243
+  },
+  {
+    "id": "gZUW6mL_0",
+    "input_tokens": 37,
+    "reference_output_tokens": 331
+  },
+  {
+    "id": "Gst2Yjq_0",
+    "input_tokens": 87,
+    "reference_output_tokens": 392
+  },
+  {
+    "id": "rNITlD3_0",
+    "input_tokens": 314,
+    "reference_output_tokens": 318
+  },
+  {
+    "id": "izC14xz_0",
+    "input_tokens": 37,
+    "reference_output_tokens": 201
+  },
+  {
+    "id": "JhwQFjN_0",
+    "input_tokens": 93,
+    "reference_output_tokens": 93
+  },
+  {
+    "id": "PXY1qIl_0",
+    "input_tokens": 51,
+    "reference_output_tokens": 456
+  },
+  {
+    "id": "Bxd9k1d_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 133
+  },
+  {
+    "id": "4w9AjSw_0",
+    "input_tokens": 261,
+    "reference_output_tokens": 205
+  },
+  {
+    "id": "nVYN35y_0",
+    "input_tokens": 56,
+    "reference_output_tokens": 286
+  },
+  {
+    "id": "nvKnUGC_0",
+    "input_tokens": 41,
+    "reference_output_tokens": 499
+  },
+  {
+    "id": "VqQ0Zsh_0",
+    "input_tokens": 72,
+    "reference_output_tokens": 467
+  },
+  {
+    "id": "LaTsoTM_0",
+    "input_tokens": 146,
+    "reference_output_tokens": 322
+  },
+  {
+    "id": "BS28PON_0",
+    "input_tokens": 364,
+    "reference_output_tokens": 308
+  },
+  {
+    "id": "kjztMnE_0",
+    "input_tokens": 45,
+    "reference_output_tokens": 334
+  },
+  {
+    "id": "HT7ROok_22",
+    "input_tokens": 49,
+    "reference_output_tokens": 376
+  },
+  {
+    "id": "ljriyZ5_58",
+    "input_tokens": 524,
+    "reference_output_tokens": 378
+  },
+  {
+    "id": "n0F5cqJ_0",
+    "input_tokens": 189,
+    "reference_output_tokens": 279
+  },
+  {
+    "id": "USoAva2_0",
+    "input_tokens": 55,
+    "reference_output_tokens": 202
+  },
+  {
+    "id": "GBqtrqR_10",
+    "input_tokens": 67,
+    "reference_output_tokens": 511
+  },
+  {
+    "id": "rS97X0c_0",
+    "input_tokens": 135,
+    "reference_output_tokens": 464
+  },
+  {
+    "id": "348azga_0",
+    "input_tokens": 42,
+    "reference_output_tokens": 243
+  },
+  {
+    "id": "FkUFniG_0",
+    "input_tokens": 54,
+    "reference_output_tokens": 61
+  },
+  {
+    "id": "Up2GDp5_0",
+    "input_tokens": 172,
+    "reference_output_tokens": 209
+  },
+  {
+    "id": "smnoGSh_12",
+    "input_tokens": 190,
+    "reference_output_tokens": 370
+  },
+  {
+    "id": "FQA1tLr_48",
+    "input_tokens": 299,
+    "reference_output_tokens": 132
+  },
+  {
+    "id": "Ilgqjvd_0",
+    "input_tokens": 67,
+    "reference_output_tokens": 446
+  },
+  {
+    "id": "US9ZAYX_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 375
+  },
+  {
+    "id": "3MNrC79_0",
+    "input_tokens": 42,
+    "reference_output_tokens": 20
+  },
+  {
+    "id": "96gpB9y_0",
+    "input_tokens": 56,
+    "reference_output_tokens": 298
+  },
+  {
+    "id": "uCOJVFQ_0",
+    "input_tokens": 88,
+    "reference_output_tokens": 68
+  },
+  {
+    "id": "iG3DJyf_0",
+    "input_tokens": 305,
+    "reference_output_tokens": 211
+  },
+  {
+    "id": "rflf6f8_0",
+    "input_tokens": 87,
+    "reference_output_tokens": 271
+  },
+  {
+    "id": "k4l9l7i_0",
+    "input_tokens": 47,
+    "reference_output_tokens": 189
+  },
+  {
+    "id": "KhEQxHr_0",
+    "input_tokens": 87,
+    "reference_output_tokens": 213
+  },
+  {
+    "id": "3ekgP49_0",
+    "input_tokens": 71,
+    "reference_output_tokens": 127
+  },
+  {
+    "id": "ckqShdI_36",
+    "input_tokens": 197,
+    "reference_output_tokens": 77
+  },
+  {
+    "id": "SU5STYz_0",
+    "input_tokens": 163,
+    "reference_output_tokens": 220
+  },
+  {
+    "id": "AiK9ALF_0",
+    "input_tokens": 69,
+    "reference_output_tokens": 269
+  },
+  {
+    "id": "lA6U8CT_0",
+    "input_tokens": 107,
+    "reference_output_tokens": 328
+  },
+  {
+    "id": "lJaYzf6_0",
+    "input_tokens": 672,
+    "reference_output_tokens": 29
+  },
+  {
+    "id": "wNULXvz_10",
+    "input_tokens": 343,
+    "reference_output_tokens": 317
+  },
+  {
+    "id": "CYFq8y6_0",
+    "input_tokens": 156,
+    "reference_output_tokens": 330
+  },
+  {
+    "id": "FKclVcM_0",
+    "input_tokens": 85,
+    "reference_output_tokens": 193
+  },
+  {
+    "id": "ytN1tUh_0",
+    "input_tokens": 145,
+    "reference_output_tokens": 248
+  },
+  {
+    "id": "b1JfVoG_0",
+    "input_tokens": 105,
+    "reference_output_tokens": 88
+  },
+  {
+    "id": "kdYlMJs_0",
+    "input_tokens": 51,
+    "reference_output_tokens": 331
+  },
+  {
+    "id": "GTjyWT4_20",
+    "input_tokens": 993,
+    "reference_output_tokens": 164
+  },
+  {
+    "id": "aClGsYh_0",
+    "input_tokens": 95,
+    "reference_output_tokens": 155
+  },
+  {
+    "id": "M2OMXDL_0",
+    "input_tokens": 122,
+    "reference_output_tokens": 224
+  },
+  {
+    "id": "87bVnwV_0",
+    "input_tokens": 98,
+    "reference_output_tokens": 303
+  },
+  {
+    "id": "Re4bXwy_0",
+    "input_tokens": 615,
+    "reference_output_tokens": 501
+  },
+  {
+    "id": "LKRJ6DS_0",
+    "input_tokens": 210,
+    "reference_output_tokens": 261
+  },
+  {
+    "id": "Z381xCi_0",
+    "input_tokens": 40,
+    "reference_output_tokens": 45
+  },
+  {
+    "id": "zs25fYq_0",
+    "input_tokens": 956,
+    "reference_output_tokens": 314
+  },
+  {
+    "id": "fyvg3p6_0",
+    "input_tokens": 58,
+    "reference_output_tokens": 126
+  },
+  {
+    "id": "4itQ2qr_0",
+    "input_tokens": 401,
+    "reference_output_tokens": 510
+  },
+  {
+    "id": "UjO8LzO_0",
+    "input_tokens": 120,
+    "reference_output_tokens": 37
+  },
+  {
+    "id": "xD2q9ER_14",
+    "input_tokens": 34,
+    "reference_output_tokens": 424
+  },
+  {
+    "id": "1QRbXta_0",
+    "input_tokens": 34,
+    "reference_output_tokens": 217
+  },
+  {
+    "id": "asplBUa_0",
+    "input_tokens": 39,
+    "reference_output_tokens": 132
+  },
+  {
+    "id": "ut6JT0W_0",
+    "input_tokens": 144,
+    "reference_output_tokens": 445
+  },
+  {
+    "id": "2vA5gqn_0",
+    "input_tokens": 219,
+    "reference_output_tokens": 410
+  },
+  {
+    "id": "VqLAt9k_0",
+    "input_tokens": 92,
+    "reference_output_tokens": 78
+  },
+  {
+    "id": "grBtjAI_0",
+    "input_tokens": 54,
+    "reference_output_tokens": 99
+  },
+  {
+    "id": "jjeW5B2_0",
+    "input_tokens": 108,
+    "reference_output_tokens": 161
+  },
+  {
+    "id": "1afaJcn_0",
+    "input_tokens": 60,
+    "reference_output_tokens": 323
+  },
+  {
+    "id": "QT8PF9F_8",
+    "input_tokens": 265,
+    "reference_output_tokens": 463
+  },
+  {
+    "id": "9IAVLQi_0",
+    "input_tokens": 102,
+    "reference_output_tokens": 83
+  },
+  {
+    "id": "USIoj7U_14",
+    "input_tokens": 53,
+    "reference_output_tokens": 403
+  },
+  {
+    "id": "0IFEMjM_0",
+    "input_tokens": 164,
+    "reference_output_tokens": 388
+  },
+  {
+    "id": "G8j6c8J_12",
+    "input_tokens": 333,
+    "reference_output_tokens": 272
+  },
+  {
+    "id": "9pLNSWe_18",
+    "input_tokens": 33,
+    "reference_output_tokens": 274
+  },
+  {
+    "id": "IxZ4NAs_8",
+    "input_tokens": 669,
+    "reference_output_tokens": 263
+  },
+  {
+    "id": "1Xmy5Jo_0",
+    "input_tokens": 860,
+    "reference_output_tokens": 362
+  },
+  {
+    "id": "8JnjSfA_0",
+    "input_tokens": 265,
+    "reference_output_tokens": 40
+  },
+  {
+    "id": "BzwaHsh_0",
+    "input_tokens": 1010,
+    "reference_output_tokens": 38
+  },
+  {
+    "id": "rPFib6K_0",
+    "input_tokens": 184,
+    "reference_output_tokens": 220
+  },
+  {
+    "id": "k8SsIKD_0",
+    "input_tokens": 155,
+    "reference_output_tokens": 427
+  },
+  {
+    "id": "aQjryjt_0",
+    "input_tokens": 60,
+    "reference_output_tokens": 273
+  },
+  {
+    "id": "cZrf29r_36",
+    "input_tokens": 33,
+    "reference_output_tokens": 196
+  },
+  {
+    "id": "Q1xnVyO_0",
+    "input_tokens": 51,
+    "reference_output_tokens": 282
+  },
+  {
+    "id": "6KXJQnh_20",
+    "input_tokens": 59,
+    "reference_output_tokens": 244
+  },
+  {
+    "id": "7mlXHfH_6",
+    "input_tokens": 816,
+    "reference_output_tokens": 320
+  },
+  {
+    "id": "A8RUQVi_28",
+    "input_tokens": 91,
+    "reference_output_tokens": 352
+  },
+  {
+    "id": "hBaDD4x_0",
+    "input_tokens": 71,
+    "reference_output_tokens": 91
+  },
+  {
+    "id": "dk7EFi0_28",
+    "input_tokens": 797,
+    "reference_output_tokens": 113
+  },
+  {
+    "id": "9k6GYcn_0",
+    "input_tokens": 270,
+    "reference_output_tokens": 416
+  },
+  {
+    "id": "OmCHGES_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 226
+  },
+  {
+    "id": "KXk8y1i_68",
+    "input_tokens": 100,
+    "reference_output_tokens": 396
+  },
+  {
+    "id": "hF70ajT_0",
+    "input_tokens": 97,
+    "reference_output_tokens": 115
+  },
+  {
+    "id": "cZiWapm_0",
+    "input_tokens": 185,
+    "reference_output_tokens": 158
+  },
+  {
+    "id": "NsWS4Jl_0",
+    "input_tokens": 383,
+    "reference_output_tokens": 297
+  },
+  {
+    "id": "LtvOSOA_0",
+    "input_tokens": 188,
+    "reference_output_tokens": 254
+  },
+  {
+    "id": "GZUOQQs_20",
+    "input_tokens": 395,
+    "reference_output_tokens": 27
+  },
+  {
+    "id": "8KkudDU_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 320
+  },
+  {
+    "id": "nF2z333_0",
+    "input_tokens": 92,
+    "reference_output_tokens": 354
+  },
+  {
+    "id": "W1WrA5j_0",
+    "input_tokens": 121,
+    "reference_output_tokens": 477
+  },
+  {
+    "id": "e2TXt10_0",
+    "input_tokens": 43,
+    "reference_output_tokens": 35
+  },
+  {
+    "id": "yXkeRM4_0",
+    "input_tokens": 749,
+    "reference_output_tokens": 176
+  },
+  {
+    "id": "FAaVlHy_0",
+    "input_tokens": 254,
+    "reference_output_tokens": 133
+  },
+  {
+    "id": "GPuB2Ly_0",
+    "input_tokens": 264,
+    "reference_output_tokens": 130
+  },
+  {
+    "id": "kHAqVB3_0",
+    "input_tokens": 80,
+    "reference_output_tokens": 439
+  },
+  {
+    "id": "WhTG043_0",
+    "input_tokens": 80,
+    "reference_output_tokens": 89
+  },
+  {
+    "id": "8XHPLf5_0",
+    "input_tokens": 61,
+    "reference_output_tokens": 30
+  },
+  {
+    "id": "6YXvnZn_10",
+    "input_tokens": 626,
+    "reference_output_tokens": 24
+  },
+  {
+    "id": "7TtauoA_0",
+    "input_tokens": 229,
+    "reference_output_tokens": 302
+  },
+  {
+    "id": "cSGKnFY_0",
+    "input_tokens": 51,
+    "reference_output_tokens": 163
+  },
+  {
+    "id": "N2lhLlN_0",
+    "input_tokens": 80,
+    "reference_output_tokens": 510
+  },
+  {
+    "id": "FaR8mxt_14",
+    "input_tokens": 514,
+    "reference_output_tokens": 444
+  },
+  {
+    "id": "E6mafmR_0",
+    "input_tokens": 469,
+    "reference_output_tokens": 127
+  },
+  {
+    "id": "Aj8rwvj_52",
+    "input_tokens": 744,
+    "reference_output_tokens": 20
+  },
+  {
+    "id": "tmNjZz9_0",
+    "input_tokens": 70,
+    "reference_output_tokens": 386
+  },
+  {
+    "id": "KNvptTY_0",
+    "input_tokens": 210,
+    "reference_output_tokens": 19
+  },
+  {
+    "id": "jec2ggc_0",
+    "input_tokens": 109,
+    "reference_output_tokens": 244
+  },
+  {
+    "id": "va12fAt_0",
+    "input_tokens": 105,
+    "reference_output_tokens": 120
+  },
+  {
+    "id": "l2vmmzy_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 323
+  },
+  {
+    "id": "ZGcTo3m_0",
+    "input_tokens": 147,
+    "reference_output_tokens": 277
+  },
+  {
+    "id": "sAIQLBI_0",
+    "input_tokens": 36,
+    "reference_output_tokens": 56
+  },
+  {
+    "id": "Skn2d2f_0",
+    "input_tokens": 43,
+    "reference_output_tokens": 153
+  },
+  {
+    "id": "YJd0L7D_0",
+    "input_tokens": 136,
+    "reference_output_tokens": 242
+  },
+  {
+    "id": "Z20Gigp_0",
+    "input_tokens": 34,
+    "reference_output_tokens": 70
+  },
+  {
+    "id": "xE1EsCz_0",
+    "input_tokens": 154,
+    "reference_output_tokens": 271
+  },
+  {
+    "id": "ErPJ3bU_0",
+    "input_tokens": 693,
+    "reference_output_tokens": 58
+  },
+  {
+    "id": "GpdiD2J_0",
+    "input_tokens": 116,
+    "reference_output_tokens": 21
+  },
+  {
+    "id": "fD3AaKk_0",
+    "input_tokens": 174,
+    "reference_output_tokens": 110
+  },
+  {
+    "id": "aLHtGu3_0",
+    "input_tokens": 222,
+    "reference_output_tokens": 111
+  },
+  {
+    "id": "qFVCnle_0",
+    "input_tokens": 62,
+    "reference_output_tokens": 189
+  },
+  {
+    "id": "tmb6glH_0",
+    "input_tokens": 166,
+    "reference_output_tokens": 173
+  },
+  {
+    "id": "OnKOnmr_0",
+    "input_tokens": 559,
+    "reference_output_tokens": 233
+  },
+  {
+    "id": "UnN8wmn_8",
+    "input_tokens": 93,
+    "reference_output_tokens": 86
+  },
+  {
+    "id": "yU0Mbry_0",
+    "input_tokens": 858,
+    "reference_output_tokens": 46
+  },
+  {
+    "id": "rKEkinr_0",
+    "input_tokens": 350,
+    "reference_output_tokens": 264
+  },
+  {
+    "id": "qNhEfph_0",
+    "input_tokens": 359,
+    "reference_output_tokens": 336
+  },
+  {
+    "id": "k7biJ1p_0",
+    "input_tokens": 331,
+    "reference_output_tokens": 457
+  },
+  {
+    "id": "z4F9oxD_0",
+    "input_tokens": 158,
+    "reference_output_tokens": 50
+  },
+  {
+    "id": "NYorEHm_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 393
+  },
+  {
+    "id": "LxT2ybS_20",
+    "input_tokens": 391,
+    "reference_output_tokens": 67
+  },
+  {
+    "id": "cKyEZ7Q_0",
+    "input_tokens": 648,
+    "reference_output_tokens": 288
+  },
+  {
+    "id": "rH5DMJw_0",
+    "input_tokens": 119,
+    "reference_output_tokens": 406
+  },
+  {
+    "id": "tfTHbRl_0",
+    "input_tokens": 85,
+    "reference_output_tokens": 258
+  },
+  {
+    "id": "ZSmpRSW_0",
+    "input_tokens": 34,
+    "reference_output_tokens": 149
+  },
+  {
+    "id": "xSgkqQm_0",
+    "input_tokens": 57,
+    "reference_output_tokens": 48
+  },
+  {
+    "id": "czOXkvO_0",
+    "input_tokens": 189,
+    "reference_output_tokens": 75
+  },
+  {
+    "id": "HPECVjA_0",
+    "input_tokens": 77,
+    "reference_output_tokens": 279
+  },
+  {
+    "id": "qgSAVkh_0",
+    "input_tokens": 412,
+    "reference_output_tokens": 211
+  },
+  {
+    "id": "n831CAq_34",
+    "input_tokens": 433,
+    "reference_output_tokens": 137
+  },
+  {
+    "id": "Fr5QYZK_0",
+    "input_tokens": 41,
+    "reference_output_tokens": 238
+  },
+  {
+    "id": "pQdk2Lo_0",
+    "input_tokens": 153,
+    "reference_output_tokens": 160
+  },
+  {
+    "id": "Tmg11sE_0",
+    "input_tokens": 525,
+    "reference_output_tokens": 396
+  },
+  {
+    "id": "GFIczDf_0",
+    "input_tokens": 203,
+    "reference_output_tokens": 298
+  },
+  {
+    "id": "EVEWpSC_0",
+    "input_tokens": 48,
+    "reference_output_tokens": 427
+  },
+  {
+    "id": "qMJDIOY_0",
+    "input_tokens": 125,
+    "reference_output_tokens": 422
+  },
+  {
+    "id": "cbPW7jy_0",
+    "input_tokens": 76,
+    "reference_output_tokens": 95
+  },
+  {
+    "id": "qrwlmMK_130",
+    "input_tokens": 898,
+    "reference_output_tokens": 42
+  },
+  {
+    "id": "szDcBoO_46",
+    "input_tokens": 182,
+    "reference_output_tokens": 256
+  },
+  {
+    "id": "F6HalnK_0",
+    "input_tokens": 220,
+    "reference_output_tokens": 41
+  },
+  {
+    "id": "E7Q3sIg_0",
+    "input_tokens": 52,
+    "reference_output_tokens": 48
+  },
+  {
+    "id": "Wdfho3v_0",
+    "input_tokens": 217,
+    "reference_output_tokens": 78
+  },
+  {
+    "id": "t7eGRhE_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 453
+  },
+  {
+    "id": "536Wwq4_0",
+    "input_tokens": 42,
+    "reference_output_tokens": 447
+  },
+  {
+    "id": "ZTqE9Ti_0",
+    "input_tokens": 39,
+    "reference_output_tokens": 364
+  },
+  {
+    "id": "2GAlvlV_0",
+    "input_tokens": 88,
+    "reference_output_tokens": 213
+  },
+  {
+    "id": "HmqY5s3_0",
+    "input_tokens": 37,
+    "reference_output_tokens": 471
+  },
+  {
+    "id": "Kt0eQ6W_8",
+    "input_tokens": 272,
+    "reference_output_tokens": 257
+  },
+  {
+    "id": "DlmG5Mr_0",
+    "input_tokens": 100,
+    "reference_output_tokens": 189
+  },
+  {
+    "id": "fNRpm62_0",
+    "input_tokens": 63,
+    "reference_output_tokens": 254
+  },
+  {
+    "id": "PfPXmWG_0",
+    "input_tokens": 142,
+    "reference_output_tokens": 187
+  },
+  {
+    "id": "1PdCUVo_0",
+    "input_tokens": 117,
+    "reference_output_tokens": 498
+  },
+  {
+    "id": "dCbtwcv_24",
+    "input_tokens": 663,
+    "reference_output_tokens": 34
+  },
+  {
+    "id": "S8rNv0c_0",
+    "input_tokens": 47,
+    "reference_output_tokens": 151
+  },
+  {
+    "id": "5jHUxvs_36",
+    "input_tokens": 513,
+    "reference_output_tokens": 122
+  },
+  {
+    "id": "2bDQbrp_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 208
+  },
+  {
+    "id": "3Tg8czB_0",
+    "input_tokens": 185,
+    "reference_output_tokens": 392
+  },
+  {
+    "id": "KxmQzgV_0",
+    "input_tokens": 79,
+    "reference_output_tokens": 173
+  },
+  {
+    "id": "kjcbRB1_8",
+    "input_tokens": 632,
+    "reference_output_tokens": 188
+  },
+  {
+    "id": "zWXjSog_22",
+    "input_tokens": 1004,
+    "reference_output_tokens": 237
+  },
+  {
+    "id": "w4W77qM_0",
+    "input_tokens": 207,
+    "reference_output_tokens": 33
+  },
+  {
+    "id": "hafRjHu_0",
+    "input_tokens": 236,
+    "reference_output_tokens": 20
+  },
+  {
+    "id": "uAF62Dg_14",
+    "input_tokens": 160,
+    "reference_output_tokens": 353
+  },
+  {
+    "id": "HgAL9Ig_0",
+    "input_tokens": 174,
+    "reference_output_tokens": 155
+  },
+  {
+    "id": "cKPmT5a_0",
+    "input_tokens": 108,
+    "reference_output_tokens": 264
+  },
+  {
+    "id": "iuRwbPa_8",
+    "input_tokens": 171,
+    "reference_output_tokens": 362
+  },
+  {
+    "id": "w9IftrQ_0",
+    "input_tokens": 289,
+    "reference_output_tokens": 376
+  },
+  {
+    "id": "FPbCOuq_22",
+    "input_tokens": 662,
+    "reference_output_tokens": 268
+  },
+  {
+    "id": "2GQCMDg_0",
+    "input_tokens": 130,
+    "reference_output_tokens": 253
+  },
+  {
+    "id": "2Tnp8Bj_0",
+    "input_tokens": 60,
+    "reference_output_tokens": 206
+  },
+  {
+    "id": "NwUeSXa_0",
+    "input_tokens": 32,
+    "reference_output_tokens": 164
+  },
+  {
+    "id": "TPyGwpR_0",
+    "input_tokens": 165,
+    "reference_output_tokens": 147
+  },
+  {
+    "id": "aLBo24T_0",
+    "input_tokens": 87,
+    "reference_output_tokens": 345
+  },
+  {
+    "id": "o7ylJl7_0",
+    "input_tokens": 58,
+    "reference_output_tokens": 156
+  },
+  {
+    "id": "QG5Jd9Q_0",
+    "input_tokens": 37,
+    "reference_output_tokens": 349
+  },
+  {
+    "id": "js3XTMH_0",
+    "input_tokens": 97,
+    "reference_output_tokens": 313
+  },
+  {
+    "id": "7LgOs4O_0",
+    "input_tokens": 50,
+    "reference_output_tokens": 78
+  },
+  {
+    "id": "f9Mqdia_0",
+    "input_tokens": 136,
+    "reference_output_tokens": 78
+  },
+  {
+    "id": "qsSQwTz_0",
+    "input_tokens": 40,
+    "reference_output_tokens": 87
+  },
+  {
+    "id": "Ev0COAM_42",
+    "input_tokens": 472,
+    "reference_output_tokens": 252
+  },
+  {
+    "id": "XqZjIHg_0",
+    "input_tokens": 56,
+    "reference_output_tokens": 31
+  },
+  {
+    "id": "VpyT3WA_0",
+    "input_tokens": 710,
+    "reference_output_tokens": 198
+  },
+  {
+    "id": "he2aEAI_0",
+    "input_tokens": 200,
+    "reference_output_tokens": 129
+  },
+  {
+    "id": "fBwV0pX_0",
+    "input_tokens": 612,
+    "reference_output_tokens": 153
+  },
+  {
+    "id": "2qJYpGG_0",
+    "input_tokens": 697,
+    "reference_output_tokens": 397
+  },
+  {
+    "id": "7QughFZ_0",
+    "input_tokens": 40,
+    "reference_output_tokens": 179
+  },
+  {
+    "id": "ef97P3z_0",
+    "input_tokens": 51,
+    "reference_output_tokens": 82
+  },
+  {
+    "id": "yXhNCmd_0",
+    "input_tokens": 629,
+    "reference_output_tokens": 430
+  },
+  {
+    "id": "Is2cpRz_0",
+    "input_tokens": 93,
+    "reference_output_tokens": 452
+  },
+  {
+    "id": "UlmZSZb_0",
+    "input_tokens": 39,
+    "reference_output_tokens": 82
+  },
+  {
+    "id": "Q09bvN6_16",
+    "input_tokens": 121,
+    "reference_output_tokens": 87
+  },
+  {
+    "id": "63rlBR6_4",
+    "input_tokens": 711,
+    "reference_output_tokens": 235
+  },
+  {
+    "id": "5XGtDkz_0",
+    "input_tokens": 47,
+    "reference_output_tokens": 327
+  },
+  {
+    "id": "gPKkL6W_0",
+    "input_tokens": 984,
+    "reference_output_tokens": 223
+  },
+  {
+    "id": "owoSt1j_188",
+    "input_tokens": 162,
+    "reference_output_tokens": 132
+  },
+  {
+    "id": "Ahs0fGl_0",
+    "input_tokens": 40,
+    "reference_output_tokens": 364
+  },
+  {
+    "id": "9afria9_6",
+    "input_tokens": 868,
+    "reference_output_tokens": 197
+  },
+  {
+    "id": "HyvvV3U_0",
+    "input_tokens": 957,
+    "reference_output_tokens": 491
+  },
+  {
+    "id": "WPMlSfk_0",
+    "input_tokens": 331,
+    "reference_output_tokens": 317
+  },
+  {
+    "id": "RhlJ3eb_0",
+    "input_tokens": 35,
+    "reference_output_tokens": 222
+  },
+  {
+    "id": "bRhVqLo_0",
+    "input_tokens": 33,
+    "reference_output_tokens": 201
+  },
+  {
+    "id": "NHOvp4w_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 73
+  },
+  {
+    "id": "7vk6vJ1_0",
+    "input_tokens": 225,
+    "reference_output_tokens": 28
+  },
+  {
+    "id": "Qxekcsx_0",
+    "input_tokens": 52,
+    "reference_output_tokens": 117
+  },
+  {
+    "id": "0L6pWYF_0",
+    "input_tokens": 391,
+    "reference_output_tokens": 354
+  },
+  {
+    "id": "RIyEeny_0",
+    "input_tokens": 61,
+    "reference_output_tokens": 135
+  },
+  {
+    "id": "rS4nP0V_16",
+    "input_tokens": 153,
+    "reference_output_tokens": 468
+  },
+  {
+    "id": "6fPPvt0_0",
+    "input_tokens": 46,
+    "reference_output_tokens": 412
+  },
+  {
+    "id": "GJ0297a_0",
+    "input_tokens": 47,
+    "reference_output_tokens": 180
+  },
+  {
+    "id": "FHqeyiw_0",
+    "input_tokens": 72,
+    "reference_output_tokens": 399
+  },
+  {
+    "id": "1xaiEag_0",
+    "input_tokens": 136,
+    "reference_output_tokens": 78
+  },
+  {
+    "id": "sTLB9DN_0",
+    "input_tokens": 78,
+    "reference_output_tokens": 19
+  }
+]

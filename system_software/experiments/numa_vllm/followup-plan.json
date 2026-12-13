@@ -1,0 +1,62 @@
+{
+  "repeats": 2,
+  "step_target_ms": 35,
+  "workloads": [
+    "sharegpt128",
+    "decode64",
+    "phase_shift96"
+  ],
+  "reference_run": "/HDD/users/fengangran/hw/system_optimizer/application/experiments/runtime_policies/runs/balanced/20261210T171012Z",
+  "phases": [
+    {
+      "name": "numa_local",
+      "budget": 2048,
+      "affinity": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    },
+    {
+      "name": "numa_restore",
+      "budget": 2048,
+      "scheduler_cls": "application.experiments.adaptive_scheduler.scheduler.MeasuredScheduler",
+      "service": {
+        "overlay": "application/experiments/source_block_table/overlay",
+        "environment": {
+          "VLLM_LOCAL_BLOCK_TABLE": "0",
+          "VLLM_ADAPTIVE_BUDGET": "0",
+          "VLLM_STEP_TARGET_MS": "35",
+          "VLLM_POLICY_LOG": "{phase}/scheduler-steps.jsonl",
+          "VLLM_LOCAL_BF16_GEMM": "0",
+          "VLLM_LOCAL_BF16_FUSION": "0"
+        },
+        "startup_markers": []
+      }
+    }
+  ],
+  "capture_files": [],
+  "quality_protocol": {
+    "script": "common/quality.py",
+    "dataset": "data/raw/gsm8k_test.jsonl",
+    "questions": 1319
+  },
+  "source_files": [
+    "application/experiments/source_block_table/build.py",
+    "application/experiments/source_block_table/validate.py"
+  ]
+}
