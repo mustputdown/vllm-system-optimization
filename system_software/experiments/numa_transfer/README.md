@@ -18,6 +18,16 @@ run.py 选择允许 CPU 并启动六个 worker；worker.py 分配、首次填充
 | [run.py](run.py) | 实验启动入口，组织服务或设备测量及结果保存。 |
 | [worker.py](worker.py) | 独立进程的 CPU 绑定、pinned tensor 测量及页位置检查。 |
 
+## 自动复现
+
+在项目根目录准备好环境、默认路径模型和输入后执行：
+
+```bash
+python tools/reproduce.py system_software/numa_transfer --gpu 2
+```
+
+对应完整流程为 `runtime`，自动执行必要的前置流程和相关对照。用 `--dry-run` 查看范围与顺序；GPU 编号须替换为已分配的空闲设备。环境、失败恢复及全部优化点见[根目录复现索引](../../../README.md#全部优化点的复现索引)。
+
 ## 如何执行
 
 以下命令在项目根目录、已激活的项目环境中执行。GPU 示例编号应替换为已分配的空闲 GPU。

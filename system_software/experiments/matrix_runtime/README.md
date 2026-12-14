@@ -14,6 +14,16 @@
 
 实际分析入口位于 [cpu_analysis.py](../../../microarchitecture/experiments/matrix_coverage/cpu_analysis.py)。
 
+## 自动复现
+
+在项目根目录准备好环境、默认路径模型和输入后执行：
+
+```bash
+python tools/reproduce.py system_software/matrix_runtime --gpu 2
+```
+
+对应完整流程为 `pairdot`，自动执行必要的前置流程和相关对照。用 `--dry-run` 查看范围与顺序；GPU 编号须替换为已分配的空闲设备。环境、失败恢复及全部优化点见[根目录复现索引](../../../README.md#全部优化点的复现索引)。 本目录为实现/机制组件，随所属研究流程使用，不额外创建独立服务测量。
+
 ## 如何执行
 
 以下命令在项目根目录、已激活的项目环境中执行。GPU 示例编号应替换为已分配的空闲 GPU。

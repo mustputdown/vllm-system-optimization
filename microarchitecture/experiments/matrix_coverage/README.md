@@ -22,6 +22,16 @@ run.py 通过 matrix_census 分别采集无 profiler 普查、完整 CUDA trace 
 | [pairdot_screen.py](pairdot_screen.py) | 按真实覆盖观察筛选扩大形状范围的 pairdot 配置。 |
 | [run.py](run.py) | 实验启动入口，组织服务或设备测量及结果保存。 |
 
+## 自动复现
+
+在项目根目录准备好环境、默认路径模型和输入后执行：
+
+```bash
+python tools/reproduce.py microarchitecture/matrix_coverage --gpu 2
+```
+
+对应完整流程为 `pairdot`，自动执行必要的前置流程和相关对照。用 `--dry-run` 查看范围与顺序；GPU 编号须替换为已分配的空闲设备。环境、失败恢复及全部优化点见[根目录复现索引](../../../README.md#全部优化点的复现索引)。
+
 ## 如何执行
 
 以下命令在项目根目录、已激活的项目环境中执行。GPU 示例编号应替换为已分配的空闲 GPU。

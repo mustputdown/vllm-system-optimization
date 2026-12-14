@@ -41,3 +41,7 @@ python tests/validate_results.py --output /tmp/vllm-result-audit
 16 项单元测试中有少量读取已有数据的回归检查，因此完整测试需要仓库中的冻结输入和对应 runs/ 记录；仅下载源码或删除这些记录会导致相应检查失败，不能据此认定统计逻辑出错。临时数据测试可按上述文件单独运行。
 
 数值审计只核验脚本指定的已有结果，不代表所有实验均已重测。结构检查覆盖全部实验目录。缺失文件、路径错误或数值不一致时，检查返回非零退出码，GitHub CI 据此判定失败。GPU 数值、性能及完整质量验证仍由各实验的 validate/run 等入口执行，见[复现编排说明](../tools/README.md)。
+
+## 全流程编排检查
+
+`test_reproduction.py` 检查全部实验目录覆盖、依赖排序与环检测，以及新运行选择和失败状态拒绝。随 `python -m unittest discover -s tests` 在 CPU 上执行；不启动 GPU 测量。

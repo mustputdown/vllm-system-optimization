@@ -11,7 +11,7 @@ p.add_argument('--gpu', required=True, type=int)
 p.add_argument('--holdout-gpu', type=int)
 p.add_argument('--diagnostics-only', action='store_true')
 a = p.parse_args()
-tag = _artifacts.raw_directory(datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ'))
+tag = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
 env = {**os.environ, 'GPU_INDEX': str(a.gpu), 'PORT': '18886', 'HF_HUB_OFFLINE': '1', 'TRANSFORMERS_OFFLINE': '1', 'VLLM_CACHE_ROOT': str(ROOT / '.cache/matrix-coverage-reproductions' / tag)}
 
 def run(script, *args):

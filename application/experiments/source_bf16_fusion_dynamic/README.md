@@ -20,6 +20,16 @@ build.py 生成本地覆盖，runtime.py 接入候选；动态激活实现位于
 | [overlay/](overlay) | build.py 生成的原版/候选源码及进程局部加载入口。 |
 | [source-manifest.json](source-manifest.json) 与本目录 patch | 构建时记录安装源码版本、hash 和修改差分。 |
 
+## 自动复现
+
+在项目根目录准备好环境、默认路径模型和输入后执行：
+
+```bash
+python tools/reproduce.py application/source_bf16_fusion_dynamic --gpu 2
+```
+
+对应完整流程为 `fusion`，自动执行必要的前置流程和相关对照。用 `--dry-run` 查看范围与顺序；GPU 编号须替换为已分配的空闲设备。环境、失败恢复及全部优化点见[根目录复现索引](../../../README.md#全部优化点的复现索引)。
+
 ## 如何执行
 
 以下命令在项目根目录、已激活的项目环境中执行。GPU 示例编号应替换为已分配的空闲 GPU。

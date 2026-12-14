@@ -49,6 +49,7 @@ for k, v in folders.items():
         raise RuntimeError('Ambiguous followup directory: ' + k)
     results[k] = next(iter(created))
 run('system_software/experiments/numa_vllm/analyze.py', str(results['numa']))
+balanced = json.loads(_artifacts.read_text(ref / 'followups.json'))['balanced_run']
 run('application/experiments/runtime_policies/summarize.py', str(ref), str(results['numa']), str(results['micro']), str(results['quality']), str(_artifacts.analysis_directory(ref)), '--balanced', balanced)
 run('tools/run_channel_fp8.py', str(ref))
 run('application/experiments/runtime_policies/finalize.py', str(ref))

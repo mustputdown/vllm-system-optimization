@@ -69,5 +69,5 @@ for n in [1, 32, 128, 256]:
     measurements.append({'batch': n, 'before_median_us': statistics.median(times['before']), 'after_median_us': statistics.median(times['after']), 'raw_us': times})
 result = {'seed': 20261210, 'cases': len(checks), 'all_equal': all(checks), 'scope': 'actual CPU source segment, not GPU/full model or end-to-end equivalence', 'measurements': measurements, 'environment': {'python': sys.version, 'numpy': np.__version__, 'platform': platform.platform()}}
 _artifacts.mkdir(HERE / 'runs/validation', parents=True, exist_ok=True)
-_artifacts.write_text(HERE / 'runs/validation/unit-results.json', json.dumps(result, indent=2))
+_artifacts.write_text(Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / 'runs/validation/unit-results.json', json.dumps(result, indent=2))
 print(json.dumps(result, indent=2))

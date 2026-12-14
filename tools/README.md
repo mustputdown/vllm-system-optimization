@@ -6,9 +6,37 @@
 
 在项目根目录执行，先按[项目说明](../README.md)安装环境、准备模型、ShareGPT 和完整 GSM8K test 输入。使用已分配的空闲 GPU，检查端口可用；同一卡上串行运行。源码覆盖依赖 vLLM 0.10.1，局部 kernel 和库算法依赖记录中的 PyTorch/CUDA/硬件版本。
 
-实验不调用外部 AI API 或形式化求解器，不需要对应服务账号或求解器环境。形式化论证的范围见报告附录。
+实验不调用外部 AI API 或形式化求解器，不需要对应服务账号或求解器环境。形式化规格不等同机器检查证明，实验复现不依赖报告目录。
 
-## 完整流程入口
+## 全部与单点自动复现
+
+```bash
+python tools/reproduce.py                         # 列出流程、覆盖目录与依赖
+python tools/reproduce.py all --dry-run           # 展示完整计划，无 GPU 操作
+python tools/reproduce.py all --gpu 2 --check     # 只检查环境与输入
+python tools/reproduce.py all --gpu 2             # 全部流程串行执行
+python tools/reproduce.py sampler --gpu 2         # 单点：构建、局部验证、服务、分析和审计
+python tools/reproduce.py graph --gpu 2           # 自动执行矩阵、融合、pairdot 前置流程
+python tools/reproduce.py application/baseline --gpu 2
+```
+
+流程 ID、三层全部 33 个目录和复现范围见[根目录索引](../README.md#全部优化点的复现索引)。环境准备、模型位置、工具依赖和端口也以该索引为准。`all` 包含基线、容量、调度、采样、元数据、调用栈、decode/精度微基准以及五条跨层研究流程。实现组件不伪造独立服务测量。
+
+`reproduction.json` 是执行配方与前置关系的唯一来源；`reproduce.py` 解析依赖、去重、预检、串行执行并记录状态。`experiments.json` 仍是单实验脚本入口清单。根目录索引逐项对应这两份清单。
+
+`--dry-run` 不要求安装 GPU 环境，输出实际配方及顺序。普通运行与 `--check` 会检查已测包版本、模型分片、输入、可执行工具、空闲 GPU 和端口；不会下载安装。完整模型必须放在项目默认路径，不能只给服务指定另一个权重目录。完整矩阵流程需要 `nvcc` 和 `g++`；调用栈需要 `py-spy` 和自身子进程采样权限。PMU 不可用由 counter probe 记录原因。
+
+会话状态和每步日志写入 `.cache/reproduction/<时间点>/`，其中 state.json 固定本次执行配方，记录新生成的实验运行路径。实验输出仍留在对应实验目录。失败后不继续后续流程，不选择旧运行兜底；没有 completed 状态的失败或中断记录不会当作正式成功运行。
+
+```bash
+python tools/reproduce.py all --gpu 2 --resume .cache/reproduction/<时间点>/state.json
+```
+
+恢复时跳过已成功的完整流程，中断流程从第一步重跑。目标、GPU 和配方必须相同。项目锁防止两个总入口同时执行；全流程预检与每个采集器的资源检查共同约束执行。已有独立研究脚本仍可直接调用，但不受总入口的项目锁保护，不应同时启动。
+
+默认重新开发与筛选算法/路由，之后再做最终组合验证。下列已有脚本支持复用冻结配置等更细的选项，用于控制实验条件；这些选项不能当作等价的默认全流程。
+
+## 已有跨层研究入口
 
 | 命令 | 执行顺序和前置关系 |
 |---|---|

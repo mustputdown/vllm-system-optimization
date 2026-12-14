@@ -1,0 +1,417 @@
+{
+  "baseline": {
+    "title": "基础基线",
+    "covers": [
+      "application/baseline"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "application/experiments/baseline/run.sh",
+        "args": [],
+        "capture": {
+          "folder": "application/experiments/baseline/runs",
+          "as": "run"
+        }
+      },
+      {
+        "script": "application/experiments/baseline/validate.py",
+        "args": [
+          "{run}"
+        ]
+      }
+    ]
+  },
+  "load-sweep": {
+    "title": "到达率与排队拐点",
+    "covers": [
+      "application/load_sweep"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "application/experiments/load_sweep/run.py",
+        "args": [],
+        "capture": {
+          "folder": "application/experiments/load_sweep/runs",
+          "as": "run"
+        }
+      },
+      {
+        "script": "application/experiments/load_sweep/analyze.py",
+        "args": [
+          "{run}"
+        ]
+      }
+    ]
+  },
+  "kv-capacity": {
+    "title": "KV 容量与抢占因果对照",
+    "covers": [
+      "application/kv_capacity"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "application/experiments/kv_capacity/run.py",
+        "args": [],
+        "capture": {
+          "folder": "application/experiments/kv_capacity/runs",
+          "as": "run"
+        }
+      },
+      {
+        "script": "application/experiments/kv_capacity/analyze.py",
+        "args": [
+          "{run}"
+        ]
+      }
+    ]
+  },
+  "batch-budget": {
+    "title": "固定调度预算",
+    "covers": [
+      "application/batch_scheduler"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "application/experiments/batch_scheduler/run.py",
+        "args": [],
+        "capture": {
+          "folder": "application/experiments/batch_scheduler/runs",
+          "as": "run"
+        }
+      },
+      {
+        "script": "application/experiments/batch_scheduler/analyze.py",
+        "args": [
+          "{run}"
+        ]
+      }
+    ]
+  },
+  "sampler": {
+    "title": "greedy 采样快路径",
+    "covers": [
+      "application/source_sampler"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "application/experiments/source_sampler/build.py",
+        "args": []
+      },
+      {
+        "script": "application/experiments/source_sampler/validate.py",
+        "args": [
+          "{validation}/unit-results.json"
+        ]
+      },
+      {
+        "script": "application/experiments/source_sampler/run.py",
+        "args": [],
+        "capture": {
+          "folder": "application/experiments/source_sampler/runs",
+          "as": "run"
+        }
+      },
+      {
+        "script": "application/experiments/source_sampler/analyze.py",
+        "args": [
+          "{run}"
+        ]
+      },
+      {
+        "script": "application/experiments/source_sampler/audit.py",
+        "args": [
+          "{run}"
+        ]
+      }
+    ]
+  },
+  "decode-metadata": {
+    "title": "单 token 元数据 CPU 差分与计时",
+    "covers": [
+      "application/source_decode_metadata"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "application/experiments/source_decode_metadata/build.py",
+        "args": []
+      },
+      {
+        "script": "application/experiments/source_decode_metadata/validate.py",
+        "args": [
+          "{validation}/unit-results.json"
+        ]
+      }
+    ]
+  },
+  "call-stacks": {
+    "title": "自身进程 Python 调用栈",
+    "covers": [
+      "system_software/call_stacks"
+    ],
+    "requires": [
+      "py-spy"
+    ],
+    "steps": [
+      {
+        "script": "system_software/experiments/call_stacks/run.py",
+        "args": [],
+        "capture": {
+          "folder": "system_software/experiments/call_stacks/runs",
+          "as": "run"
+        }
+      }
+    ]
+  },
+  "decode-profile": {
+    "title": "受控 decode、混合负载、GPU 校准及精度微基准",
+    "covers": [
+      "microarchitecture/decode_profile"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "microarchitecture/experiments/decode_profile/run.py",
+        "args": [],
+        "capture": {
+          "folder": "microarchitecture/experiments/decode_profile/runs",
+          "as": "controlled"
+        },
+        "env": {
+          "PROFILE_MODE": "controlled"
+        }
+      },
+      {
+        "script": "microarchitecture/experiments/decode_profile/run.py",
+        "args": [],
+        "capture": {
+          "folder": "microarchitecture/experiments/decode_profile/runs",
+          "as": "mixed"
+        },
+        "env": {
+          "PROFILE_MODE": "mixed"
+        }
+      },
+      {
+        "script": "microarchitecture/experiments/decode_profile/compare.py",
+        "args": [
+          "{controlled}",
+          "{mixed}"
+        ]
+      },
+      {
+        "script": "microarchitecture/experiments/decode_profile/precision_microbench.py",
+        "args": [
+          "{controlled}/raw/precision-microbench.json"
+        ]
+      },
+      {
+        "script": "microarchitecture/experiments/decode_profile/marlin_microbench.py",
+        "args": [
+          "{controlled}/raw/marlin-microbench.json"
+        ]
+      },
+      {
+        "script": "microarchitecture/experiments/decode_profile/counter_probe.py",
+        "args": []
+      }
+    ]
+  },
+  "linear-precision": {
+    "title": "BF16、FP8 W8A8、Marlin W8A16 服务与质量",
+    "covers": [
+      "system_software/linear_precision"
+    ],
+    "requires": [],
+    "steps": [
+      {
+        "script": "system_software/experiments/linear_precision/run.py",
+        "args": [],
+        "capture": {
+          "folder": "system_software/experiments/linear_precision/runs",
+          "as": "w8a8"
+        }
+      },
+      {
+        "script": "system_software/experiments/linear_precision/prepare_followup.py",
+        "args": [
+          "{w8a8}",
+          "{session}/weight-only-plan.json"
+        ]
+      },
+      {
+        "script": "system_software/experiments/linear_precision/run.py",
+        "args": [],
+        "capture": {
+          "folder": "system_software/experiments/linear_precision/runs",
+          "as": "w8a16"
+        },
+        "env": {
+          "EXPERIMENT_PLAN": "{session}/weight-only-plan.json"
+        }
+      },
+      {
+        "script": "system_software/experiments/linear_precision/summarize_layers.py",
+        "args": [
+          "{w8a8}",
+          "{w8a16}",
+          "{w8a16}/analysis"
+        ]
+      }
+    ]
+  },
+  "matrix-characterization": {
+    "title": "真实权重矩阵布局、精度与库调用筛选",
+    "covers": [],
+    "requires": [
+      "nvcc",
+      "g++"
+    ],
+    "steps": [
+      {
+        "script": "microarchitecture/experiments/bf16_gemm/screen.py",
+        "args": []
+      },
+      {
+        "script": "microarchitecture/experiments/bf16_gemm/precision.py",
+        "args": []
+      },
+      {
+        "script": "microarchitecture/experiments/bf16_gemm/lt_probe.py",
+        "args": []
+      }
+    ]
+  },
+  "runtime": {
+    "title": "两版动态调度、页表、NUMA 与逐通道 FP8",
+    "covers": [
+      "application/adaptive_scheduler",
+      "application/runtime_policies",
+      "application/source_block_table",
+      "microarchitecture/block_table_transfer",
+      "system_software/numa_transfer",
+      "system_software/numa_vllm",
+      "system_software/source_channel_fp8"
+    ],
+    "requires": [
+      "nvcc",
+      "g++"
+    ],
+    "steps": [
+      {
+        "script": "tools/run_runtime_study.py",
+        "args": [
+          "--gpu",
+          "{gpu}"
+        ]
+      }
+    ]
+  },
+  "bf16-matrix": {
+    "title": "cuBLASLt 筛选、冻结、数值与服务对照",
+    "covers": [
+      "application/source_bf16_gemm",
+      "application/bf16_matrix",
+      "system_software/bf16_cublaslt",
+      "microarchitecture/bf16_gemm"
+    ],
+    "requires": [
+      "nvcc",
+      "g++"
+    ],
+    "steps": [
+      {
+        "script": "tools/run_bf16_matrix_study.py",
+        "args": [
+          "--gpu",
+          "{gpu}"
+        ]
+      }
+    ],
+    "depends_on": [
+      "matrix-characterization"
+    ]
+  },
+  "fusion": {
+    "title": "初版融合、编译语义、动态激活修正",
+    "covers": [
+      "application/source_bf16_fusion",
+      "application/bf16_fusion",
+      "application/source_bf16_fusion_dynamic",
+      "application/bf16_fusion_dynamic",
+      "system_software/bf16_fusion"
+    ],
+    "requires": [
+      "nvcc",
+      "g++"
+    ],
+    "steps": [
+      {
+        "script": "tools/run_bf16_fusion_study.py",
+        "args": [
+          "--gpu",
+          "{gpu}"
+        ]
+      }
+    ],
+    "depends_on": [
+      "bf16-matrix"
+    ]
+  },
+  "pairdot": {
+    "title": "形状覆盖、CPU/GPU 关联、pairdot 消融与独立请求验证",
+    "covers": [
+      "application/matrix_census",
+      "application/source_bf16_pairdot",
+      "application/pairdot",
+      "application/pairdot_holdout",
+      "microarchitecture/matrix_coverage",
+      "system_software/matrix_runtime"
+    ],
+    "requires": [
+      "nvcc",
+      "g++"
+    ],
+    "steps": [
+      {
+        "script": "tools/run_matrix_coverage_study.py",
+        "args": [
+          "--gpu",
+          "{gpu}"
+        ]
+      }
+    ],
+    "depends_on": [
+      "bf16-matrix",
+      "fusion"
+    ]
+  },
+  "graph": {
+    "title": "图运行时诊断、缓存原型、完整图及组合质量",
+    "covers": [
+      "system_software/graph_runtime",
+      "application/graph_modes"
+    ],
+    "requires": [
+      "nvcc",
+      "g++"
+    ],
+    "steps": [
+      {
+        "script": "tools/run_graph_runtime_study.py",
+        "args": [
+          "--gpu",
+          "{gpu}"
+        ]
+      }
+    ],
+    "depends_on": [
+      "pairdot"
+    ]
+  }
+}

@@ -17,6 +17,16 @@
 
 [analyze.py](analyze.py) 分析某次融合服务日志中指定的编译缓存，关联正式窗口时间，生成 compiler-variants.json 与代表 TTIR。输入服务运行及输出 analysis/ 归所属应用实验；本目录的 diagnostics/raw/ 则保存编译语义的局部原始证据。源码修改入口位于 [build.py](../../../application/experiments/source_bf16_fusion/build.py)。
 
+## 自动复现
+
+在项目根目录准备好环境、默认路径模型和输入后执行：
+
+```bash
+python tools/reproduce.py system_software/bf16_fusion --gpu 2
+```
+
+对应完整流程为 `fusion`，自动执行必要的前置流程和相关对照。用 `--dry-run` 查看范围与顺序；GPU 编号须替换为已分配的空闲设备。环境、失败恢复及全部优化点见[根目录复现索引](../../../README.md#全部优化点的复现索引)。
+
 ## 如何执行
 
 以下命令在项目根目录、已激活的项目环境中执行。GPU 示例编号应替换为已分配的空闲 GPU。

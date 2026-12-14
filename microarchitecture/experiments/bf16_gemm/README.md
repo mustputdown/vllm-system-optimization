@@ -26,6 +26,16 @@ screen.py 比较库和布局，precision.py 与 lt_probe.py 检查归约，autot
 | [profile_service.py](profile_service.py) | 无 profiler 的受控并发对照及独立服务 trace。 |
 | [screen.py](screen.py) | 真实权重下的库/布局候选筛选。 |
 
+## 自动复现
+
+在项目根目录准备好环境、默认路径模型和输入后执行：
+
+```bash
+python tools/reproduce.py microarchitecture/bf16_gemm --gpu 2
+```
+
+对应完整流程为 `bf16-matrix`，自动执行必要的前置流程和相关对照。用 `--dry-run` 查看范围与顺序；GPU 编号须替换为已分配的空闲设备。环境、失败恢复及全部优化点见[根目录复现索引](../../../README.md#全部优化点的复现索引)。
+
 ## 如何执行
 
 以下命令在项目根目录、已激活的项目环境中执行。GPU 示例编号应替换为已分配的空闲 GPU。

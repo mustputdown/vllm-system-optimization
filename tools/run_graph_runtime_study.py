@@ -10,7 +10,7 @@ p = argparse.ArgumentParser()
 p.add_argument('--gpu', required=True, type=int)
 p.add_argument('--diagnostics-only', action='store_true')
 a = p.parse_args()
-tag = _artifacts.raw_directory(datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ'))
+tag = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
 env = {**os.environ, 'GPU_INDEX': str(a.gpu), 'PORT': '18892', 'HF_HUB_OFFLINE': '1', 'TRANSFORMERS_OFFLINE': '1', 'VLLM_CACHE_ROOT': str(ROOT / '.cache/graph-runtime-reproductions' / tag)}
 env.pop('GRAPH_DIAG_REFERENCE', None)
 
